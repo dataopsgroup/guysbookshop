@@ -2,7 +2,7 @@
 title = "Tuesday Nights in 1980"
 bookauthor = "Molly Prentiss"
 year = 2016
-cover = 14777898
+cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781501121043/tuesday-nights-in-1980-9781501121043_hr.jpg"
 tones = ["#c21f77", "#f6e04a"]
 date = 2026-12-28T16:50:00Z
 description = "A painter, a critic and a new arrival from Idaho collide in the downtown New York art scene."
