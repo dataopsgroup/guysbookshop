@@ -3,6 +3,7 @@ title = "The Maltese Falcon"
 bookauthor = "Dashiell Hammett"
 year = 1930
 cover = 15116311
+tones = ["#2f3b36", "#cfc8a8"]
 date = 2026-12-27T11:00:00Z
 description = "A dead partner, a lying client and a statue everyone wants. The private eye starts here."
 categories = ["crime"]

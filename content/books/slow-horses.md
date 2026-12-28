@@ -3,6 +3,7 @@ title = "Slow Horses"
 bookauthor = "Mick Herron"
 year = 2010
 cover = 12861756
+tones = ["#199190", "#090d13"]
 date = 2026-12-25T12:00:00Z
 description = "Where British spies go when they’ve blown it: a grim London office and the worst boss in fiction."
 categories = ["thriller"]

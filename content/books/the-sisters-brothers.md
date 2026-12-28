@@ -3,6 +3,7 @@ title = "The Sisters Brothers"
 bookauthor = "Patrick deWitt"
 year = 2011
 cover = 7438807
+tones = ["#4f6a99", "#d5deee"]
 date = 2026-12-23T11:00:00Z
 description = "Two hired killers ride to Gold Rush California. One of them is having second thoughts."
 categories = ["westerns"]

@@ -3,6 +3,7 @@ title = "True Grit"
 bookauthor = "Charles Portis"
 year = 1968
 cover = 1953478
+tones = ["#b5692c", "#f0cf92"]
 date = 2026-12-26T11:00:00Z
 description = "A 14-year-old hires the meanest marshal she can find to hunt down her father’s killer."
 categories = ["westerns"]

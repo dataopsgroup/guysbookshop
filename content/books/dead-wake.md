@@ -3,6 +3,7 @@ title = "Dead Wake"
 bookauthor = "Erik Larson"
 year = 2015
 cover = 7317226
+tones = ["#8a4a2e", "#e6bb9c"]
 date = 2026-12-16T12:00:00Z
 description = "The last voyage of the Lusitania, told from the ship and from the submarine hunting it."
 categories = ["history"]

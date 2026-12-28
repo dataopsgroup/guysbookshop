@@ -3,6 +3,7 @@ title = "Roadside Picnic"
 bookauthor = "Arkady and Boris Strugatsky"
 year = 1972
 cover = 14356127
+tones = ["#5f7a74", "#c9d8d2"]
 date = 2026-12-23T12:00:00Z
 description = "Aliens stopped by, left their trash and never noticed us. Now men risk their lives to steal it."
 categories = ["sci-fi"]

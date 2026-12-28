@@ -3,6 +3,7 @@ title = "Project Hail Mary"
 bookauthor = "Andy Weir"
 year = 2021
 cover = 14567764
+tones = ["#9a8631", "#020202"]
 date = 2026-12-27T12:00:00Z
 description = "A man wakes up alone on a spaceship with no idea who he is or why he’s there."
 categories = ["sci-fi"]

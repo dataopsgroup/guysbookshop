@@ -3,10 +3,12 @@
 .get-it .get-library:hover { opacity: .8; }
 .get-it p { margin-top: 1rem; }
 .get-it p a { color: var(--c-head); text-decoration: underline; text-underline-offset: 4px; }
-/* Book tiles: scene behind, cover standing in front */
+/* Book tiles: moire waves in the cover's colours, cover in front */
+.fg-pic .tone { position: absolute; inset: 0; background: var(--a); }
+.fg-pic .tone::after { content: ""; position: absolute; inset: 0; background: var(--b); -webkit-mask: var(--waves) center / cover no-repeat; mask: var(--waves) center / cover no-repeat; }
 .fg-pic .book {
   inset: 0; margin: auto; width: auto; height: 80%; max-width: 90%;
-  box-shadow: 3px 0 0 #efe9dc, 5px 1px 0 #cfc6b3, 0 12px 24px rgba(0,0,0,.5), 0 3px 6px rgba(0,0,0,.4);
+  box-shadow: 0 12px 24px rgba(0,0,0,.5), 0 3px 6px rgba(0,0,0,.4);
 }
 .fg-pic.size-20 .book { box-shadow: 0 2px 6px rgba(0,0,0,.5); }
 .cover-credit { padding-bottom: 1.5rem; }

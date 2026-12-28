@@ -3,6 +3,7 @@ title = "Razorblade Tears"
 bookauthor = "S. A. Cosby"
 year = 2021
 cover = 10480276
+tones = ["#a8446a", "#f2b08a"]
 date = 2026-12-26T12:00:00Z
 description = "Two ex-cons, one Black and one white, go after the people who killed their sons."
 categories = ["crime"]

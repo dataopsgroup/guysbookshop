@@ -3,6 +3,7 @@ title = "Endurance"
 bookauthor = "Alfred Lansing"
 year = 1959
 cover = 14435246
+tones = ["#8b9196", "#f0f2f4"]
 date = 2026-12-15T12:00:00Z
 description = "Shackleton’s ship is crushed by Antarctic ice. Twenty-eight men have to get themselves home."
 categories = ["history"]

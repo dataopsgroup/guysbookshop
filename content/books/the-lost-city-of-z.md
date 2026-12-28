@@ -3,6 +3,7 @@ title = "The Lost City of Z"
 bookauthor = "David Grann"
 year = 2009
 cover = 6299527
+tones = ["#3f6b3a", "#bcd6a3"]
 date = 2026-12-22T12:00:00Z
 description = "In 1925 an explorer walked into the Amazon looking for a lost city. He never came out."
 categories = ["history", "biography"]

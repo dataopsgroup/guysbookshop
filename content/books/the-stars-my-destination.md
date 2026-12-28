@@ -3,6 +3,7 @@ title = "The Stars My Destination"
 bookauthor = "Alfred Bester"
 year = 1956
 cover = 421455
+tones = ["#5d6190", "#c9cbe6"]
 date = 2026-12-24T11:00:00Z
 description = "Left to die in space, a nobody claws his way back and goes looking for the ship that passed him by."
 categories = ["sci-fi"]

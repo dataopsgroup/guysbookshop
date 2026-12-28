@@ -3,6 +3,7 @@ title = "All Systems Red"
 bookauthor = "Martha Wells"
 year = 2017
 cover = 9157148
+tones = ["#8e2f22", "#e09a88"]
 date = 2026-12-24T12:00:00Z
 description = "A security android hacks itself free, then mostly wants to be left alone to watch its shows."
 categories = ["sci-fi"]

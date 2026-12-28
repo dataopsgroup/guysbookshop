@@ -3,6 +3,7 @@ title = "Stiff"
 bookauthor = "Mary Roach"
 year = 2003
 cover = 250591
+tones = ["#c23a68", "#f7c3d3"]
 date = 2026-12-21T12:00:00Z
 description = "What happens to bodies donated to science. Much funnier than it has any right to be."
 categories = ["science"]

@@ -16,7 +16,7 @@ Covers load from Open Library when a listing has `cover = <cover ID>`. To find a
 
 To use your own image instead, remove `cover`, set `featureimage = "/images/file.jpg"` and put the file in `static/images/`.
 
-The illustrated backdrops are in `assets/scenes/`, three per genre. Business, biography and development don't have their own yet, so they borrow the literature scenes.
+Tile backgrounds are a wave pattern in two colours from the cover: `tones = ["#background", "#lines"]`. Left out, the genre default in `layouts/partials/book-tile.html` is used. The pattern is `assets/patterns/waves.svg`.
 
 Homepage text: `content/_index.md`. Menus and homepage blocks: `hugo.toml`.
 
