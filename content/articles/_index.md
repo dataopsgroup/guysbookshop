@@ -15,4 +15,13 @@ description = "Thoughts and Recommendations"
 
 [cascade.params]
   showHero = true
+[[params.upcoming]]
+  title = "Books for when you’re stuck somewhere"
+  tones = ["#7a3b2e", "#ecd2b8"]
+[[params.upcoming]]
+  title = "What British bookshops get right"
+  tones = ["#23455c", "#d6e0c8"]
+[[params.upcoming]]
+  title = "Read what isn’t familiar"
+  tones = ["#5b6b2f", "#ecdf9e"]
 +++
