@@ -9,6 +9,7 @@ description = "A young gay man moves in with a rich political family in Thatcher
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "What stayed with me was how they navigated society under their circumstances. It’s what I consider a very English novel, in that the drama is the tension between characters, things unsaid, manners, class, status, and the social norms of an era."
 +++
 
 It’s 1983. Nick Guest has just left Oxford, and he’s renting a room from the family of a friend, whose father is a newly elected Conservative MP. Nick loves the house, the money and the beautiful things. The family likes having him around, as long as nobody mentions that he’s gay.

@@ -9,6 +9,7 @@ description = "A hard-drinking ex-Jesuit and a shy grad student chase a lost gos
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I’d give this to anyone who knows their Bible, because it’s so irreverent and very funny. It’s like if *The Da Vinci Code* had a better historical basis and was a comedy."
 +++
 
 Patrick O’Hanrahan was once a star biblical scholar. Now he’s mostly a drinker with a university credit card. He’s on the trail of a first-century gospel said to be by Matthias, the disciple who replaced Judas. His university sends Lucy Dantan, a sheltered theology student from Chicago, to find him and bring him back.

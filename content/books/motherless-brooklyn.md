@@ -10,6 +10,7 @@ description = "A small-time detective with Tourette’s goes looking for the man
 categories = ["crime"]
 tags = ["contemporary"]
 read = true
+take = "Lionel’s Tourette’s did not bother me. I thought it gave the character unusual depth and made him sympathetic."
 +++
 
 Lionel Essrog grew up in a Brooklyn orphanage. Frank Minna, a neighborhood operator, picked him and three other boys to run errands and never quite explained what the business was. Now Frank has been stabbed, and Lionel wants to know who did it.
