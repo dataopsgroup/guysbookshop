@@ -9,7 +9,6 @@ date = 2026-12-28T17:18:00Z
 description = "Former Navy SEAL James Reece starts in solitary confinement. It doesn’t hold him."
 categories = ["thriller"]
 tags = ["contemporary"]
-read = true
 +++
 
 In 1980 a new congressman was shot dead in Rhode Island. More than forty years later the reasons still matter to some very powerful people. They’d like James Reece to stay locked up, and they’d like the world to come apart on schedule.

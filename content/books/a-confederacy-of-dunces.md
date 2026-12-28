@@ -9,6 +9,7 @@ description = "Ignatius J. Reilly, thirty, overeducated and living with his moth
 categories = ["literature"]
 tags = ["classics"]
 read = true
+take = "I found the whole cast of characters amusing and the story kept me going. It’s a New Orleans that no longer exists, of course, but if I am encouraging someone to read a well-regarded work, I would point him to this for sure."
 +++
 
 ## Before You Start

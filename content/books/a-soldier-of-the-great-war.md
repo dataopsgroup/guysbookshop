@@ -10,6 +10,7 @@ description = "An old man and a teenager go for a very long walk in Italy, and t
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "It’s long, but it did earn its length. It showed the horrors of WWI firsthand and the elegance of civilian life in this era, and the writing is superb overall."
 +++
 
 In August 1964, Alessandro Giuliani, a 74-year-old professor, sets out on foot for a village seventy kilometers from Rome. A young factory worker named Nicolò walks with him. On the way, Alessandro tells him his life.

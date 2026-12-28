@@ -7,7 +7,7 @@ cover = 1572313
 tones = ["#7a3427", "#e3d3b0"]
 date = 2026-12-28T17:02:00Z
 description = "A music critic who can’t stand Celine Dion spends a year trying to understand why millions love her."
-categories = ["biography"]
+categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
 +++

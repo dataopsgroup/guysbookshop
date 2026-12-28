@@ -8,7 +8,7 @@ cover = 13336080
 tones = ["#7a1f28", "#e6c45c"]
 date = 2026-12-28T17:06:00Z
 description = "A political philosopher argues that conservatism and classical liberalism are two different things."
-categories = ["history"]
+categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
 +++
