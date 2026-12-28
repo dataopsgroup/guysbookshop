@@ -14,10 +14,12 @@
 {{ partial "list-header.html" (dict "page" .) }}
 <div class="mx-auto max-w-site px-6 py-12">
   <ul class="author-index">
-    {{- $last := "" }}
+    {{- $last := "" }}{{ $letter := "" }}
+    {{- /* A to Z headings appear by themselves once the site has more than 100 books */}}
+    {{- $az := gt (len (where site.RegularPages "Params.bookauthor" "ne" nil)) 100 }}
     {{- range $i, $r := sort (sort $rows "title") "key" }}
     {{- if ne .name $last }}{{ if $i }}</li>{{ end }}
-    <li><span class="name">{{ .name }}</span>{{ $last = .name }}{{ end }}
+    <li>{{ $l := substr .key 0 1 | upper }}{{ if and $az (ne $l $letter) }}<h2 class="letter">{{ $l }}</h2>{{ $letter = $l }}{{ end }}<span class="name">{{ .name }}</span>{{ $last = .name }}{{ end }}
       <a href="{{ .page.RelPermalink }}">{{ partial "book-title.html" .page }}</a>
     {{- end }}{{ with $rows }}</li>{{ end }}
   </ul>

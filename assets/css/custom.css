@@ -65,3 +65,4 @@
 .author-index li { break-inside: avoid; margin-bottom: 1.1rem; }
 .author-index .name { display: block; font: 700 1rem/1.4 var(--font-heading); }
 .author-index a { display: block; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+.author-index .letter { font-size: 1.5rem; margin: .5rem 0; }
