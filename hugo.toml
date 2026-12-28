@@ -99,7 +99,7 @@ enableRobotsTXT = true
     parent = "nonfiction"
     weight = 6
   [[menus.main]]
-    name = "What We’re Reading"
+    name = "What We’re Reading Now"
     pageRef = "/reading"
     weight = 25
   [[menus.main]]

@@ -8,7 +8,7 @@ Add a contemporary book: `hugo new content --kind contemporary books/some-title.
 
 Add a guided classic: `hugo new content --kind classic books/some-title.md`
 
-Add a What We're Reading entry: `hugo new content --kind reading reading/some-title.md`. Set `status` to "Reading now" or "Finished"; when you finish a book, update the same entry with the review and a new date.
+Add a What We're Reading Now entry: `hugo new content --kind reading reading/some-title.md`. Set `status` to "Reading now" or "Finished"; when you finish a book, update the same entry with the review and a new date.
 
 Add an article: `hugo new content articles/some-title.md`.
 
