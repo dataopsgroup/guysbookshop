@@ -10,6 +10,7 @@ description = "Four old classmates drive back to their hometown on the same summ
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """I loved this. It’s almost Faulknerian in its descriptions. I had to reread some paragraphs a few times to make sure I understood what had happened, which might normally bother me, but this writer is very strong and I liked it. Yes, it’s bleak, but I found the whole thing believable."""
 +++
 
 New Canaan, Ohio, isn’t a real town, but you may know it. The jobs went, the pills came, and some of the boys from the football team went to Iraq and didn’t come back.

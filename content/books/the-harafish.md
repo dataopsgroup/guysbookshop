@@ -9,6 +9,9 @@ description = "Twelve or so generations of one family, running a poor neighborho
 categories = ["literature"]
 tags = ["classics"]
 read = true
+take = """I read Mahfouz a long time ago and only vaguely remember the details. What I can recall is how descriptive the books were of life in a palace and how the characters behaved toward one another.
+
+I was in a creative writing class in college at the time, and the instructor asked each of us to bring a book we liked and read a selection from it. When I read from Mahfouz, he said (I’m paraphrasing), “See, this is different. Read things from other cultures and places and times. Don’t always read what’s familiar. Reading works like this will help you be a better writer.”"""
 +++
 
 ## Before You Start

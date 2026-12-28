@@ -9,6 +9,7 @@ description = "A murder in a Jewish city in Alaska that never existed, two month
 categories = ["crime", "sci-fi"]
 tags = ["contemporary"]
 read = true
+take = """I thought the premise was very clever, and the city’s design and details were very well thought out. I don’t recall the slang being an issue, but if it was Yiddish I probably enjoyed it. Overall, a favorite over time."""
 +++
 
 In this version of history, Jewish refugees were settled in Sitka, Alaska, in the 1940s, and Israel didn’t survive. Sixty years later Sitka is a big, rough, Yiddish-speaking city, and it’s about to be handed back to the United States.
