@@ -1,0 +1,28 @@
+{{/* What We're Reading Now: current reads, then "Recently Read".
+     Current reads are the entries in content/reading/. Finished ones live in content/books/ with a
+     `finished` date, so they also show on their genre pages, shelf, All Books and search. */}}
+{{ define "main" }}
+{{- $now := .RegularPages.ByDate.Reverse }}
+{{- $done := sort (where site.RegularPages "Params.finished" "ne" nil) "Params.finished" "desc" }}
+{{ partial "list-header.html" (dict "page" . "scope" "list") }}
+{{- $body := partial "inline/reading-body.html" (dict "now" $now "done" $done) }}
+{{ partial "with-sidebar.html" (dict "page" . "body" $body) }}
+{{ end }}
+
+{{ define "partials/inline/reading-grid.html" }}
+<div class="grid gap-x-6 gap-y-10 sm:grid-cols-2">
+  {{- range . }}{{ partial "article-link/card.html" (dict "page" . "style" "plain" "excerpt" 100) }}{{ end }}
+</div>
+{{ end }}
+
+{{ define "partials/inline/reading-body.html" }}
+<section class="mb-14 last:mb-0">
+  {{- with .now }}{{ partial "inline/reading-grid.html" . }}{{ else }}<p class="text-muted">Between books right now. Check back soon.</p>{{ end }}
+</section>
+{{- with .done }}
+<section>
+  {{ partial "section-header.html" (dict "title" "Recently Read") }}
+  {{ partial "inline/reading-grid.html" (first 12 .) }}
+</section>
+{{- end }}
+{{ end }}

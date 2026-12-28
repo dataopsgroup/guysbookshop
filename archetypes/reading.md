@@ -2,7 +2,7 @@
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 bookauthor = ""
 year = 0
-# "Reading now" or "Finished"
+# When finished, see README: the file moves to content/books/
 status = "Reading now"
 date = {{ .Date }}
 draft = true
@@ -12,4 +12,4 @@ description = "One sentence for the list."
 # tones = ["#23655c", "#cfdeda"]
 +++
 
-A few sentences, or a full review once you're done.
+A few sentences on the book or why you picked it.

@@ -8,7 +8,13 @@ Add a contemporary book: `hugo new content --kind contemporary books/some-title.
 
 Add a guided classic: `hugo new content --kind classic books/some-title.md`
 
-Add a What We're Reading Now entry: `hugo new content --kind reading reading/some-title.md`. Set `status` to "Reading now" or "Finished"; when you finish a book, update the same entry with the review and a new date.
+Add a What We're Reading Now entry: `hugo new content --kind reading reading/some-title.md`. When you finish the book, move the file to `content/books/` and:
+
+- replace the text with your review
+- remove `status`, add `finished = 2027-01-15` (the day you finished) and set `date` to the same day
+- add `categories` (genres), `tags` (shelf) and `aliases = ["/reading/some-title/"]`
+
+It then shows under Recently Read, and on its genre pages, its shelf, All Books and search. For a book that already has a listing, add `finished` and the review to that listing instead and delete the reading entry.
 
 Add an article: `hugo new content articles/some-title.md`.
 
