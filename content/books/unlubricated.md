@@ -9,6 +9,7 @@ description = "A struggling actress finds a lost play and sets out to stage it, 
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I liked Nersesian’s work because I read it at a time when I felt stuck in Memphis, in the early 2000s, and he was writing about real life in New York, which was still an aspirational place to live for me. It was a bit raunchy at times, but nothing horrible."
 +++
 
 It’s New York not long after September 11. Hannah Cohn wants a real part, and she needs a place to live. She talks her way into both, not always honestly.

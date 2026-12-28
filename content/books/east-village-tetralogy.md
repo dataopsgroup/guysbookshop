@@ -10,6 +10,7 @@ description = "Four short plays about people trying to hang on to a spot in down
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I liked Nersesian’s work because I read it at a time when I felt stuck in Memphis, in the early 2000s, and he was writing about real life in New York, which was still an aspirational place to live for me. It was a bit raunchy at times, but nothing horrible."
 +++
 
 The four plays are *Rent Control*, *Writer’s Bloc*, *Plea Bargains* and *Spare Change*. They share a neighborhood, the East Village of Manhattan.

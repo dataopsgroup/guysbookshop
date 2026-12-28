@@ -9,6 +9,7 @@ description = "Mary comes home, makes dinner, and argues with her boyfriend. The
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I liked Nersesian’s work because I read it at a time when I felt stuck in Memphis, in the early 2000s, and he was writing about real life in New York, which was still an aspirational place to live for me. It was a bit raunchy at times, but nothing horrible."
 +++
 
 Mary Bellanova lives in the East Village, works temp jobs and has a pile of unfinished short stories. Her boyfriend, Primo, has died in front of the television, and she finds out how little she knew about him.

@@ -10,6 +10,7 @@ description = "A music critic who can’t stand Celine Dion spends a year trying
 categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
+take = "I knew nothing about Celine Dion beyond her songs. This helped me understand her particular segment of Canadian society and its quirks. It’s a unique view into a country that seems extremely homogenous to Americans. Plus, the title was witty."
 +++
 
 Wilson hated “My Heart Will Go On.” So he spent a year with the album it came from. He looks at Dion’s childhood in Quebec, the history of sentimental music, and the research on where taste comes from. He also talks to her fans.
