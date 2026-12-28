@@ -23,4 +23,4 @@ Time travel, heists, worn-out heroes, and a story that keeps moving.
 
 ## Good to know
 
-It’s the first of a series. The next book is *Time Siege*.
+It’s the first of a planned trilogy. The second book, *Time Siege*, came out in 2016 and leaves the story open. As of late 2026 there’s no sign of the third.
