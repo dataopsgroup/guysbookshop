@@ -6,7 +6,7 @@ We started this site as a way for men to find books they *want* to read.
 
 After visiting our local big box book store multiple times in the past years, we noticed that too many titles have little to no appeal for your average guy. We’ve noticed fewer titles BY men, too.
 
-While we have read plenty of good women writers, we feel that men deserve a space to find male writers who write in ways that appeal to them.
+Most of our picks are by men, because we feel that men deserve a space to find male writers who write in ways that appeal to them. We have read plenty of good women writers, too, and you’ll find some of them here.
 
 We are not promoting hustle bro culture. We are not pushing habits to take you to the next level. We are not looking for self-promoting authors either who are ultimately selling something. We are apolitical, too.
 
