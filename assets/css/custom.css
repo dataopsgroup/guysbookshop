@@ -12,3 +12,8 @@
 }
 .fg-pic.size-20 .book { box-shadow: 0 2px 6px rgba(0,0,0,.5); }
 .cover-credit { padding-bottom: 1.5rem; }
+/* Large cover at the top of a book's page; small scans show at their own size instead of being stretched */
+.fg-pic.book-hero { height: 500px; margin-bottom: 2.5rem; }
+.fg-pic.book-hero .book { height: auto; max-height: 86%; }
+.fg-pic.book-hero:hover img { transform: none; scale: none; }
+@media (max-width: 639px) { .fg-pic.book-hero { height: 400px; } }
