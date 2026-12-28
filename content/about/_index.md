@@ -20,6 +20,8 @@ We do not include comics or graphic novels or works heavily based on video games
 
 While our catalog includes a range of titles that suit our format, we will also include what we are reading currently and any personal reviews upon concluding a work.
 
+{{< book-tags >}}
+
 ## Need Help?
 
 Drop us a line on the Contact form anytime. We monitor email daily and are happy to respond. Sorry but we do not accept submissions of self-published works for consideration. We are not a publishing company.

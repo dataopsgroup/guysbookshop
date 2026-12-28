@@ -66,3 +66,12 @@
 .author-index .name { display: block; font: 700 1rem/1.4 var(--font-heading); }
 .author-index a { display: block; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
 .author-index .letter { font-size: 1.5rem; margin: .5rem 0; }
+
+/* About: what the tags mean */
+.book-tags { margin-top: 2.5rem; }
+.book-tags h2 { margin-top: 0; margin-bottom: 1rem; }
+.book-tags dl { display: grid; grid-template-columns: max-content 1fr; gap: 1rem 1.25rem; align-items: start; margin: 0; }
+.book-tags dt { font: 600 .85rem/1.6 var(--font-heading); }
+.book-tags dd { margin: 0; line-height: 1.6; }
+.book-tags .read-badge { position: static; width: max-content; }
+@media (max-width: 480px) { .book-tags dl { grid-template-columns: 1fr; gap: .4rem; } .book-tags dd { margin-bottom: .75rem; } }
