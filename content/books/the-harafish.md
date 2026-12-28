@@ -15,7 +15,7 @@ read = true
 
 **“Harafish” means the common people.** They’re the poor and the day laborers of the alley, and the book is on their side.
 
-**Think of it as linked tales.** It’s told in ten parts, each about a new generation. When one hero is done, another steps up, usually with some of the same faults.
+**Think of it as linked tales.** It’s told in ten parts that move down through the family. When one hero is done, another steps up, usually with some of the same faults.
 
 **Don’t try to track everyone.** The names repeat and the family tree gets crowded. Keep hold of Ashur al-Nagi, the founder. Everybody after him is measured against him.
 
