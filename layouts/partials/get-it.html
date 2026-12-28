@@ -1,8 +1,8 @@
-{{/* Library first, then stores. Search links by default; override with worldcat / bookshop / amazon in front matter. */}}
+{{/* Library first, then Bookshop.org. Search links by default; override with worldcat / bookshop in front matter. */}}
 {{- if .Params.bookauthor }}
 {{- $q := printf "%s %s" (.Params.linktitle | default .Title) .Params.bookauthor | urlquery }}
 <aside class="get-it">
   <a class="get-library" href="{{ .Params.worldcat | default (printf "https://search.worldcat.org/search?q=%s" $q) }}" target="_blank" rel="noopener">Find it at your library</a>
-  <p>Rather own a copy? <a href="{{ .Params.bookshop | default (printf "https://bookshop.org/search?keywords=%s" $q) }}" target="_blank" rel="noopener">Bookshop.org</a> or <a href="{{ .Params.amazon | default (printf "https://www.amazon.com/s?k=%s&i=stripbooks" $q) }}" target="_blank" rel="noopener">Amazon</a></p>
+  <p>Rather own a copy? <a href="{{ .Params.bookshop | default (printf "https://bookshop.org/search?keywords=%s" $q) }}" target="_blank" rel="noopener">Bookshop.org</a></p>
 </aside>
 {{- end }}

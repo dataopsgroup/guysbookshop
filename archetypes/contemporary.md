@@ -16,7 +16,6 @@ tags = ["contemporary"]
 # Optional exact links; left out, each button searches by title and author
 # worldcat = ""
 # bookshop = ""
-# amazon = ""
 +++
 
 What it is and why it’s hard to put down.
