@@ -4,6 +4,7 @@ subtitle = "On the Unmaking of Humanity"
 bookauthor = "Paul Kingsnorth"
 authorsite = "https://www.paulkingsnorth.net/"
 year = 2025
+cover = "https://images.penguinrandomhouse.com/cover/9780593850633"
 tones = ["#1f3b30", "#a8c8a0"]
 date = 2026-12-28T19:36:00Z
 description = "A writer who gave up on modern life explains what he thinks is wrong with it."

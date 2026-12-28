@@ -24,7 +24,7 @@ Genres are `categories`; the contemporary/classics shelf is `tags`.
 
 Fill in the fields, write the text, and delete the `draft = true` line. Pushing to `main` publishes the site.
 
-Covers load from Open Library when a listing has `cover = <cover ID>`. To find an ID, open the edition on openlibrary.org, right-click its cover, and copy the image address: it's the number after `/b/id/`. Without that line, or if the image fails to load, the site shows a cover drawn from the title, author and first genre. Social sharing previews always use the drawn cover.
+Covers load from Open Library when a listing has `cover = <cover ID>`. To find an ID, open the edition on openlibrary.org, right-click its cover, and copy the image address: it's the number after `/b/id/`. If Open Library has no good cover, use the publisher's image address instead, in quotes (Penguin Random House: `https://images.penguinrandomhouse.com/cover/<ISBN>`). Without that line, or if the image fails to load, the site shows a cover drawn from the title, author and first genre. Social sharing previews always use the drawn cover.
 
 To use your own image instead, remove `cover`, set `featureimage = "/images/file.jpg"` and put the file in `static/images/`.
 
