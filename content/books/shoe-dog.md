@@ -1,5 +1,6 @@
 +++
 title = "Shoe Dog"
+subtitle = "A Memoir by the Creator of Nike"
 bookauthor = "Phil Knight"
 year = 2016
 cover = 13169683

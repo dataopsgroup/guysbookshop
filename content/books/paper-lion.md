@@ -1,5 +1,6 @@
 +++
 title = "Paper Lion"
+subtitle = "Confessions of a Last-String Quarterback"
 bookauthor = "George Plimpton"
 year = 1966
 cover = 13060423

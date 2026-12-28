@@ -1,5 +1,6 @@
 +++
 title = "Zen and the Art of Motorcycle Maintenance"
+subtitle = "An Inquiry into Values"
 bookauthor = "Robert M. Pirsig"
 year = 1974
 cover = 10673266

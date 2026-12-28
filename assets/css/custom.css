@@ -47,3 +47,5 @@
 .band-dark .contact-form .cf-note { color: #a5a5a5; }
 @media (min-width: 640px) { .contact-form .cf-row { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) { .contact-band { grid-template-columns: 1fr 2fr; } }
+/* Subtitle after the colon in a book heading */
+.fg-post-title .subtitle { font-weight: 500; font-size: .82em; }

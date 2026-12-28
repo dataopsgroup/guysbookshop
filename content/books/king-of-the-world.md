@@ -1,5 +1,6 @@
 +++
 title = "King of the World"
+subtitle = "Muhammad Ali and the Rise of an American Hero"
 bookauthor = "David Remnick"
 year = 1998
 cover = 227526

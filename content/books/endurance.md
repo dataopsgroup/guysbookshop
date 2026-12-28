@@ -1,5 +1,6 @@
 +++
 title = "Endurance"
+subtitle = "Shackleton’s Incredible Voyage"
 bookauthor = "Alfred Lansing"
 year = 1959
 cover = 14435246

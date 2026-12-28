@@ -1,5 +1,6 @@
 +++
 title = "Four Thousand Weeks"
+subtitle = "Time Management for Mortals"
 bookauthor = "Oliver Burkeman"
 authorsite = "https://www.oliverburkeman.com/"
 year = 2021

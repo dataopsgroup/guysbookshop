@@ -1,5 +1,6 @@
 +++
 title = "Bad Blood"
+subtitle = "Secrets and Lies in a Silicon Valley Startup"
 bookauthor = "John Carreyrou"
 year = 2018
 cover = 15773861

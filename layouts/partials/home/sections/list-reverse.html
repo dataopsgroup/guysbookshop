@@ -10,7 +10,7 @@
                 md:before:absolute md:before:top-1/2 md:before:-mt-4 md:before:size-8 md:before:rotate-45 md:before:bg-bg
                 md:group-odd/row:before:-left-4 md:group-even/row:before:-right-4">
       {{ partial "article-meta/kicker.html" . }}
-      <h3 class="fg-post-title text-2xl mt-1"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <h3 class="fg-post-title text-2xl mt-1"><a href="{{ .RelPermalink }}">{{ partial "book-title.html" . }}</a></h3>
       <div class="mt-3">{{ partial "article-meta/basic.html" (dict "context" . "scope" "list") }}</div>
       {{ partial "article-link/excerpt.html" (dict "page" . "n" (cond (isset $.c "excerpt") $.c.excerpt 120)) }}
     </div>

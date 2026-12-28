@@ -1,0 +1,2 @@
+{{/* Title, plus ": subtitle" when front matter has one. Context: page. */}}
+{{- .Title | emojify }}{{ with .Params.subtitle }}<span class="subtitle">: {{ . }}</span>{{ end -}}

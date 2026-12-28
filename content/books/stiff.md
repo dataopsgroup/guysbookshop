@@ -1,5 +1,6 @@
 +++
 title = "Stiff"
+subtitle = "The Curious Lives of Human Cadavers"
 bookauthor = "Mary Roach"
 authorsite = "https://maryroach.net/"
 year = 2003

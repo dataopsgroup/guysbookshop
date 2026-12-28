@@ -1,5 +1,6 @@
 +++
 title = "Open"
+subtitle = "An Autobiography"
 bookauthor = "Andre Agassi"
 year = 2009
 cover = 6714053

@@ -1,5 +1,6 @@
 +++
 title = "Friday Night Lights"
+subtitle = "A Town, a Team, and a Dream"
 bookauthor = "Buzz Bissinger"
 year = 1990
 cover = 165273

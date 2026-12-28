@@ -1,5 +1,6 @@
 +++
 title = "The Feather Thief"
+subtitle = "Beauty, Obsession, and the Natural History Heist of the Century"
 bookauthor = "Kirk Wallace Johnson"
 year = 2018
 cover = 8793397

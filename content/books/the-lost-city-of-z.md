@@ -1,5 +1,6 @@
 +++
 title = "The Lost City of Z"
+subtitle = "A Tale of Deadly Obsession in the Amazon"
 bookauthor = "David Grann"
 authorsite = "https://www.davidgrann.com/"
 year = 2009

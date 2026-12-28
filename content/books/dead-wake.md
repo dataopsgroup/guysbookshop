@@ -1,5 +1,6 @@
 +++
 title = "Dead Wake"
+subtitle = "The Last Crossing of the Lusitania"
 bookauthor = "Erik Larson"
 authorsite = "https://eriklarsonbooks.com/"
 year = 2015

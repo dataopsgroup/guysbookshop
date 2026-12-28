@@ -1,5 +1,7 @@
 +++
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
+# Part after the colon, if the title has one; delete the line if not
+subtitle = ""
 bookauthor = ""
 year = 0
 # When finished, see README: the file moves to content/books/

@@ -1,5 +1,7 @@
 +++
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
+# Part after the colon, if the title has one; delete the line if not
+subtitle = ""
 bookauthor = ""
 # Official author site, linked from the name on the book page. Delete the line if there isn't one.
 # authorsite = ""

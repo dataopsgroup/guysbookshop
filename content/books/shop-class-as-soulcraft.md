@@ -1,5 +1,6 @@
 +++
 title = "Shop Class as Soulcraft"
+subtitle = "An Inquiry into the Value of Work"
 bookauthor = "Matthew B. Crawford"
 year = 2009
 cover = 6299556

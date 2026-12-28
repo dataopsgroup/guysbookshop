@@ -1,5 +1,6 @@
 +++
 title = "Moneyball"
+subtitle = "The Art of Winning an Unfair Game"
 bookauthor = "Michael Lewis"
 year = 2003
 cover = 6921489
