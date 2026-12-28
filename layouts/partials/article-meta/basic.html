@@ -1,3 +1,6 @@
-{{/* Replaces the theme's date/word-count line with "Book author · year". Context: page, or dict "context" page */}}
-{{- $p := . }}{{ if reflect.IsMap . }}{{ $p = .context }}{{ end }}
-{{- with $p.Params.bookauthor }}<div class="fg-meta items-center"><span class="text-head">{{ . }}</span>{{ with $p.Params.year }}<span>{{ . }}</span>{{ end }}</div>{{ end }}
+{{/* Replaces the theme's date/word-count line with "Book author · year". Context: page, or dict "context" page "scope" "single".
+     On the book's own page the name links to the author's official site (authorsite in front matter). */}}
+{{- $p := . }}{{ $single := false }}{{ if reflect.IsMap . }}{{ $p = .context }}{{ $single = eq .scope "single" }}{{ end }}
+{{- with $p.Params.bookauthor }}<div class="fg-meta items-center">
+{{- if and $single $p.Params.authorsite }}<a class="author-site" href="{{ $p.Params.authorsite }}" target="_blank" rel="noopener" data-new-tab-note="{{ i18n "article.opens_new_tab" }}">{{ . }}</a>{{ else }}<span class="text-head">{{ . }}</span>{{ end }}
+{{- with $p.Params.year }}<span>{{ . }}</span>{{ end }}</div>{{ end }}

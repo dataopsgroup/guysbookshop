@@ -1,6 +1,7 @@
 +++
 title = "Dead Wake"
 bookauthor = "Erik Larson"
+authorsite = "https://eriklarsonbooks.com/"
 year = 2015
 cover = 7317226
 tones = ["#8a4a2e", "#e6bb9c"]

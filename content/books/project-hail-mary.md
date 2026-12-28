@@ -1,6 +1,7 @@
 +++
 title = "Project Hail Mary"
 bookauthor = "Andy Weir"
+authorsite = "https://andyweirauthor.com/"
 year = 2021
 cover = 14567764
 tones = ["#9a8631", "#020202"]

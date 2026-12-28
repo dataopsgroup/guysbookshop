@@ -1,6 +1,8 @@
 +++
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 bookauthor = ""
+# Official author site, linked from the name on the book page. Delete the line if there isn't one.
+# authorsite = ""
 year = 0
 # Open Library cover ID: the number in the cover image address. Delete the line to use the drawn cover.
 # cover = 0

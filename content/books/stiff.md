@@ -1,6 +1,7 @@
 +++
 title = "Stiff"
 bookauthor = "Mary Roach"
+authorsite = "https://maryroach.net/"
 year = 2003
 cover = 250591
 tones = ["#c23a68", "#f7c3d3"]

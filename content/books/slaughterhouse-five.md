@@ -1,6 +1,7 @@
 +++
 title = "Slaughterhouse-Five"
 bookauthor = "Kurt Vonnegut"
+authorsite = "https://www.vonnegut.com/"
 year = 1969
 cover = 12727001
 tones = ["#1f7a74", "#e8c27a"]

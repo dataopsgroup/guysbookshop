@@ -26,3 +26,4 @@
   .bar-logo { display: none !important; }
   #site-header { --hh: 60px !important; box-shadow: 0 8px 12px -8px rgba(128,128,128,.4); }
 }
+.author-site { text-decoration: underline; text-underline-offset: 3px; }
