@@ -12,7 +12,7 @@ tags = ["classics"]
 
 ## Before You Start
 
-**They were trying to cross Antarctica.** In 1914 the South Pole had already been reached. Ernest Shackleton wanted to be first to walk across the whole continent. He never got to start.
+**They were trying to cross Antarctica.** In 1914 the South Pole had already been reached. Ernest Shackleton wanted to be first to cross the whole continent. He never got to start.
 
 **Lansing talked to the men.** He interviewed survivors and worked from their diaries, which is why you know what they ate, what they fought about and what they dreamed of.
 

@@ -11,14 +11,10 @@ categories = ["history"]
 tags = ["contemporary"]
 +++
 
-In May 1915 the *Lusitania* was crossing from New York to Liverpool, full of passengers who assumed nobody would attack an ocean liner. A German submarine was in the same waters. Larson cuts between the two as they get closer.
+In May 1915 the *Lusitania* was crossing from New York to Liverpool, full of passengers, many of whom thought a liner was safe. A German submarine was in the same waters. Larson cuts between the two as they get closer.
 
 You know what’s going to happen, and it’s still tense. The details do it: what people packed, what the U-boat smelled like, what the British knew and didn’t pass on.
 
 ## Good if you like
 
 Disaster stories, submarines, and history that moves like a thriller.
-
-## Good to know
-
-Everything in quotation marks comes from a letter, memoir or other document.

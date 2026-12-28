@@ -12,7 +12,7 @@ date = {{ .Date }}
 draft = true
 description = "One or two sentences for the card."
 # Genres (the first one sets the default colours): literature, crime, sci-fi, westerns, thriller,
-# history, business, science, biography, development
+# history, business, science, biography, sports, development
 categories = [""]
 tags = ["contemporary"]
 # Optional exact links; left out, each button searches by title and author

@@ -16,7 +16,7 @@ tags = ["classics"]
 
 **It’s a revenge plot you may know.** The bones come from *The Count of Monte Cristo*: a wronged man, a prison, a fortune, a new identity.
 
-**Gully Foyle is not a hero.** He does terrible things, including a rape early on that happens off the page. The book treats it as a crime but handles it the way a 1950s novel would. Skip this one if that’s a dealbreaker.
+**Gully Foyle is not a hero.** He does terrible things, including a rape early on that happens off the page. The book handles it the way a 1950s novel would. Skip this one if that’s a dealbreaker.
 
 ## The book
 

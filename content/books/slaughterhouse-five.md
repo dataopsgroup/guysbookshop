@@ -17,7 +17,7 @@ tags = ["classics"]
 
 **The order is scrambled on purpose.** Billy Pilgrim jumps between the war, his dull later life and an alien zoo. You don’t need to assemble a timeline. Go where it goes.
 
-**The death toll is out of date.** The book uses a figure of 135,000. Historians now put it at around 25,000.
+**The death toll is out of date.** The book uses a figure of 135,000. Historians now put it at no more than about 25,000.
 
 ## The book
 
