@@ -9,6 +9,7 @@ description = "A woman on a Caribbean island calls the police to confess. It tak
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I came across this on an episode of a long-canceled CBC show called *Hot Type*, where they reviewed books and interviewed authors. It intrigued me, so I bought it, and it did hold me. I lent it to a friend who was overwhelmed by it, but he read the whole thing. Mostly I remember just good quality writing."
 +++
 
 Mary-Mathilda is one of the most respected women in her village on Bimshire, an old nickname for Barbados. She has called in the police to confess to a crime against Mr. Bellfeels, who runs the sugar plantation. The sergeant who comes to take her statement has known her all his life, and has always loved her.

@@ -9,6 +9,7 @@ description = "After a school shooting in Texas, the town needs somebody to blam
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "It’s a comedy about the aftermath of a school shooting, and it gets away with it because the humor is so exaggerated through the dialogue and character depictions. I was living in Seattle at the time, so the Southern part was especially enjoyable."
 +++
 
 Vernon Little is fifteen, and his best friend has just killed sixteen classmates and himself. Vernon didn’t do anything. But the police, the TV crews and most of the town of Martirio, the barbecue sauce capital of Central Texas, would like a culprit, and he’s the one left.

@@ -10,6 +10,7 @@ description = "Thor, Odin and Loki in the old stories, before the comics got to 
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "A good first book, with the caveat that this is the real thing, not an MCU or Marvel superhero story. Gaiman can be dark, and he uses more complicated words at times. For someone wanting to get off the pop culture train of heroes and into the real thing, it’s a good exit into that realm."
 +++
 
 Gaiman retells the Norse myths in order, from the making of the world out of a dead giant to Ragnarok, when it all comes down. In between are the stories people half remember: how Thor got his hammer, how Odin lost his eye, and how nearly everything that goes wrong is Loki’s doing.
