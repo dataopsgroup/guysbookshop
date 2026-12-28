@@ -118,7 +118,7 @@ enableRobotsTXT = true
   description = "A curated, unpretentious reading guide for men who want to get back into reading."
   mainSections = ["books"]
   # Formspree form address, like "https://formspree.io/f/abcdwxyz". Empty hides the contact form.
-  contactForm = ""
+  contactForm = "https://formspree.io/f/mjyrlvgr"
   contactEmail = "geoff@guysbookshop.com"
   enableSearch = true
   defaultAppearance = "light"
