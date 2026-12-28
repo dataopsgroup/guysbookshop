@@ -11,6 +11,7 @@ description = "A writer moves back to Bombay after 21 years and gets to know its
 categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
+take = "What stuck with me was the city itself. And since this was written, I bet $5 it’s a totally new city once again."
 +++
 
 Mehta grew up in Bombay and left as a teenager. He came back with a family and couldn’t get the plumbing fixed. So he went out and listened: to hit men, a police interrogator, bar dancers, film people and a family giving up everything they own to become monks.

@@ -10,6 +10,7 @@ description = "How a small, ordinary town in Italy ended up running most of the 
 categories = ["history"]
 tags = ["contemporary"]
 read = true
+take = "If you’re into Rome, read this one first, for sure. Then go on to *Dynasty*."
 +++
 
 Beard covers about a thousand years, from Rome’s founding myths to the year 212, when nearly every free person in the empire became a citizen. She cares about how we know what we know, so she often stops to weigh the evidence. She also looks past the emperors to shopkeepers, slaves and wives.
@@ -20,4 +21,4 @@ Ancient history with an argument, and myths getting checked.
 
 ## Good to know
 
-SPQR stands for the Latin for “the Senate and People of Rome.” If you want battles and emperors in order, start with *Dynasty*.
+SPQR stands for the Latin for “the Senate and People of Rome.” For the emperors one by one, follow it with *Dynasty*.

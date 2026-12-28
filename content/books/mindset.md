@@ -10,6 +10,7 @@ description = "Do you think ability is fixed, or something you build? It changes
 categories = ["development"]
 tags = ["contemporary"]
 read = true
+take = "This really helped me. It was a thing I had intuited, but having words to describe it and examples to see really clarified a lot for me. I think it would be a good choice for a new reader, because reading is learning."
 +++
 
 Dweck, a Stanford psychologist, says people lean toward one of two beliefs. With a fixed mindset, every test tells you what you’re worth. With a growth mindset, it tells you what to work on. She applies it to school, sports, business, marriage and raising kids.
