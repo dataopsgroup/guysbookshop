@@ -9,6 +9,7 @@ description = "In a Finland that bans everything bad for you, a woman is hooked 
 categories = ["sci-fi"]
 tags = ["contemporary"]
 read = true
+take = "I thought it was innovative, and humorous how something so mundane was so prohibited. I picked up that perhaps Finnish culture was insular, and in this book it’s depicted as literally shut off from the rest of the world, almost like a Soviet state."
 +++
 
 This Finland runs on public health. Alcohol and tobacco are banned, and so are hot peppers. Women are sorted too. The pretty and obedient ones, called eloi, are meant for marriage. The rest are called morlocks and are put to work.

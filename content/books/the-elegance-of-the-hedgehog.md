@@ -9,6 +9,7 @@ description = "The concierge in a fancy Paris building is smarter than everyone 
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I would give this to a guy, but probably not as a first read. It’s been a while, and I can’t remember it clearly enough to sell someone on it."
 +++
 
 Renée is the concierge of an apartment building full of rich people. She plays the grumpy, TV-watching janitor they expect, and in private she reads philosophy and watches Japanese films. Upstairs lives Paloma, who is twelve, brilliant, and fed up with everyone she knows.
