@@ -5,6 +5,8 @@ subtitle = ""
 bookauthor = ""
 # Official author site, linked from the name on the book page. Delete the line if there isn't one.
 # authorsite = ""
+# Only if the last word isn't the last name, or there are two authors.
+# indexas = ["Balzac, Honoré de"]
 year = 0
 # Open Library cover ID: the number in the cover image address. Delete the line to use the drawn cover.
 # cover = 0

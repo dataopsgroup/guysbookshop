@@ -1,6 +1,7 @@
 +++
 title = "The Autobiography of Malcolm X"
 bookauthor = "Malcolm X with Alex Haley"
+indexas = ["X, Malcolm", "Haley, Alex"]
 year = 1965
 cover = 7253273
 tones = ["#2f6662", "#e8826f"]

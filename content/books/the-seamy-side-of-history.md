@@ -1,6 +1,7 @@
 +++
 title = "The Seamy Side of History"
 bookauthor = "Honoré de Balzac"
+indexas = ["Balzac, Honoré de"]
 year = 1848
 cover = 1761139
 tones = ["#4d6b1f", "#e8d79a"]

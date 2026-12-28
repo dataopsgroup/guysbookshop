@@ -59,3 +59,9 @@
 .our-take { margin-bottom: 2.5rem; padding: 1.25rem 1.5rem; border-left: 4px solid var(--c-head); background: var(--c-card); box-shadow: 0 0 32px rgba(128,128,128,.12); }
 .our-take h2 { font-size: 1.15rem; margin-bottom: .5rem; }
 .our-take p + p { margin-top: .75rem; }
+
+/* Author index */
+.author-index { columns: 20rem 3; column-gap: 3rem; }
+.author-index li { break-inside: avoid; margin-bottom: 1.1rem; }
+.author-index .name { display: block; font: 700 1rem/1.4 var(--font-heading); }
+.author-index a { display: block; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }

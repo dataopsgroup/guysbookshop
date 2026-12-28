@@ -35,3 +35,5 @@ The contact form (About page and footer) posts to the Formspree address in `cont
 Homepage text: `content/_index.md`. Menus and homepage blocks: `hugo.toml`.
 
 The theme is MIT licensed. The logo is `assets/logo.svg`, set in Young Serif. The cover font (Archivo Black) and Young Serif are under the SIL Open Font License 1.1.
+
+The Index page builds itself from `bookauthor`, using the last word as the last name. Where that is wrong, or a book has two authors, add `indexas = ["Last, First", "Last, First"]`.

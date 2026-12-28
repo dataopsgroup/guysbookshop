@@ -115,6 +115,10 @@ enableRobotsTXT = true
     name = "About"
     pageRef = "/about"
     weight = 30
+  [[menus.main]]
+    name = "Index"
+    pageRef = "/author-index"
+    weight = 35
   [[menus.footer]]
     name = "Contemporary"
     pageRef = "/tags/contemporary"

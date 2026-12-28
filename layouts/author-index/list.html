@@ -1,0 +1,25 @@
+{{/* Index: every author, "Last, First", with links to their books. Builds itself from bookauthor.
+     The last word of the name counts as the last name; `indexas` in front matter overrides that (or lists co-authors). */}}
+{{ define "main" }}
+{{- $rows := slice }}
+{{- range where site.RegularPages "Params.bookauthor" "ne" nil }}
+  {{- $p := . }}
+  {{- $names := .Params.indexas }}
+  {{- if not $names }}
+    {{- $w := split .Params.bookauthor " " }}{{ $n := sub (len $w) 1 }}
+    {{- $names = slice (cond (gt $n 0) (printf "%s, %s" (index $w $n) (delimit (first $n $w) " ")) .Params.bookauthor) }}
+  {{- end }}
+  {{- range $names }}{{ $rows = $rows | append (dict "name" . "key" (. | anchorize | lower) "title" $p.Title "page" $p) }}{{ end }}
+{{- end }}
+{{ partial "list-header.html" (dict "page" .) }}
+<div class="mx-auto max-w-site px-6 py-12">
+  <ul class="author-index">
+    {{- $last := "" }}
+    {{- range $i, $r := sort (sort $rows "title") "key" }}
+    {{- if ne .name $last }}{{ if $i }}</li>{{ end }}
+    <li><span class="name">{{ .name }}</span>{{ $last = .name }}{{ end }}
+      <a href="{{ .page.RelPermalink }}">{{ partial "book-title.html" .page }}</a>
+    {{- end }}{{ with $rows }}</li>{{ end }}
+  </ul>
+</div>
+{{ end }}
