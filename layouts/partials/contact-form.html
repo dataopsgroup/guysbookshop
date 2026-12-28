@@ -1,0 +1,16 @@
+{{/* Contact form. Context: a short name that keeps field ids unique ("footer", "about").
+     Posts to params.contactForm in hugo.toml; without it no form is shown. Works without JavaScript too. */}}
+{{- with site.Params.contactForm }}
+<form class="contact-form" action="{{ . }}" method="post" data-contact>
+  <div class="cf-row">
+    <label for="cf-{{ $ }}-name">Name<input id="cf-{{ $ }}-name" type="text" name="name" autocomplete="name" required maxlength="100"></label>
+    <label for="cf-{{ $ }}-email">Email<input id="cf-{{ $ }}-email" type="email" name="email" autocomplete="email" required maxlength="200"></label>
+  </div>
+  <label for="cf-{{ $ }}-message">Message<textarea id="cf-{{ $ }}-message" name="message" rows="5" required maxlength="5000"></textarea></label>
+  <input type="hidden" name="_subject" value="Message from guysbookshop.com">
+  <div class="cf-trap" aria-hidden="true"><label>Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <button type="submit">Send</button>
+  <p class="cf-note">Your details are only used to reply to you. The form is handled by Formspree.</p>
+  <p class="cf-status" role="status" aria-live="polite"></p>
+</form>
+{{- end }}

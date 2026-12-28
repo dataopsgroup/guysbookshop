@@ -1,1 +1,16 @@
 <p class="cover-credit mx-auto max-w-site px-6 pb-6 font-heading text-xs text-muted">Book covers via <a class="underline underline-offset-2 hover:text-head" href="https://openlibrary.org/" target="_blank" rel="noopener">Open Library</a>. Cover art belongs to its publishers and artists.</p>
+{{- if site.Params.contactForm }}
+<script>
+document.querySelectorAll("[data-contact]").forEach(f => f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const b = f.querySelector("button"), s = f.querySelector(".cf-status");
+  b.disabled = true; s.textContent = "Sending…";
+  try {
+    const r = await fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } });
+    if (!r.ok) throw 0;
+    f.reset(); s.textContent = "Thanks. Your message has been sent.";
+  } catch { s.textContent = "Sorry, that didn’t send. Please try again, or email {{ site.Params.contactEmail }}."; }
+  b.disabled = false;
+}));
+</script>
+{{- end }}

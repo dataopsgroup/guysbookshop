@@ -21,3 +21,5 @@ For curiosity, story and enjoyment: smart, fast, voice-driven fiction, noir, sci
 ## Getting a copy
 
 Every listing points to your library first, through WorldCat. If you’d rather own it, there’s a link to Bookshop.org underneath.
+
+{{< contact-form >}}
