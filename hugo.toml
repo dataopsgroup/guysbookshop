@@ -133,9 +133,14 @@ enableRobotsTXT = true
   # Formspree form address, like "https://formspree.io/f/abcdwxyz". Empty hides the contact form.
   contactForm = "https://formspree.io/f/mjyrlvgr"
   contactEmail = "geoff@guysbookshop.com"
+  # Picture shown when a page without its own image is shared
+  defaultSocialImage = "share.jpg"
   enableSearch = true
   defaultAppearance = "light"
   autoSwitchAppearance = true
+
+  [params.social]
+    twitter = "guysbookshop"
 
   [params.author]
     name = "Guy’s Bookshop"
