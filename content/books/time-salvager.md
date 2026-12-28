@@ -10,7 +10,7 @@ description = "A convict robs the past to keep the future running. Then he bring
 categories = ["sci-fi"]
 tags = ["contemporary"]
 read = true
-take = "I liked this a lot. It’s a unique premise, with the future time traveling to pull back artifacts from the past, and what the Earth is like in their time at what almost feels like the end of humankind. Chu is a favorite writer now."
+take = "I liked this a lot. It’s a unique premise, with the future time traveling to pull back artifacts from the past, and what the Earth is like in their time at what almost feels like the end of humankind. Chu is a favorite writer now. Book three is what we need."
 +++
 
 Centuries from now, Earth is poisoned and people are scraping by across the solar system. They survive on salvage from the past. James Griffin-Mars is a chronman, a criminal recruited to jump back to places just before they’re destroyed and take what won’t be missed.
