@@ -9,7 +9,7 @@ date = 2026-12-28T17:16:00Z
 description = "A teenage con artist in an Indian slum gets an alien stuck in her head, and not one of the good ones."
 categories = ["sci-fi"]
 tags = ["contemporary"]
-read = true
+take = "I gave up on this one. Chu is a favorite writer, and I thought the *Tao* trilogy he launched with was great, but this felt like continuing the franchise because the trilogy did well."
 +++
 
 Two factions of aliens have been living inside people for centuries, and their war has wrecked much of the world. Ella Patel gets by in Crate Town, a slum made of shipping containers, by stealing and running scams.

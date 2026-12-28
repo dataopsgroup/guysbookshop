@@ -9,6 +9,7 @@ description = "A young man who has wasted his money rents a room in Paris and fi
 categories = ["literature"]
 tags = ["classics"]
 read = true
+take = "I’ve been a fan of Balzac for a long time. Earlier in life I went through a period of reading classic lit for enjoyment and found him, and I feel I learned a lot about human psychology and behavior by reading him. He’s accessible, and his characters are not two-dimensional. I admire how prolific he was, which I later found out was because he was always broke."
 +++
 
 ## Before You Start

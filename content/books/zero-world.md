@@ -10,6 +10,7 @@ description = "An assassin whose memory is wiped after every job follows a targe
 categories = ["sci-fi"]
 tags = ["contemporary"]
 read = true
+take = "Page-turner for sure. Great premise, and really well told. In fact, I think it would make a good film or short series. Quite enjoyable."
 +++
 
 Peter Caswell is very good at killing people, or so he’s told. An implant erases his memory after each mission, so he never has to live with any of it.
