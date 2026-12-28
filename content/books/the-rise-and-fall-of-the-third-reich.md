@@ -3,6 +3,7 @@ title = "The Rise and Fall of the Third Reich"
 subtitle = "A History of Nazi Germany"
 bookauthor = "William L. Shirer"
 year = 1960
+cover = 15354441
 tones = ["#2b2b2e", "#b9a98a"]
 date = 2026-12-28T19:54:00Z
 description = "A reporter who was in Berlin for much of it tells how Hitler took power and what followed."
