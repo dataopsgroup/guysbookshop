@@ -9,6 +9,7 @@ description = "A painter, a critic and a new arrival from Idaho collide in the d
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "Enjoyable, but pretty lite too. For 1980s New York, I feel like *Plays Well with Others* was the better depiction."
 +++
 
 It’s 1980 in SoHo, when artists could still afford it. James Bennett is an art critic whose senses are crossed: he tastes and feels what he sees, and it makes him very good at his job. Raul Engales is a painter who left Argentina and is about to become famous. Lucy has just arrived from small-town Idaho.

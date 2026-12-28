@@ -10,6 +10,7 @@ description = "Three young artists have the time of their lives in 1980s New Yor
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I feel like this was the better depiction of 1980s New York, next to *Tuesday Nights in 1980*. It got the grit, the wit, the texture and the emotions right."
 +++
 
 Hartley Mims Jr. comes to New York from small-town North Carolina in 1980 to be a writer. He finds his people fast: Robert, a composer working on a symphony about the *Titanic*, and Angie, an outrageous painter. They’re broke, talented and sure they’re about to be famous.

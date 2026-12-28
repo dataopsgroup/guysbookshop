@@ -10,6 +10,7 @@ description = "A reckless banker builds a mansion next door to a retired teacher
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "I didn’t take sides, but I liked the storytelling inside East Coast affluent lives and homes. Good writing, too."
 +++
 
 Doug Fanning is a Navy veteran who has helped turn a sleepy Boston bank into a giant by taking risks he keeps quiet about. He puts up a huge new house in a rich Massachusetts town, on land that Charlotte Graves’s grandfather left to the public.
