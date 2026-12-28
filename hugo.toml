@@ -222,11 +222,19 @@ enableRobotsTXT = true
       band = "light"
 
     [[params.homepage.sections]]
+      type = "grid-boxed-3"
+      categories = ["sports"]
+      posts = 3
+      title = "Sports"
+      url = "/genres/sports/"
+
+    [[params.homepage.sections]]
       type = "list-2"
       categories = ["science"]
       posts = 2
       title = "Science"
       url = "/genres/science/"
+      band = "light"
 
     [[params.homepage.sections]]
       type = "grid-boxed-3"
@@ -234,7 +242,6 @@ enableRobotsTXT = true
       posts = 3
       title = "Development"
       url = "/genres/development/"
-      band = "light"
 
   [params.sidebar]
     position = "right"

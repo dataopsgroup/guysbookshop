@@ -2,24 +2,26 @@
 title = "About"
 +++
 
-Guy’s Bookshop is a reading guide for men who want to get back into reading. Think of it as a quiet neighborhood paperback shop: come in, look around, leave with one book you actually want to read.
+We started this site as a way for men to find books they *want* to read.
 
-Maybe you used to read and then work and screens took over. Maybe reading always felt like homework. Either way, there’s nothing to catch up on.
+After visiting our local big box book store multiple times in the past years, we noticed that too many titles have little to no appeal for your average guy. We’ve noticed fewer titles BY men, too.
 
-## How the shelves work
+While we have read plenty of good women writers, we feel that men deserve a space to find male writers who write in ways that appeal to them.
 
-Browse by genre, or by shelf:
+We are not promoting hustle bro culture. We are not pushing habits to take you to the next level. We are not looking for self-promoting authors either who are ultimately selling something. We are apolitical, too.
 
-**[Contemporary & Living Writers](/tags/contemporary/)** is the easy way in. The pacing and the humor are familiar, and you’ll know within a chapter or two if a book is for you.
+We simply want good storytelling to find its way into men’s lives in a meaningful way. Out of the hundreds of books in our personal library, we have plenty more to read still just waiting on us. With a good book, you are never alone.
 
-**[Guided Classics](/tags/classics/)** are older books that are still a great time. Each one opens with a short “Before You Start” section covering what a reader at the time would have known and you might not.
+## What We Offer
 
-## How books get picked
+We cover titles in fiction and nonfiction alike with an emphasis on contemporary writers and classic authors.
 
-For curiosity, story and enjoyment: smart, fast, voice-driven fiction, noir, sci-fi and weird nonfiction. Most of the writers are men, alongside some standout women. Nothing is here because it’s good for you.
+We do not include comics or graphic novels or works heavily based on video games. We feel those works are outside the scope of our goals. By all means, if those works appeal to you, we encourage you to read them!
 
-## Getting a copy
+While our catalog includes a range of titles that suit our format, we will also include what we are reading currently and any personal reviews upon concluding a work.
 
-Every listing points to your library first, through WorldCat. If you’d rather own it, there’s a link to Bookshop.org underneath.
+## Need Help?
+
+Drop us a line on the Contact form anytime. We monitor email daily and are happy to respond. Sorry but we do not accept submissions of self-published works for consideration. We are not a publishing company.
 
 {{< contact-form >}}
