@@ -1,6 +1,6 @@
 +++
 title = "Articles"
-description = "Longer pieces on books and reading."
+description = "Thoughts and Recommendations"
 [cascade.params]
   showHero = true
 +++
