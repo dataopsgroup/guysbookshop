@@ -1,0 +1,195 @@
+@import "tailwindcss" source(none);
+@import "./chroma.css";
+@source "../../layouts";
+@source "../js";
+
+/* Dark mode never matches print: pages print light even when the reader is in dark mode */
+@custom-variant dark {
+  @media not print {
+    &:where(.dark, .dark *) { @slot; }
+  }
+}
+
+/* Design tokens, swappable per scope (.band-dark) */
+:root {
+  --c-bg: #ffffff;
+  --c-head: #050505;
+  --c-body: #444444;
+  --c-muted: #666666;
+  --c-accent: #666666;
+  --c-btn: #050505;
+  --c-line: rgba(128, 128, 128, 0.15);
+  --c-card: #ffffff;
+  --font-cjk: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC";
+}
+@media not print {
+  .dark,
+  .band-dark {
+    --c-bg: #161616;
+    --c-head: #ffffff;
+    --c-body: #dddddd;
+    --c-muted: #888888;
+    --c-accent: #888888;
+    --c-btn: #333333;
+    --c-line: rgba(128, 128, 128, 0.25);
+    --c-card: #111111;
+  }
+  .band-dark { --c-bg: #050505; }
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-head: var(--c-head);
+  --color-body: var(--c-body);
+  --color-muted: var(--c-muted);
+  --color-accent: var(--c-accent);
+  --color-btn: var(--c-btn);
+  --color-line: var(--c-line);
+  --color-card: var(--c-card);
+}
+@theme {
+  /* Latin fonts first, then --font-cjk (params.cjkFont): CJK characters fall through to it, while
+     Latin letters and punctuation (incl. ' ‘ ’) stay in the Latin font. */
+  --font-heading: "Montserrat", var(--font-cjk), ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Archivo", "Montserrat", var(--font-cjk), ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Roboto", var(--font-cjk), ui-sans-serif, system-ui, sans-serif;
+  --container-site: 1140px;
+}
+
+@layer base {
+  html { font-size: 15px; scroll-padding-top: 100px; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body { @apply bg-bg text-body font-body leading-relaxed antialiased; }
+  h1, h2, h3, h4, h5, h6 { @apply font-heading font-bold text-head leading-snug; }
+  a { @apply transition-colors; }
+  /* Links that invert on hover (dark fill, light text) swap instantly: a cross-fade passes through
+     grey-on-grey halfway and the label seems to flicker */
+  a[class*="hover:bg-head"] { transition: none; }
+  .icon { display: inline-flex; vertical-align: middle; }
+  .icon svg { height: 1em; width: 1em; fill: currentColor; }
+}
+
+@layer components {
+  /* Section title: text with a rule on both sides, or only after it (.aligned) */
+  .fg-title { @apply flex items-center gap-4 mb-8 font-heading font-bold text-lg; }
+  .fg-title::before, .fg-title::after { content: ""; @apply flex-1 h-px bg-line; }
+  .fg-title.aligned::before { display: none; }
+  .fg-title .t { @apply py-1 text-head; }
+  .fg-title a.t:hover { @apply text-accent; }
+  .fg-title.modern::before, .fg-title.modern::after { @apply h-[3px] bg-head; }
+  .fg-title.modern .t { @apply px-4 bg-head text-bg; }
+  .fg-title.modern a.t:hover { @apply bg-accent text-bg; }
+  .fg-title.boxed .t { @apply px-4 border-[3px] border-current; }
+
+  /* Post card typography */
+  .fg-cat { @apply font-heading font-semibold text-xs uppercase tracking-wide text-accent; }
+  .fg-cat a:hover { @apply text-head; }
+  .fg-post-title { @apply font-title font-bold leading-[1.4] text-head; }
+  .fg-post-title a:hover { @apply text-accent; }
+  .fg-meta { @apply font-heading font-medium text-xs text-muted flex flex-wrap gap-x-3 gap-y-1; }
+  .fg-meta a { @apply text-head hover:text-accent; }
+  .fg-excerpt { @apply text-muted text-sm mt-2; }
+  .fg-pic { @apply relative block overflow-hidden bg-line; }
+  .fg-pic img { @apply absolute inset-0 w-full h-full object-cover transition-transform duration-500; }
+  .fg-pic:hover img { @apply scale-105; }
+
+  /* List reverse: picture/text alternate, with a diamond notch on the seam */
+  .fg-reverse > article:nth-child(even) { @apply md:flex-row-reverse; }
+  .fg-reverse .fg-notch::before {
+    content: ""; @apply hidden md:block absolute top-1/2 -mt-4 -left-4 size-8 rotate-45 bg-bg z-10;
+  }
+  .fg-reverse > article:nth-child(even) .fg-notch::before { @apply left-auto -right-4; }
+
+  /* Article body */
+  .article-content { @apply text-base leading-[1.9] text-body; }
+  .article-content > * + * { @apply mt-5; }
+  .article-content > :first-child { @apply mt-0; }
+  .article-content h2 { @apply text-2xl mt-10; }
+  .article-content h3 { @apply text-xl mt-8; }
+  .article-content h4 { @apply text-lg mt-6; }
+  .article-content a { @apply text-head underline decoration-accent underline-offset-4 hover:text-accent; }
+  /* Footnote markers (Goldmark): accent colour, no underline */
+  .article-content :is(a.footnote-ref, a.footnote-backref) { @apply text-accent no-underline hover:text-head; }
+  .article-content ul { @apply list-disc pl-6; }
+  .article-content ol { @apply list-decimal pl-6; }
+  .article-content li + li { @apply mt-1; }
+  .article-content li::marker { @apply text-accent; }
+  .article-content blockquote { @apply border-l-[3px] border-head pl-5 italic text-head; }
+  :where(.article-content) img { @apply max-w-full h-auto mx-auto; }
+  .article-content figure figcaption { @apply text-center text-sm text-muted mt-2; }
+  .article-content :not(pre) > code { @apply px-1.5 py-0.5 bg-line rounded text-[0.9em]; }
+  .article-content pre { @apply p-4 overflow-x-auto border border-line text-sm leading-relaxed; }
+  .article-content table { @apply w-full text-sm border-collapse; }
+  .article-content th, .article-content td { @apply border border-line px-3 py-2 text-left; }
+  .article-content hr { @apply border-line my-10; }
+  .article-content :is(h1, h2, h3, h4, h5, h6) { scroll-margin-top: 110px; }
+
+  /* Code blocks: copy button (main.js) and optional title */
+  .highlight-wrapper .codeblock-title + .highlight pre,
+  .highlight-wrapper .codeblock-title + pre { @apply rounded-t-none mt-0; }
+  .copy-button {
+    @apply absolute top-2 right-2 z-10 px-2 py-1 font-heading font-semibold text-[11px] uppercase tracking-wide
+           bg-black/60 text-white opacity-0 pointer-events-none transition-opacity cursor-pointer;
+  }
+  /* Hidden with opacity (not visibility) so it stays keyboard-focusable; pointer-events lets taps through while hidden */
+  .highlight-wrapper:hover .copy-button, .copy-button:focus-visible { @apply opacity-100 pointer-events-auto; }
+  .highlight-wrapper:has(.codeblock-title) .copy-button { @apply top-11; }
+
+  /* Admonitions (GitHub alerts): tinted panel + coloured left rule */
+  .admonition { --adm: #777777; @apply my-6 border-l-4 px-5 py-4; border-color: var(--adm); background: color-mix(in srgb, var(--adm) 8%, transparent); }
+  .admonition[data-type="note"], .admonition[data-type="info"] { --adm: #2f6fdf; }
+  .admonition[data-type="tip"], .admonition[data-type="success"] { --adm: #1f9d55; }
+  .admonition[data-type="important"], .admonition[data-type="abstract"] { --adm: #8a4fd8; }
+  .admonition[data-type="warning"], .admonition[data-type="question"] { --adm: #d08700; }
+  .admonition[data-type="caution"], .admonition[data-type="danger"], .admonition[data-type="failure"], .admonition[data-type="bug"] { --adm: #d8344a; }
+  .admonition-title { @apply flex items-center gap-2 font-heading font-semibold text-sm uppercase tracking-wide; color: var(--adm); }
+  .admonition-content { @apply mt-2 text-body; }
+  .admonition-content > * + * { @apply mt-3; }
+
+  /* TOC (sidebar + mobile) */
+  .fg-toc ul { @apply flex flex-col; }
+  .fg-toc ul ul { @apply pl-4; }
+  /* Every link reserves the indicator's room (pl-[0.6rem]) and active "bold" is a text-shadow,
+     so highlighting never changes text width or line wrapping. */
+  .fg-toc li a { @apply block py-1.5 pl-[0.6rem] border-b border-line text-body hover:text-accent; }
+  .fg-toc li a.active { @apply text-head; box-shadow: inset 3px 0 0 var(--c-head); text-shadow: 0.35px 0 0 currentColor; }
+
+  /* Shortcode blocks (.not-prose) opt out of article typography */
+  .article-content :is(a, ul, ol):is(.not-prose, .not-prose *) { text-decoration: none; list-style: none; padding-left: 0; }
+  .article-content :is(li, h1, h2, h3, h4, h5, h6):is(.not-prose *) { margin-top: 0; }
+  .article-content img:is(.not-prose, .not-prose *) { margin: 0; }
+  /* Captions start with a small up-pointing triangle */
+  :is(.article-content figcaption, .fg-lightbox figcaption):not(:empty)::before {
+    content: "▲"; margin-right: 0.4em; font-size: 0.75em; font-family: "Segoe UI Symbol", "Apple Symbols", sans-serif; vertical-align: 0.1em;
+  }
+  .article-content figcaption > p:only-child { display: inline; }
+
+  /* Gallery lightbox (main.js) */
+  .gallery img { cursor: zoom-in; }
+  .fg-lightbox { @apply fixed inset-0 z-[90] flex items-center justify-center bg-black/90 opacity-0 invisible transition-[opacity,visibility] duration-300; }
+  .fg-lightbox.open { @apply opacity-100 visible; }
+  .fg-lightbox figure { @apply flex flex-col items-center max-w-[92vw] scale-95 transition-transform duration-300; cursor: zoom-out; }
+  .fg-lightbox.open figure { @apply scale-100; }
+  .fg-lightbox img { @apply max-w-[92vw] max-h-[82vh] object-contain transition-opacity duration-200; }
+  .fg-lightbox img.is-loading { @apply opacity-0; }
+  .fg-lightbox figcaption { @apply mt-3 text-center text-sm text-white/80; }
+  .fg-lightbox :is(.fg-lb-prev, .fg-lb-next, .fg-lb-close) { @apply absolute flex items-center justify-center size-12 text-white/70 text-4xl hover:text-white transition-colors; }
+  .fg-lb-prev { @apply left-3 top-1/2 -translate-y-1/2; }
+  .fg-lb-next { @apply right-3 top-1/2 -translate-y-1/2; }
+  .fg-lb-close { @apply top-3 right-3 text-3xl!; }
+  .fg-lb-count { @apply absolute top-6 left-6 font-heading text-xs font-semibold tracking-widest text-white/70; }
+  @media (prefers-reduced-motion: reduce) { .fg-lightbox, .fg-lightbox figure, .fg-lightbox img { transition: none; } }
+
+  .fg-typeit::after { content: "|"; margin-left: 1px; animation: fg-blink 1s steps(1) infinite; }
+  @keyframes fg-blink { 50% { opacity: 0; } }
+
+  /* Zen mode (article.showZenMode): hide the sidebar, centre a reading column */
+  .zen-mode [data-sidebar] { display: none !important; } /* must beat the TOC sidebar's lg:block utility */
+  .zen-mode [data-main] { @apply max-w-3xl mx-auto; }
+
+  /* New-tab note from render-link.html: generated content keeps it out of .Plain, search, RSS and word count, but in the accessible name */
+  a[data-new-tab-note]::after { content: " (" attr(data-new-tab-note) ")"; @apply sr-only; }
+}
+
+/* medium-zoom overlay above the sticky header */
+.medium-zoom-overlay, .medium-zoom-image--opened { z-index: 80; }

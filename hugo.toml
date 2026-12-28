@@ -1,0 +1,186 @@
+baseURL = "https://guysbookshop.com/"
+locale = "en-US"
+title = "Guy’s Bookshop"
+theme = "hugo-theme-foliogrid"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 12
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[permalinks]
+  [permalinks.page]
+    books = "/books/:contentbasename/"
+  [permalinks.taxonomy]
+    categories = "/genres/"
+    tags = "/shelves/"
+  [permalinks.term]
+    categories = "/genres/:contentbasename/"
+    tags = "/shelves/:contentbasename/"
+
+[related]
+  includeNewer = true
+  threshold = 50
+  [[related.indices]]
+    name = "categories"
+    weight = 100
+  [[related.indices]]
+    name = "tags"
+    weight = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[menus]
+  [[menus.main]]
+    name = "Fiction"
+    pageRef = "/categories/fiction"
+    weight = 10
+  [[menus.main]]
+    name = "Crime"
+    pageRef = "/categories/crime"
+    weight = 20
+  [[menus.main]]
+    name = "Sci-Fi"
+    pageRef = "/categories/sci-fi"
+    weight = 30
+  [[menus.main]]
+    name = "Westerns"
+    pageRef = "/categories/westerns"
+    weight = 40
+  [[menus.main]]
+    name = "History"
+    pageRef = "/categories/history"
+    weight = 50
+  [[menus.main]]
+    name = "Weird Nonfiction"
+    pageRef = "/categories/weird-nonfiction"
+    weight = 60
+  [[menus.main]]
+    name = "Shelves"
+    identifier = "shelves"
+    weight = 70
+  [[menus.main]]
+    name = "Contemporary & Living Writers"
+    pageRef = "/tags/contemporary"
+    parent = "shelves"
+    weight = 1
+  [[menus.main]]
+    name = "Guided Classics"
+    pageRef = "/tags/classics"
+    parent = "shelves"
+    weight = 2
+  [[menus.main]]
+    name = "All Books"
+    pageRef = "/books"
+    parent = "shelves"
+    weight = 3
+  [[menus.footer]]
+    name = "All Books"
+    pageRef = "/books"
+  [[menus.footer]]
+    name = "About"
+    pageRef = "/about"
+
+[params]
+  description = "A curated, unpretentious reading guide for men who want to get back into reading."
+  mainSections = ["books"]
+  enableSearch = true
+  defaultAppearance = "light"
+  autoSwitchAppearance = true
+
+  [params.author]
+    name = "Guy’s Bookshop"
+    bio = "Pick up one good book. No homework."
+
+  [params.header]
+    layout = "fixed-fill"
+
+  [params.article]
+    showDate = false
+    showAuthor = false
+    showWordCount = false
+    showReadingTime = false
+    showBreadcrumbs = true
+    showRelatedContent = true
+    showTaxonomies = true
+    showTableOfContents = false
+
+  [params.list]
+    showCards = true
+    cardView = true
+    showSummary = true
+
+  [params.homepage]
+    layout = "magazine"
+    kicker = "categories"
+
+    [[params.homepage.sections]]
+      type = "intro"
+      header = "none"
+
+    [[params.homepage.sections]]
+      type = "grid-boxed-3"
+      categories = ["fiction"]
+      posts = 3
+      title = "Fiction"
+      url = "/genres/fiction/"
+
+    [[params.homepage.sections]]
+      type = "columns"
+      [[params.homepage.sections.main]]
+        type = "list-reverse"
+        categories = ["crime"]
+        posts = 3
+        title = "Crime & Thrillers"
+        url = "/genres/crime/"
+      [[params.homepage.sections.side]]
+        type = "list"
+        tags = ["classics"]
+        posts = 7
+        ratio = "none"
+        excerpt = 0
+        title = "Guided Classics"
+        url = "/shelves/classics/"
+
+    [[params.homepage.sections]]
+      type = "grid-boxed-3"
+      categories = ["sci-fi"]
+      posts = 3
+      title = "Sci-Fi"
+      url = "/genres/sci-fi/"
+      band = "light"
+
+    [[params.homepage.sections]]
+      type = "grid-boxed-3"
+      categories = ["westerns"]
+      posts = 3
+      title = "Westerns"
+      url = "/genres/westerns/"
+
+    [[params.homepage.sections]]
+      type = "grid-boxed-3"
+      categories = ["history"]
+      posts = 3
+      title = "History"
+      url = "/genres/history/"
+      band = "light"
+
+    [[params.homepage.sections]]
+      type = "grid-boxed-3"
+      categories = ["weird-nonfiction"]
+      posts = 3
+      title = "Weird Nonfiction"
+      url = "/genres/weird-nonfiction/"
+
+  [params.sidebar]
+    position = "right"
+    [[params.sidebar.widgets]]
+      type = "terms"
+      taxonomy = "categories"
+    [[params.sidebar.widgets]]
+      type = "terms"
+      taxonomy = "tags"

@@ -1,0 +1,54 @@
+{{/* Header bar: menu button (small screens), logo / site title, main menu, tools.
+     Params: logo, secondaryLogo (dark), disableTextInHeader, highlightCurrentMenuArea, enableSearch,
+     footer.showAppearanceSwitcher. Height follows --hh, set by header/frame.html. */}}
+{{- $page := . }}
+<div class="relative flex items-center justify-center h-(--hh) px-6 lg:px-12 transition-[height] duration-300">
+  <button type="button" data-drawer-open class="lg:hidden absolute left-6 flex items-center gap-2 font-heading font-semibold uppercase text-sm text-head" aria-label="{{ i18n "foliogrid.menu" }}" aria-expanded="false">
+    <span class="text-2xl">{{ partial "icon.html" "bars" }}</span><span class="hidden sm:inline">{{ i18n "foliogrid.menu" }}</span>
+  </button>
+  <a href="{{ site.Home.RelPermalink }}" rel="home" class="lg:absolute lg:left-12 flex items-center gap-3 font-heading font-bold text-xl text-head whitespace-nowrap">
+    {{- with site.Params.logo }}
+      <img src="{{ . | strings.TrimPrefix "/" | relURL }}" alt="{{ site.Title }}" class="nozoom max-h-10 lg:max-h-14 {{ if site.Params.secondaryLogo }}dark:hidden{{ end }}">
+      {{- with site.Params.secondaryLogo }}<img src="{{ . | strings.TrimPrefix "/" | relURL }}" alt="{{ site.Title }}" class="nozoom max-h-10 lg:max-h-14 hidden dark:block">{{ end }}
+    {{- end }}
+    {{- if not (and site.Params.logo site.Params.disableTextInHeader) }}<span>{{ site.Title }}</span>{{ end -}}
+  </a>
+  <nav class="hidden lg:flex h-full font-heading font-semibold uppercase text-sm" aria-label="{{ i18n "nav.main_menu" }}">
+    {{- range site.Menus.main }}
+      {{- $active := and site.Params.highlightCurrentMenuArea (or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .)) }}
+      <div class="group relative flex">
+        {{- $cls := printf "flex items-center gap-1 px-4 %s" (cond $active "text-accent" "text-head hover:text-accent") }}
+        {{- $label := partial "inline/menu-label.html" . }}
+        {{- if .URL }}
+        <a href="{{ .URL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener" data-new-tab-note="{{ i18n "article.opens_new_tab" }}"{{ end }} class="{{ $cls }}"{{ if .HasChildren }} aria-haspopup="true"{{ end }}>{{ $label }}</a>
+        {{- else }}{{/* a dropdown parent with no page of its own */}}
+        <button type="button" class="{{ $cls }} font-semibold uppercase cursor-pointer" aria-haspopup="true">{{ $label }}</button>
+        {{- end }}
+        {{- if .HasChildren }}
+        <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block min-w-52 py-2 bg-bg border border-line shadow-[0_8px_32px_rgba(0,0,0,0.12)] normal-case">
+          {{- range .Children }}<a href="{{ .URL }}" class="block px-5 py-2 text-head hover:text-accent">{{ .Name }}</a>{{ end }}
+        </div>
+        {{- end }}
+      </div>
+    {{- end }}
+  </nav>
+  <div class="absolute right-6 lg:right-12 flex items-center gap-4 text-head">
+    <div class="hidden xl:flex items-center gap-3 text-sm">{{ partial "author-links.html" . }}</div>
+    {{- if hugo.IsMultilingual }}
+      {{- range .AllTranslations }}{{ if ne .Language.Lang $page.Language.Lang }}
+      <a href="{{ .RelPermalink }}" class="hidden sm:inline font-heading font-semibold text-xs uppercase hover:text-accent" hreflang="{{ .Language.Lang }}">{{ .Language.LanguageName }}</a>
+      {{- end }}{{ end }}
+    {{- end }}
+    {{- if site.Params.footer.showAppearanceSwitcher }}
+    <button type="button" data-appearance-toggle class="hover:text-accent" title="{{ i18n "footer.dark_appearance" }}" aria-label="{{ i18n "footer.dark_appearance" }}">
+      <span class="dark:hidden">{{ partial "icon.html" "moon" }}</span><span class="hidden dark:inline">{{ partial "icon.html" "sun" }}</span>
+    </button>
+    {{- end }}
+    {{- if site.Params.enableSearch }}
+    <button type="button" data-search-open class="hover:text-accent" title="{{ i18n "search.open_button_title" }}" aria-label="{{ i18n "search.open_button_title" }}">{{ partial "icon.html" "search" }}</button>
+    {{- end }}
+  </div>
+</div>
+{{- define "partials/inline/menu-label.html" }}
+  {{- with .Pre }}{{ partial "icon.html" . }}{{ end }}{{ .Name }}{{ if .HasChildren }}<span class="text-[10px]">{{ partial "icon.html" "chevron-down" }}</span>{{ end -}}
+{{- end }}

@@ -1,0 +1,2 @@
+{{/* Card / thumbnail image: featureimage → bundle *feature*|*cover*|*thumbnail* → params.defaultFeaturedImage */}}
+{{- return partial "functions/image-url.html" (dict "page" . "frontMatter" true "globs" (slice "*feature*" "*cover*" "*thumbnail*") "fallback" site.Params.defaultFeaturedImage) }}

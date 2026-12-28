@@ -1,0 +1,3 @@
+{{/* Real cover from Open Library, laid over the drawn one. Front matter: cover = <Open Library cover ID>.
+     If it's missing or fails to load it removes itself and the drawn cover shows. */}}
+{{- with .Params.cover }}<img class="ol-cover ol-{{ index ($.Params.categories | default (slice "default")) 0 | urlize }} nozoom" src="https://covers.openlibrary.org/b/id/{{ . }}-L.jpg?default=false" alt="" loading="lazy" decoding="async" onerror="this.remove()">{{ end -}}

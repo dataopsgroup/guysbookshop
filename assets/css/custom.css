@@ -1,0 +1,19 @@
+.get-it { margin-top: 2.5rem; padding: 1.5rem; border: 1px solid var(--c-line); }
+.get-it .get-library { display: inline-block; padding: .75rem 1.5rem; background: var(--c-btn); color: #fff; font-family: var(--font-heading); font-weight: 600; }
+.get-it .get-library:hover { opacity: .8; }
+.get-it p { margin-top: 1rem; }
+.get-it p a { color: var(--c-head); text-decoration: underline; text-underline-offset: 4px; }
+/* Seven menu items: tighten them on narrow laptops so they clear the logo */
+@media (min-width: 1024px) and (max-width: 1239px) {
+  #site-header nav { font-size: .8rem; }
+  #site-header nav > div > :is(a, button) { padding-inline: .5rem; }
+}
+/* Open Library covers: shown whole on the genre colour, hiding the drawn cover underneath */
+.fg-pic .ol-cover { object-fit: contain; padding: 3%; background: #d8d8d8; }
+.fg-pic .ol-fiction { background: #cfdeda; }
+.fg-pic .ol-crime { background: #d9cfc4; }
+.fg-pic .ol-sci-fi { background: #cfd8dc; }
+.fg-pic .ol-westerns { background: #e6d6bf; }
+.fg-pic .ol-history { background: #d3d6c8; }
+.fg-pic .ol-weird-nonfiction { background: #dad2de; }
+.cover-credit { padding-bottom: 1.5rem; }

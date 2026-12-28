@@ -1,0 +1,14 @@
+{{/* Draws a plain paperback (title + author) in the colour of the book's first genre. Returns an image resource. */}}
+{{- $k := index (.Params.categories | default (slice "default")) 0 | urlize }}
+{{- $cover := resources.Get (printf "covers/%s.png" $k) | default (resources.Get "covers/default.png") }}
+{{- $back := resources.Get (printf "covers/%s-back.png" $k) | default (resources.Get "covers/default-back.png") }}
+{{- $font := resources.Get "fonts/ArchivoBlack-Regular.ttf" }}
+{{- $title := .Params.linktitle | default .Title }}
+{{- $title = replace $title "-" "- " }}
+{{- /* Shrink the type so the longest word fits */}}
+{{- $long := 1 }}{{ range split $title " " }}{{ $long = math.Max $long (len .) }}{{ end }}
+{{- $size := int (math.Min 54 (div 480.0 $long)) }}
+{{- $cover = $cover.Filter
+  (images.Text $title (dict "color" "#fffaf0" "size" $size "linespacing" 8 "x" 200 "y" 70 "alignx" "center" "font" $font))
+  (images.Text .Params.bookauthor (dict "color" "#fffaf0" "size" 25 "x" 200 "y" 520 "alignx" "center" "font" $font)) }}
+{{- return $back.Filter (images.Overlay $cover 400 37) }}

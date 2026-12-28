@@ -1,0 +1,33 @@
+{{/* Theme copy; only change: books with no image of their own get a generated cover */}}
+{{/* Resolve an image URL. dict:
+     page, frontMatter (bool: try .Params.featureimage first), globs (page-bundle patterns),
+     fallback (path/URL, e.g. site.Params.defaultFeaturedImage), width (resize if wider; default 1200), format (default webp),
+     convert (bool: change the format even when no resize is needed).
+     Local rasters found as page/global resources are resized to webp. Returns "" if nothing. */}}
+{{- $p := .page }}
+{{- $res := false }}
+{{- $url := "" }}
+{{- $try := slice }}
+{{- if .frontMatter }}{{ with partial "functions/feature-image.html" $p }}{{ $try = $try | append . }}{{ end }}{{ end }}
+{{- range $try }}
+  {{- if strings.Contains . "://" }}{{ $url = . }}
+  {{- else }}{{ $res = or ($p.Resources.Get .) (resources.Get (strings.TrimPrefix "/" .)) }}{{ if not $res }}{{ $url = . | strings.TrimPrefix "/" | relURL }}{{ end }}{{ end }}
+{{- end }}
+{{- if not (or $res $url) }}
+  {{- $imgs := $p.Resources.ByType "image" }}
+  {{- range .globs }}{{ if not $res }}{{ $res = $imgs.GetMatch . }}{{ end }}{{ end }}
+{{- end }}
+{{- if and (not (or $res $url)) $p.Params.bookauthor }}{{ $res = partialCached "functions/book-cover.html" $p $p.RelPermalink }}{{ end }}
+{{- if not (or $res $url) }}
+  {{- with .fallback }}
+    {{- if strings.Contains . "://" }}{{ $url = . }}
+    {{- else }}{{ $res = resources.Get (strings.TrimPrefix "/" .) }}{{ if not $res }}{{ $url = . | strings.TrimPrefix "/" | relURL }}{{ end }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- with $res }}
+  {{- $w := $.width | default 1200 }}
+  {{- if and (in (slice "jpeg" "png" "webp") .MediaType.SubType) (gt .Width $w) }}{{ $url = (.Resize (printf "%dx %s" $w ($.format | default "webp"))).RelPermalink }}
+  {{- else if and $.convert (in (slice "jpeg" "png") .MediaType.SubType) }}{{ $url = (.Process ($.format | default "webp")).RelPermalink }}
+  {{- else }}{{ $url = .RelPermalink }}{{ end }}
+{{- end }}
+{{- return $url }}

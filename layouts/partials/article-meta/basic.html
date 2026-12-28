@@ -1,0 +1,3 @@
+{{/* Replaces the theme's date/word-count line with "Book author · year". Context: page, or dict "context" page */}}
+{{- $p := . }}{{ if reflect.IsMap . }}{{ $p = .context }}{{ end }}
+{{- with $p.Params.bookauthor }}<div class="fg-meta items-center"><span class="text-head">{{ . }}</span>{{ with $p.Params.year }}<span>{{ . }}</span>{{ end }}</div>{{ end }}

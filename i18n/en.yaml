@@ -1,0 +1,7 @@
+foliogrid:
+  popular: "Shelves"
+  prev_post: "Previous Book"
+  next_post: "Next Book"
+  posts_count:
+    one: "{{ .Count }} book"
+    other: "{{ .Count }} books"

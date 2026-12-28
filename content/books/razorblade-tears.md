@@ -1,0 +1,22 @@
++++
+title = "Razorblade Tears"
+bookauthor = "S. A. Cosby"
+year = 2021
+cover = 10480276
+date = 2026-12-26
+description = "Two ex-cons, one Black and one white, go after the people who killed their sons."
+categories = ["crime"]
+tags = ["contemporary"]
++++
+
+Ike and Buddy Lee have little in common beyond prison time and a wedding neither wanted to celebrate. Their sons were married to each other. Now both sons have been murdered, the police have stalled, and the two fathers decide to handle it.
+
+It’s a revenge thriller with the throttle open, set in Virginia. It’s also about two hard men working out, too late, how badly they failed their kids.
+
+## Good if you like
+
+Buddy movies with real damage in them, and crime fiction that hits hard.
+
+## Good to know
+
+It’s violent, and the bigotry the characters face, and hold, is on the page.
