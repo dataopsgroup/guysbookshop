@@ -16,6 +16,8 @@ Covers load from Open Library when a listing has `cover = <cover ID>`. To find a
 
 To use your own image instead, remove `cover`, set `featureimage = "/images/file.jpg"` and put the file in `static/images/`.
 
+The illustrated backdrops are in `assets/scenes/`, three per genre. A new genre uses the fiction scenes until you add its own.
+
 Homepage text: `content/_index.md`. Menus and homepage blocks: `hugo.toml`.
 
 The theme is MIT licensed. The cover font, Archivo Black, is under the SIL Open Font License 1.1.

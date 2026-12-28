@@ -1,4 +1,4 @@
-{{/* Theme copy; only change: book-cover-img.html after the image */}}
+{{/* Theme copy; only change: books use book-tile.html for the image */}}
 {{/* Grid card. dict: page, ratio ("16/9"|"3/4"|"none"), style ("plain"|"boxed"), size ("sm"|"md"|"lg"), excerpt (chars, 0 = hide), align ("center" centres kicker, title and meta) */}}
 {{- $p := .page }}
 {{- $ratio := .ratio | default "16/9" }}
@@ -7,7 +7,7 @@
 {{- $size := index (dict "sm" "text-base" "md" "text-xl" "lg" "text-2xl") (.size | default "md") }}
 <article class="flex flex-col {{ if $boxed }}bg-card shadow-[0_0_32px_rgba(128,128,128,0.15)]{{ end }}">
   {{- with $img }}
-  <a href="{{ $p.RelPermalink }}" class="fg-pic" style="{{ printf "aspect-ratio: %s" ($ratio) | safeCSS }}"><img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy" decoding="async">{{ partial "book-cover-img.html" $p }}</a>
+  <a href="{{ $p.RelPermalink }}" class="fg-pic" style="{{ printf "aspect-ratio: %s" ($ratio) | safeCSS }}">{{ if and $p.Params.bookauthor (not $p.Params.featureimage) }}{{ partial "book-tile.html" $p }}{{ else }}<img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy" decoding="async">{{ end }}</a>
   {{- end }}
   <div class="{{ if $boxed }}p-6{{ else if $img }}pt-4{{ end }}{{ if eq .align "center" }} text-center [&_.fg-meta]:justify-center [&_.fg-excerpt]:text-left{{ end }}">
     {{ partial "article-meta/kicker.html" $p }}

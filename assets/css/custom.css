@@ -8,14 +8,12 @@
   #site-header nav { font-size: .8rem; }
   #site-header nav > div > :is(a, button) { padding-inline: .5rem; }
 }
-/* Open Library covers: shown whole on the genre colour, hiding the drawn cover underneath */
-.fg-pic .ol-cover { object-fit: contain; padding: 3%; background: #d8d8d8; }
-.fg-pic .ol-fiction { background: #cfdeda; }
-.fg-pic .ol-crime { background: #d9cfc4; }
-.fg-pic .ol-sci-fi { background: #cfd8dc; }
-.fg-pic .ol-westerns { background: #e6d6bf; }
-.fg-pic .ol-history { background: #d3d6c8; }
-.fg-pic .ol-weird-nonfiction { background: #dad2de; }
+/* Book tiles: scene behind, cover standing in front */
+.fg-pic .book {
+  inset: 0; margin: auto; width: auto; height: 80%; max-width: 90%;
+  box-shadow: 3px 0 0 #efe9dc, 5px 1px 0 #cfc6b3, 0 12px 24px rgba(0,0,0,.5), 0 3px 6px rgba(0,0,0,.4);
+}
+.fg-pic.size-20 .book { box-shadow: 0 2px 6px rgba(0,0,0,.5); }
 .cover-credit { padding-bottom: 1.5rem; }
 @media (min-width: 1024px) and (max-width: 1399px) {
   #site-header nav { margin-left: 5rem; }
