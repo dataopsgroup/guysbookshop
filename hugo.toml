@@ -137,6 +137,7 @@ enableRobotsTXT = true
     showRelatedContent = true
     showTaxonomies = true
     showTableOfContents = false
+    showHeadingAnchors = false
 
   [params.list]
     showCards = true
