@@ -103,6 +103,10 @@ enableRobotsTXT = true
     pageRef = "/reading"
     weight = 25
   [[menus.main]]
+    name = "Articles"
+    pageRef = "/articles"
+    weight = 27
+  [[menus.main]]
     name = "About"
     pageRef = "/about"
     weight = 30
@@ -125,7 +129,7 @@ enableRobotsTXT = true
 
 [params]
   description = "A curated, unpretentious reading guide for men who want to get back into reading."
-  mainSections = ["books"]
+  mainSections = ["books", "articles"]
   # Formspree form address, like "https://formspree.io/f/abcdwxyz". Empty hides the contact form.
   contactForm = "https://formspree.io/f/mjyrlvgr"
   contactEmail = "geoff@guysbookshop.com"

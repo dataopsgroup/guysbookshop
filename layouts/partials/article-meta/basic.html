@@ -5,3 +5,4 @@
 {{- if and $single $p.Params.authorsite }}<a class="author-site" href="{{ $p.Params.authorsite }}" target="_blank" rel="noopener" data-new-tab-note="{{ i18n "article.opens_new_tab" }}">{{ . }}</a>{{ else }}<span class="text-head">{{ . }}</span>{{ end }}
 {{- with $p.Params.year }}<span>{{ . }}</span>{{ end }}
 {{- if eq $p.Section "reading" }}{{ with $p.Params.status }}<span>{{ . }}</span>{{ end }}<time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "January 2, 2006" }}</time>{{ end }}</div>{{ end }}
+{{- if eq $p.Section "articles" }}<div class="fg-meta items-center"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "January 2, 2006" }}</time></div>{{ end }}

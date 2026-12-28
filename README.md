@@ -10,6 +10,8 @@ Add a guided classic: `hugo new content --kind classic books/some-title.md`
 
 Add a What We're Reading entry: `hugo new content --kind reading reading/some-title.md`. Set `status` to "Reading now" or "Finished"; when you finish a book, update the same entry with the review and a new date.
 
+Add an article: `hugo new content articles/some-title.md`.
+
 Genres are `categories`; the contemporary/classics shelf is `tags`.
 
 Fill in the fields, write the text, and delete the `draft = true` line. Pushing to `main` publishes the site.
