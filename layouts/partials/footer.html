@@ -1,4 +1,4 @@
-{{/* Theme copy; only change: the contact form at the top of the footer (not on the About page, which has its own) */}}
+{{/* Theme copy; only changes: the contact form at the top of the footer (not on the About page, which has its own) and social links */}}
 {{/* Footer: dark, optional post columns (params.footer.columns = [{title, tags|categories|series, posts, url}]), then a bar with
      copyright (footer.showCopyright; params.copyright, "{ year }" is replaced), footer menu (footer.showMenu),
      appearance switch (footer.showAppearanceSwitcher) and theme attribution (footer.showThemeAttribution). */}}
@@ -54,6 +54,11 @@
         <nav class="flex flex-wrap justify-center gap-x-5 gap-y-2 uppercase font-semibold" aria-label="Footer">
           {{- range site.Menus.footer }}<a href="{{ .URL }}" class="flex items-center gap-1 hover:text-accent">{{ with .Pre }}{{ partial "icon.html" . }}{{ end }}{{ .Name }}</a>{{ end }}
         </nav>
+        {{- end }}
+        {{- with $f.social }}
+        <div class="footer-social">
+          {{- range . }}<a href="{{ .url }}" target="_blank" rel="me noopener" aria-label="{{ .name }} ({{ i18n "article.opens_new_tab" }})" title="{{ .name }}" class="hover:text-accent">{{ partial "icon.html" .icon }}</a>{{ end }}
+        </div>
         {{- end }}
         {{- if $f.showAppearanceSwitcher }}
         <button type="button" data-appearance-toggle class="text-sm hover:text-accent" title="{{ i18n "footer.dark_appearance" }}" aria-label="{{ i18n "footer.dark_appearance" }}">

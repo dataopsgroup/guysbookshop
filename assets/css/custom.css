@@ -49,3 +49,5 @@
 @media (min-width: 900px) { .contact-band { grid-template-columns: 1fr 2fr; } }
 /* Subtitle after the colon in a book heading */
 .fg-post-title .subtitle { font-weight: 500; font-size: .82em; }
+.footer-social { display: flex; flex-wrap: wrap; gap: .25rem; font-size: 1.15rem; }
+.footer-social a { display: flex; padding: .4rem; }

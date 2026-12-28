@@ -141,6 +141,13 @@ enableRobotsTXT = true
     name = "Guy’s Bookshop"
     bio = "Pick up one good book. No homework."
 
+  # Social links in the footer. icon = a file name in the theme's assets/icons
+  # (facebook, instagram, threads, bluesky, tiktok, youtube, goodreads, substack ...)
+  [[params.footer.social]]
+    icon = "x-twitter"
+    name = "X"
+    url = "https://x.com/guysbookshop"
+
   [params.header]
     layout = "fixed-fill"
 
