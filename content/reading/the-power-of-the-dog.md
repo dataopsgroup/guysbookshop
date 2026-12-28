@@ -1,6 +1,7 @@
 +++
 title = "The Power of the Dog"
 bookauthor = "Don Winslow"
+authorsite = "https://www.donwinslow.com/"
 year = 2005
 cover = 8574607
 tones = ["#d98a12", "#3a2f22"]

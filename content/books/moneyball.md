@@ -2,6 +2,7 @@
 title = "Moneyball"
 subtitle = "The Art of Winning an Unfair Game"
 bookauthor = "Michael Lewis"
+authorsite = "https://www.michaellewiswrites.com/"
 year = 2003
 cover = 6921489
 tones = ["#b3272b", "#f0e2d6"]

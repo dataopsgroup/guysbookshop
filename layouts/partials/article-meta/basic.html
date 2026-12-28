@@ -1,8 +1,8 @@
 {{/* Replaces the theme's date/word-count line with "Book author · year". Context: page, or dict "context" page "scope" "single".
-     On the book's own page the name links to the author's official site (authorsite in front matter). */}}
+     On the book's own page and on What We're Reading Now, the name links to the author's official site (authorsite in front matter). */}}
 {{- $p := . }}{{ $single := false }}{{ if reflect.IsMap . }}{{ $p = .context }}{{ $single = eq .scope "single" }}{{ end }}
 {{- with $p.Params.bookauthor }}<div class="fg-meta items-center">
-{{- if and $single $p.Params.authorsite }}<a class="author-site" href="{{ $p.Params.authorsite }}" target="_blank" rel="noopener" data-new-tab-note="{{ i18n "article.opens_new_tab" }}">{{ . }}</a>{{ else }}<span class="text-head">{{ . }}</span>{{ end }}
+{{- if and (or $single (eq page.Section "reading")) $p.Params.authorsite }}<a class="author-site" href="{{ $p.Params.authorsite }}" target="_blank" rel="noopener" data-new-tab-note="{{ i18n "article.opens_new_tab" }}">{{ . }}</a>{{ else }}<span class="text-head">{{ . }}</span>{{ end }}
 {{- with $p.Params.year }}<span>{{ . }}</span>{{ end }}
 {{- if eq $p.Section "reading" }}{{ with $p.Params.status }}<span>{{ . }}</span>{{ end }}<time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "January 2, 2006" }}</time>{{ end }}
 {{- with $p.Params.finished }}<span>Read {{ . | time.Format "January 2006" }}</span>{{ end }}</div>{{ end }}

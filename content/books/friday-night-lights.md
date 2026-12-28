@@ -2,6 +2,7 @@
 title = "Friday Night Lights"
 subtitle = "A Town, a Team, and a Dream"
 bookauthor = "Buzz Bissinger"
+authorsite = "https://buzzbissinger.com/"
 year = 1990
 cover = 165273
 tones = ["#33373b", "#e08a3c"]
