@@ -78,6 +78,10 @@ enableRobotsTXT = true
     pageRef = "/books"
     parent = "shelves"
     weight = 3
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 80
   [[menus.footer]]
     name = "All Books"
     pageRef = "/books"

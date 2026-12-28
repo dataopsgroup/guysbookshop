@@ -3,7 +3,7 @@
 .get-it .get-library:hover { opacity: .8; }
 .get-it p { margin-top: 1rem; }
 .get-it p a { color: var(--c-head); text-decoration: underline; text-underline-offset: 4px; }
-/* Seven menu items: tighten them on narrow laptops so they clear the logo */
+/* Eight menu items: tighten them on narrow laptops so they clear the logo */
 @media (min-width: 1024px) and (max-width: 1239px) {
   #site-header nav { font-size: .8rem; }
   #site-header nav > div > :is(a, button) { padding-inline: .5rem; }
@@ -17,3 +17,6 @@
 .fg-pic .ol-history { background: #d3d6c8; }
 .fg-pic .ol-weird-nonfiction { background: #dad2de; }
 .cover-credit { padding-bottom: 1.5rem; }
+@media (min-width: 1024px) and (max-width: 1399px) {
+  #site-header nav { margin-left: 5rem; }
+}
