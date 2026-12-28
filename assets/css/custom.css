@@ -17,3 +17,12 @@
 .fg-pic.book-hero .book { height: auto; max-height: 86%; }
 .fg-pic.book-hero:hover img { transform: none; scale: none; }
 @media (max-width: 639px) { .fg-pic.book-hero { height: 400px; } }
+/* Logo: a masthead above the menu on larger screens (scrolls away, menu stays), in the menu bar on small ones */
+.masthead { display: none; }
+.bar-logo svg { height: 1.75rem; width: auto; display: block; }
+@media (min-width: 1024px) {
+  .masthead { display: flex; justify-content: center; padding: 2.25rem 1.5rem .75rem; background: var(--c-bg); color: var(--c-head); }
+  .masthead svg { height: 4.4rem; width: auto; display: block; }
+  .bar-logo { display: none !important; }
+  #site-header { --hh: 60px !important; box-shadow: 0 8px 12px -8px rgba(128,128,128,.4); }
+}

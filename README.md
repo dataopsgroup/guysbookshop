@@ -20,4 +20,4 @@ Tile backgrounds are a wave pattern in two colours from the cover: `tones = ["#b
 
 Homepage text: `content/_index.md`. Menus and homepage blocks: `hugo.toml`.
 
-The theme is MIT licensed. The cover font, Archivo Black, is under the SIL Open Font License 1.1.
+The theme is MIT licensed. The logo is `assets/logo.svg`, set in Young Serif. The cover font (Archivo Black) and Young Serif are under the SIL Open Font License 1.1.
