@@ -12,6 +12,9 @@ year = 0
 # tones = ["#23655c", "#cfdeda"]
 date = {{ .Date }}
 draft = true
+# read = true puts the "We've read it" badge on the book; take is our opinion, shown first on its page
+# read = true
+# take = """..."""
 description = "One or two sentences for the card."
 # Genres (the first one sets the default colours): literature, crime, sci-fi, westerns, thriller,
 # history, business, science, biography, sports, development

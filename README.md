@@ -8,6 +8,8 @@ Add a contemporary book: `hugo new content --kind contemporary books/some-title.
 
 Add a guided classic: `hugo new content --kind classic books/some-title.md`
 
+`read = true` puts the "We've read it" badge on a book (a `finished` date does too). `take` holds our own opinion, shown as "Our take" at the top of its page. For a book we gave up on, write a `take` and leave `read` out.
+
 Add a What We're Reading Now entry: `hugo new content --kind reading reading/some-title.md`. When you finish the book, move the file to `content/books/` and:
 
 - replace the text with your review

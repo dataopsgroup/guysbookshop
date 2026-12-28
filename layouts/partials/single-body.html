@@ -1,4 +1,4 @@
-{{/* Theme copy; only changes: the large cover above the content and get-it.html below it */}}
+{{/* Theme copy; only changes: the large cover and "Our take" above the content, and get-it.html below it */}}
 {{- $p := .page }}{{ $P := dict "page" $p }}
 {{- $bottomAuthor := partial "functions/param.html" (merge $P (dict "key" "showAuthorBottom" "default" false)) }}
 <article>
@@ -18,6 +18,9 @@
   {{ partial "series/series.html" $p }}
 
   {{ if and $p.Params.bookauthor (not $p.Params.featureimage) }}<div class="fg-pic book-hero">{{ partial "book-tile.html" $p }}</div>{{ end }}
+  {{- with $p.Params.take }}
+  <section class="our-take"><h2>Our take</h2>{{ . | $p.RenderString (dict "display" "block") }}</section>
+  {{- end }}
   <div class="article-content">{{ $p.Content }}</div>
   {{ partial "get-it.html" $p }}
 

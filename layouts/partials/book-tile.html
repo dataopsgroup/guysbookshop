@@ -1,6 +1,7 @@
 {{/* Book tile: a moire wave pattern in two colours from the cover, with the cover on top.
      Colours: tones = ["<background>", "<lines>"] in front matter; without them, the genre default below.
-     Cover: Open Library (cover = <cover ID>); without one, or if it fails to load, the drawn cover. */}}
+     Cover: Open Library (cover = <cover ID>); without one, or if it fails to load, the drawn cover.
+     Badge: read = true, or a finished date, in front matter. */}}
 {{- $p := . }}
 {{- $genre := index (.Params.categories | default (slice "")) 0 | urlize }}
 {{- $defaults := dict "literature" (slice "#23655c" "#cfdeda") "crime" (slice "#8c2f2b" "#e6cfc0") "sci-fi" (slice "#1f4e6b" "#bcd4de") "westerns" (slice "#a85a24" "#f0d9b8") "thriller" (slice "#1f4650" "#bfd6da") "history" (slice "#5a6644" "#e0e2cc") "science" (slice "#5b3f66" "#dccfe2") }}
@@ -12,4 +13,7 @@
 <img class="book nozoom" src="https://covers.openlibrary.org/b/id/{{ . }}-L.jpg?default=false" alt="{{ $p.Title }}" loading="lazy" decoding="async" data-drawn="{{ $drawn.RelPermalink }}" onerror="this.onerror=null;this.src=this.dataset.drawn">
 {{- else -}}
 <img class="book nozoom" src="{{ $drawn.RelPermalink }}" alt="{{ $p.Title }}" loading="lazy" decoding="async">
+{{- end -}}
+{{- if or .Params.read .Params.finished -}}
+<span class="read-badge">{{ partial "icon.html" "check" }}We’ve read it</span>
 {{- end -}}
