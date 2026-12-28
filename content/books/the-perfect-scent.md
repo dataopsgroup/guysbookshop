@@ -10,6 +10,7 @@ description = "Two perfumes get made: one by a master in Paris, one by a TV star
 categories = ["business"]
 tags = ["contemporary"]
 read = true
+take = "I collect scents (I probably have 50) and found the whole industry very intriguing, since it’s such an insider world and pretty opaque."
 +++
 
 In Paris, Jean-Claude Ellena has to create a scent for Hermès. In New York, Sarah Jessica Parker is working with Coty on her first. Burr was let into both, and he shows the chemistry, the money and the egos.

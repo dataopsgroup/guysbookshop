@@ -10,6 +10,7 @@ description = "A scientist with an amazing nose has a new theory of smell, and t
 categories = ["science"]
 tags = ["contemporary"]
 read = true
+take = "I collect scents (I probably have 50) and found the whole industry very intriguing, since it’s such an insider world and pretty opaque. It might hook a guy who’s into chemistry or olfactory science."
 +++
 
 Nobody could fully explain how the nose tells one smell from another. Luca Turin, a biophysicist who loves perfume, thinks it reads the vibrations of molecules, not just their shape. Burr follows him as he takes on the journals, the rivals and the secretive perfume companies.

@@ -11,6 +11,7 @@ description = "A coin dealer from the Frankfurt ghetto and his five sons build t
 categories = ["business", "history"]
 tags = ["contemporary"]
 read = true
+take = "I like Niall Ferguson, for one. I met him once and he’s a good guy. When I started working at WaMu in 2007, I felt like I needed to learn more about the banking industry. I feel kind of naive about that in retrospect, but the history I learned was pretty in depth. Not light reading."
 +++
 
 Mayer Amschel Rothschild’s sons set up in Frankfurt, London, Paris, Vienna and Naples, wrote to each other constantly, and ended up lending to governments. Ferguson worked in the family’s archives. He takes on the myths too, many of them antisemitic, that grew up around the name.
