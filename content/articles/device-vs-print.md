@@ -2,6 +2,7 @@
 title = "Device vs Print"
 date = 2026-12-28T21:00:00Z
 description = "Why a printed book is the better place to start."
+featureimage = "/images/device-vs-print.jpg"
 +++
 
 As you dive into this new habit, you may prefer an e-reader for convenience. This makes sense. Before you make that your default, hear me out.
