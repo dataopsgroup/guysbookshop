@@ -5,7 +5,7 @@ year = 1997
 cover = 228352
 date = 2026-12-20T12:00:00Z
 description = "A middle-aged professor threatens to kill a duck a day until his department gets a budget."
-categories = ["fiction"]
+categories = ["literature"]
 tags = ["contemporary"]
 +++
 

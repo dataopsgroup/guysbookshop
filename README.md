@@ -16,7 +16,7 @@ Covers load from Open Library when a listing has `cover = <cover ID>`. To find a
 
 To use your own image instead, remove `cover`, set `featureimage = "/images/file.jpg"` and put the file in `static/images/`.
 
-The illustrated backdrops are in `assets/scenes/`, three per genre. A new genre uses the fiction scenes until you add its own.
+The illustrated backdrops are in `assets/scenes/`, three per genre. Business, biography and development don't have their own yet, so they borrow the literature scenes.
 
 Homepage text: `content/_index.md`. Menus and homepage blocks: `hugo.toml`.
 

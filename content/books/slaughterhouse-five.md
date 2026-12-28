@@ -5,7 +5,7 @@ year = 1969
 cover = 12727001
 date = 2026-12-19T12:00:00Z
 description = "A soldier comes unstuck in time and keeps landing back in the worst night of the war."
-categories = ["fiction"]
+categories = ["literature"]
 tags = ["classics"]
 +++
 

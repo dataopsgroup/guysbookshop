@@ -5,7 +5,7 @@ year = 2018
 cover = 8793397
 date = 2026-12-14T12:00:00Z
 description = "A young flute player robs a museum of rare dead birds. The reason is fishing flies."
-categories = ["weird-nonfiction"]
+categories = ["science", "history"]
 tags = ["contemporary"]
 +++
 

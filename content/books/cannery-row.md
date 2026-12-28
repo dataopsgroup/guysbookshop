@@ -5,7 +5,7 @@ year = 1945
 cover = 14813388
 date = 2026-12-18T12:00:00Z
 description = "Some broke, good-natured layabouts try to throw a party for the nicest guy in town."
-categories = ["fiction"]
+categories = ["literature"]
 tags = ["classics"]
 +++
 

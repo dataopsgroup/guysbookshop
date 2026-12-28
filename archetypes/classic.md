@@ -7,7 +7,8 @@ year = 0
 date = {{ .Date }}
 draft = true
 description = "One or two sentences for the card."
-# Genre: fiction, crime, sci-fi, westerns, history, weird-nonfiction (the first one sets the cover colour)
+# Genres (the first one sets the scene): literature, crime, sci-fi, westerns, thriller,
+# history, business, science, biography, development
 categories = [""]
 tags = ["classics"]
 # Optional exact links; left out, each button searches by title and author

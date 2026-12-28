@@ -1,3 +1,3 @@
 +++
-title = "Crime & Thrillers"
+title = "Crime"
 +++

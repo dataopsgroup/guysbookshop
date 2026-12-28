@@ -5,7 +5,7 @@ year = 1955
 cover = 14640311
 date = 2026-12-25T11:00:00Z
 description = "A nobody is sent to Italy to bring home a rich man’s son. He’d rather have the son’s life."
-categories = ["crime"]
+categories = ["crime", "thriller"]
 tags = ["classics"]
 +++
 

@@ -5,7 +5,7 @@ year = 2009
 cover = 6299527
 date = 2026-12-22T12:00:00Z
 description = "In 1925 an explorer walked into the Amazon looking for a lost city. He never came out."
-categories = ["history", "weird-nonfiction"]
+categories = ["history", "biography"]
 tags = ["contemporary"]
 +++
 

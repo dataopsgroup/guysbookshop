@@ -5,3 +5,5 @@ foliogrid:
   posts_count:
     one: "{{ .Count }} book"
     other: "{{ .Count }} books"
+list:
+  no_articles: "No books here yet."

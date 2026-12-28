@@ -37,57 +37,82 @@ enableRobotsTXT = true
 [menus]
   [[menus.main]]
     name = "Fiction"
-    pageRef = "/categories/fiction"
+    identifier = "fiction"
     weight = 10
+  [[menus.main]]
+    name = "Literature"
+    pageRef = "/categories/literature"
+    parent = "fiction"
+    weight = 1
   [[menus.main]]
     name = "Crime"
     pageRef = "/categories/crime"
-    weight = 20
+    parent = "fiction"
+    weight = 2
   [[menus.main]]
     name = "Sci-Fi"
     pageRef = "/categories/sci-fi"
-    weight = 30
+    parent = "fiction"
+    weight = 3
   [[menus.main]]
     name = "Westerns"
     pageRef = "/categories/westerns"
-    weight = 40
+    parent = "fiction"
+    weight = 4
+  [[menus.main]]
+    name = "Thriller"
+    pageRef = "/categories/thriller"
+    parent = "fiction"
+    weight = 5
+  [[menus.main]]
+    name = "Nonfiction"
+    identifier = "nonfiction"
+    weight = 20
   [[menus.main]]
     name = "History"
     pageRef = "/categories/history"
-    weight = 50
-  [[menus.main]]
-    name = "Weird Nonfiction"
-    pageRef = "/categories/weird-nonfiction"
-    weight = 60
-  [[menus.main]]
-    name = "Shelves"
-    identifier = "shelves"
-    weight = 70
-  [[menus.main]]
-    name = "Contemporary & Living Writers"
-    pageRef = "/tags/contemporary"
-    parent = "shelves"
+    parent = "nonfiction"
     weight = 1
   [[menus.main]]
-    name = "Guided Classics"
-    pageRef = "/tags/classics"
-    parent = "shelves"
+    name = "Business"
+    pageRef = "/categories/business"
+    parent = "nonfiction"
     weight = 2
   [[menus.main]]
-    name = "All Books"
-    pageRef = "/books"
-    parent = "shelves"
+    name = "Science"
+    pageRef = "/categories/science"
+    parent = "nonfiction"
     weight = 3
+  [[menus.main]]
+    name = "Biography"
+    pageRef = "/categories/biography"
+    parent = "nonfiction"
+    weight = 4
+  [[menus.main]]
+    name = "Development"
+    pageRef = "/categories/development"
+    parent = "nonfiction"
+    weight = 5
   [[menus.main]]
     name = "About"
     pageRef = "/about"
-    weight = 80
+    weight = 30
+  [[menus.footer]]
+    name = "Contemporary"
+    pageRef = "/tags/contemporary"
+    weight = 1
+  [[menus.footer]]
+    name = "Guided Classics"
+    pageRef = "/tags/classics"
+    weight = 2
   [[menus.footer]]
     name = "All Books"
     pageRef = "/books"
+    weight = 3
   [[menus.footer]]
     name = "About"
     pageRef = "/about"
+    weight = 4
 
 [params]
   description = "A curated, unpretentious reading guide for men who want to get back into reading."
@@ -128,19 +153,18 @@ enableRobotsTXT = true
 
     [[params.homepage.sections]]
       type = "grid-boxed-3"
-      categories = ["fiction"]
+      categories = ["literature"]
       posts = 3
-      title = "Fiction"
-      url = "/genres/fiction/"
+      title = "Literature"
+      url = "/genres/literature/"
 
     [[params.homepage.sections]]
       type = "columns"
       [[params.homepage.sections.main]]
         type = "list-reverse"
-        categories = ["crime"]
+        categories = ["crime", "thriller"]
         posts = 3
-        title = "Crime & Thrillers"
-        url = "/genres/crime/"
+        title = "Crime & Thriller"
       [[params.homepage.sections.side]]
         type = "list"
         tags = ["classics"]
@@ -175,10 +199,9 @@ enableRobotsTXT = true
 
     [[params.homepage.sections]]
       type = "grid-boxed-3"
-      categories = ["weird-nonfiction"]
+      categories = ["science", "biography"]
       posts = 3
-      title = "Weird Nonfiction"
-      url = "/genres/weird-nonfiction/"
+      title = "Science & Biography"
 
   [params.sidebar]
     position = "right"
