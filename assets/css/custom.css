@@ -75,3 +75,6 @@
 .book-tags dd { margin: 0; line-height: 1.6; }
 .book-tags .read-badge { position: static; width: max-content; }
 @media (max-width: 480px) { .book-tags dl { grid-template-columns: 1fr; gap: .4rem; } .book-tags dd { margin-bottom: .75rem; } }
+
+/* No zoom on images when the mouse is over them, anywhere on the site */
+.fg-pic:hover img, .group:hover img, a:hover img, img:hover { transform: none !important; scale: none !important; }

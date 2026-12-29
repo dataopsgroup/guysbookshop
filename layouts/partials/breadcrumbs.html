@@ -1,0 +1,11 @@
+{{/* Breadcrumbs without the home page (the logo links there): section / ... / parent */}}
+{{- $trail := where .Ancestors.Reverse "IsHome" false }}
+{{- with $trail }}
+<nav aria-label="Breadcrumb" class="mb-3">
+  <ol class="fg-meta uppercase tracking-wide">
+    {{- range $i, $_ := . }}
+    <li>{{ if $i }}<span class="me-3 opacity-40" aria-hidden="true">/</span>{{ end }}<a href="{{ .RelPermalink }}">{{ .LinkTitle | default .Section }}</a></li>
+    {{- end }}
+  </ol>
+</nav>
+{{- end }}

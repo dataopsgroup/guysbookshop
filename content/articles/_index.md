@@ -4,9 +4,6 @@ description = "Thoughts and Recommendations"
 
 # Placeholders shown under Coming Soon. Delete an entry when its article is published.
 [[params.upcoming]]
-  title = "Starting the habit"
-  tones = ["#a8572c", "#f0d3b0"]
-[[params.upcoming]]
   title = "Keeping notes can help"
   tones = ["#4f6b4a", "#d3dfc4"]
 
