@@ -10,6 +10,7 @@ description = "How America went from canned soup to sushi and good olive oil."
 categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
+take = """It was very enlightening to learn how food has evolved in America over the generations. I think the book is a bit dated now, because “foodie” is mostly the norm for many people, at least in metro areas. But I certainly now get why iceberg lettuce is awful."""
 +++
 
 Kamp tells it through the people who did it: James Beard, Julia Child, Craig Claiborne, Alice Waters, and the chefs and shopkeepers who came after. They were brilliant, and many of them couldn’t stand each other.

@@ -10,6 +10,9 @@ description = "Where cool came from, and who got credit for it."
 categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
+take = """I felt it connected some dots across the decades that explained how proto-hip came to be, its roots, and how hip became what we knew it as.
+
+Nobody thinks about hip anymore, from what I hear. I think influencers maybe replaced that cultural function to some degree, but they’re dying off now, thank god. We’ll always have a theme of what’s on trend coursing through society, even if we no longer call it hip."""
 +++
 
 Leland, a longtime New York reporter, traces hip from slavery and minstrel shows through jazz, the Beats, bebop, punk and hip-hop. His main point is that it came from Black and white Americans watching, copying and stealing from each other.
