@@ -3,6 +3,7 @@ title = "The Dust That Falls from Dreams"
 bookauthor = "Louis de Bernières"
 authorsite = "https://www.penguinrandomhouse.com/authors/6636/louis-de-bernieres/"
 indexas = ["de Bernières, Louis"]
+isbn = "9780345810403"
 year = 2015
 cover = 10200455
 tones = ["#c87a5a", "#f4f0e4"]

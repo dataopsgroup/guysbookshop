@@ -1,6 +1,7 @@
 +++
 title = "Dogrun"
 bookauthor = "Arthur Nersesian"
+isbn = "9781451602876"
 year = 2000
 cover = 408587
 tones = ["#3a2b33", "#c99a2e"]

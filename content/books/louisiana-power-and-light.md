@@ -1,6 +1,7 @@
 +++
 title = "Louisiana Power & Light"
 bookauthor = "John Dufresne"
+isbn = "9780393330526"
 year = 1994
 cover = 11398743
 tones = ["#2e343b", "#e08a45"]

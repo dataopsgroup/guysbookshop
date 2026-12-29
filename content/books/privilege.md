@@ -2,6 +2,7 @@
 title = "Privilege"
 subtitle = "The Making of an Adolescent Elite at St. Paul’s School"
 bookauthor = "Shamus Rahman Khan"
+isbn = "9780691156231"
 year = 2011
 cover = 7704947
 tones = ["#8f2a2a", "#e2d4c0"]

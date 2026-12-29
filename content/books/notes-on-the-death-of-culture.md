@@ -4,6 +4,7 @@ subtitle = "Essays on Spectacle and Society"
 bookauthor = "Mario Vargas Llosa"
 authorsite = "https://us.macmillan.com/author/mariovargasllosa"
 indexas = ["Vargas Llosa, Mario"]
+isbn = "9781250094742"
 year = 2012
 cover = 9659689
 tones = ["#7a1f1c", "#efe3cf"]

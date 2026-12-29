@@ -2,6 +2,7 @@
 title = "Post-Truth"
 bookauthor = "Lee McIntyre"
 authorsite = "https://leemcintyrebooks.com/"
+isbn = "9780262535045"
 year = 2018
 cover = 8750473
 tones = ["#1f1f22", "#e88a2a"]

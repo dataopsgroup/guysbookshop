@@ -2,6 +2,7 @@
 title = "The Rise of Io"
 bookauthor = "Wesley Chu"
 authorsite = "https://wesleychu.com/"
+isbn = "9780857665829"
 year = 2016
 cover = 8452356
 tones = ["#6b4a35", "#9fd0e6"]

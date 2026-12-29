@@ -3,6 +3,7 @@ title = "King Leopold’s Ghost"
 subtitle = "A Story of Greed, Terror, and Heroism in Colonial Africa"
 bookauthor = "Adam Hochschild"
 authorsite = "https://www.penguinrandomhouse.com/authors/61052/adam-hochschild/"
+isbn = "9780358212508"
 year = 1998
 cover = 392738
 tones = ["#2c2620", "#c8a262"]

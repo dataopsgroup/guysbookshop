@@ -2,6 +2,7 @@
 title = "Zen and the Art of Motorcycle Maintenance"
 subtitle = "An Inquiry into Values"
 bookauthor = "Robert M. Pirsig"
+isbn = "9780060839871"
 year = 1974
 cover = 10673266
 tones = ["#3a8f90", "#0d2224"]

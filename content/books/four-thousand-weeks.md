@@ -3,6 +3,7 @@ title = "Four Thousand Weeks"
 subtitle = "Time Management for Mortals"
 bookauthor = "Oliver Burkeman"
 authorsite = "https://www.oliverburkeman.com/"
+isbn = "9781250849359"
 year = 2021
 cover = 11990973
 tones = ["#c9b51f", "#fbf5dc"]

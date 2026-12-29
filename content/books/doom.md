@@ -3,6 +3,7 @@ title = "Doom"
 subtitle = "The Politics of Catastrophe"
 bookauthor = "Niall Ferguson"
 authorsite = "https://www.niallferguson.com/"
+isbn = "9780593297377"
 year = 2021
 cover = 10954771
 tones = ["#4f2a24", "#d8a890"]

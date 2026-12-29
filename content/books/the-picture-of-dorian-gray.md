@@ -1,6 +1,7 @@
 +++
 title = "The Picture of Dorian Gray"
 bookauthor = "Oscar Wilde"
+isbn = "9780141439570"
 year = 1891
 cover = 9442495
 tones = ["#2f3f6a", "#d8c48a"]

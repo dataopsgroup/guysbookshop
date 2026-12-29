@@ -3,6 +3,7 @@ title = "Originals"
 subtitle = "How Non-Conformists Move the World"
 bookauthor = "Adam Grant"
 authorsite = "https://adamgrant.net/"
+isbn = "9780525429562"
 year = 2016
 cover = "https://images.penguinrandomhouse.com/cover/9780525429562"
 tones = ["#8f8a86", "#f0d9a8"]

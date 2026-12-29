@@ -3,6 +3,7 @@ title = "The Devil in the White City"
 subtitle = "Murder, Magic, and Madness at the Fair That Changed America"
 bookauthor = "Erik Larson"
 authorsite = "https://eriklarsonbooks.com/"
+isbn = "9780375725609"
 year = 2003
 cover = 541027
 tones = ["#2a2f33", "#c9a86a"]

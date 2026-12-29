@@ -3,6 +3,7 @@ title = "The Righteous Mind"
 subtitle = "Why Good People Are Divided by Politics and Religion"
 bookauthor = "Jonathan Haidt"
 authorsite = "https://jonathanhaidt.com/"
+isbn = "9780307377906"
 year = 2012
 cover = "https://images.penguinrandomhouse.com/cover/9780307377906"
 tones = ["#7a7a76", "#efeeea"]

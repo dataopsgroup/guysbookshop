@@ -2,6 +2,7 @@
 title = "The Libertarian Mind"
 subtitle = "A Manifesto for Freedom"
 bookauthor = "David Boaz"
+isbn = "9781476752846"
 year = 2015
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781476752846/the-libertarian-mind-9781476752846_xlg.jpg"
 tones = ["#b8930f", "#2f2a1a"]

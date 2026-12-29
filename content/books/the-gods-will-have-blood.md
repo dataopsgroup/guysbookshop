@@ -2,6 +2,7 @@
 title = "The Gods Will Have Blood"
 bookauthor = "Anatole France"
 indexas = ["France, Anatole"]
+isbn = "9780140443523"
 year = 1912
 cover = "https://images.penguinrandomhouse.com/cover/9780140443523"
 tones = ["#2c2c30", "#c8b088"]

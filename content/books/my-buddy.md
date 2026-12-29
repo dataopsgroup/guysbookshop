@@ -2,6 +2,7 @@
 title = "My Buddy"
 subtitle = "World War II Laid Bare"
 bookauthor = "Dian Hanson"
+isbn = "9783836572668"
 year = 2014
 cover = 7657803
 tones = ["#1f2f5a", "#d8b04a"]

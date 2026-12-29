@@ -3,6 +3,7 @@ title = "Quotients"
 bookauthor = "Tracy O’Neill"
 authorsite = "https://www.tracyoneill.net/"
 indexas = ["O’Neill, Tracy"]
+isbn = "9781641292641"
 year = 2020
 cover = 12399663
 tones = ["#5f8fa8", "#ece8dc"]

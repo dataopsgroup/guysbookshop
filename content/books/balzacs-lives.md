@@ -2,6 +2,7 @@
 title = "Balzac’s Lives"
 bookauthor = "Peter Brooks"
 authorsite = "https://www.penguinrandomhouse.com/authors/3391/peter-brooks/"
+isbn = "9781681374499"
 year = 2020
 cover = "https://images.penguinrandomhouse.com/cover/9781681374499"
 tones = ["#33333a", "#e88a2a"]

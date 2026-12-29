@@ -22,6 +22,7 @@ take = """I like Niall Ferguson, for one. I met him once and he’s a good guy. 
 
 [[volumes]]
   title = "The World’s Banker, 1849–1999"
+isbn = "9780140286625"
   search = "House of Rothschild World’s Banker"
   id = "the-house-of-rothschild-2"
   year = 1999

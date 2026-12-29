@@ -3,6 +3,7 @@ title = "The Lost City of Z"
 subtitle = "A Tale of Deadly Obsession in the Amazon"
 bookauthor = "David Grann"
 authorsite = "https://www.davidgrann.com/"
+isbn = "9781400078455"
 year = 2009
 cover = 6299527
 tones = ["#3f6b3a", "#bcd6a3"]

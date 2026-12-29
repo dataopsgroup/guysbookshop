@@ -2,6 +2,7 @@
 title = "The Boundless Sea"
 subtitle = "A Human History of the Oceans"
 bookauthor = "David Abulafia"
+isbn = "9780199934980"
 year = 2019
 cover = 9261106
 tones = ["#4a7f96", "#e4ddc8"]

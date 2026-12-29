@@ -2,6 +2,7 @@
 title = "The Nest"
 bookauthor = "Cynthia D’Aprix Sweeney"
 indexas = ["Sweeney, Cynthia D’Aprix"]
+isbn = "9780062414229"
 year = 2016
 cover = 7434878
 tones = ["#7fc8b8", "#b8573f"]

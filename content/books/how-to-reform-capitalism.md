@@ -2,6 +2,7 @@
 title = "How to Reform Capitalism"
 bookauthor = "The School of Life"
 indexas = ["School of Life, The"]
+isbn = "9780995753570"
 year = 2017
 cover = 10168436
 tones = ["#7d8a96", "#f0d8d4"]

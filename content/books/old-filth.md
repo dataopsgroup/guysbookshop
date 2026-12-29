@@ -1,6 +1,7 @@
 +++
 title = "Old Filth"
 bookauthor = "Jane Gardam"
+isbn = "9781933372136"
 year = 2004
 cover = "https://covers.openlibrary.org/b/isbn/9781933372136-L.jpg"
 tones = ["#7a2f3f", "#e8d3c4"]

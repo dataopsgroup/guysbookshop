@@ -3,6 +3,7 @@ title = "How to Write a Damn Good Novel"
 subtitle = "A Step-by-Step No Nonsense Guide to Dramatic Storytelling"
 bookauthor = "James N. Frey"
 authorsite = "https://www.jamesnfrey.com/"
+isbn = "9780312010447"
 year = 1987
 cover = 172631
 tones = ["#2f4a8f", "#f0dc6a"]

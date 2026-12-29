@@ -2,6 +2,7 @@
 title = "Endurance"
 subtitle = "Shackleton’s Incredible Voyage"
 bookauthor = "Alfred Lansing"
+isbn = "9780465062881"
 year = 1959
 cover = 14435246
 tones = ["#8b9196", "#f0f2f4"]

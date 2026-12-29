@@ -12,12 +12,14 @@ aliases = ["/books/swanns-way/", "/books/within-a-budding-grove/"]
 
 [[volumes]]
   title = "Swann’s Way"
+isbn = "9780375751547"
   id = "swanns-way"
   year = 1913
   cover = "https://images.penguinrandomhouse.com/cover/9780375751547"
 
 [[volumes]]
   title = "Within a Budding Grove"
+isbn = "9780375752193"
   id = "within-a-budding-grove"
   year = 1919
   cover = "https://images.penguinrandomhouse.com/cover/9780375752193"

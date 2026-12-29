@@ -3,6 +3,7 @@ title = "The Art of Travel"
 bookauthor = "Alain de Botton"
 authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
+isbn = "9780375725340"
 year = 2002
 cover = 226741
 tones = ["#8a5426", "#ecd3a0"]

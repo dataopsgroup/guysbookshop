@@ -2,6 +2,7 @@
 title = "The Landmark Herodotus"
 subtitle = "The Histories"
 bookauthor = "Herodotus"
+isbn = "9781400031146"
 year = 2007
 cover = 2411486
 tones = ["#2f4a7a", "#e6dcc0"]

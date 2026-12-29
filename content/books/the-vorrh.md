@@ -1,6 +1,7 @@
 +++
 title = "The Vorrh"
 bookauthor = "B. Catling"
+isbn = "9781101873786"
 year = 2012
 cover = 8757045
 tones = ["#2b2b2b", "#e9e6df"]

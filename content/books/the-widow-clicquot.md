@@ -3,6 +3,7 @@ title = "The Widow Clicquot"
 subtitle = "The Story of a Champagne Empire and the Woman Who Ruled It"
 bookauthor = "Tilar J. Mazzeo"
 authorsite = "https://www.tilar-mazzeo-author.com/"
+isbn = "9780061288562"
 year = 2008
 cover = 6401936
 tones = ["#c98a1c", "#2d2418"]

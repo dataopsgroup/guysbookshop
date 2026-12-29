@@ -3,6 +3,7 @@ title = "Shop Class as Soulcraft"
 subtitle = "An Inquiry into the Value of Work"
 bookauthor = "Matthew B. Crawford"
 authorsite = "https://mcrawford.substack.com/"
+isbn = "9780143117469"
 year = 2009
 cover = 6299556
 tones = ["#6b4433", "#dfa477"]

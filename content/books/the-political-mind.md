@@ -3,6 +3,7 @@ title = "The Political Mind"
 subtitle = "A Cognitive Scientist’s Guide to Your Brain and Its Politics"
 bookauthor = "George Lakoff"
 authorsite = "https://www.penguinrandomhouse.com/authors/233833/george-lakoff/"
+isbn = "9780143115687"
 year = 2008
 cover = 11555587
 tones = ["#1f5f94", "#e06a2c"]

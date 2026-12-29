@@ -3,6 +3,7 @@ title = "The Automobile Club of Egypt"
 bookauthor = "Alaa Al Aswany"
 authorsite = "https://www.alaaalaswany.com/"
 indexas = ["Al Aswany, Alaa"]
+isbn = "9780307947314"
 year = 2013
 cover = "https://images.penguinrandomhouse.com/cover/9780307957214"
 tones = ["#1f7a8a", "#c43a2f"]

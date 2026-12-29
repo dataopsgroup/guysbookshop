@@ -2,6 +2,7 @@
 title = "Upgrade"
 bookauthor = "Blake Crouch"
 authorsite = "https://blakecrouch.com/"
+isbn = "9780593157534"
 year = 2022
 cover = "https://images.penguinrandomhouse.com/cover/9780593157534"
 tones = ["#1f3fd0", "#a9c0ff"]

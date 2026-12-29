@@ -2,6 +2,7 @@
 title = "For Whom the Bell Tolls"
 bookauthor = "Ernest Hemingway"
 authorsite = "https://www.hemingwaysociety.org/"
+isbn = "9780684803357"
 year = 1940
 cover = 15280669
 tones = ["#2c5a78", "#e8704a"]

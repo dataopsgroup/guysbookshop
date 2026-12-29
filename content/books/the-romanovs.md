@@ -3,6 +3,7 @@ title = "The Romanovs"
 subtitle = "1613–1918"
 bookauthor = "Simon Sebag Montefiore"
 authorsite = "https://www.weidenfeldandnicolson.co.uk/contributor/simon-sebag-montefiore/"
+isbn = "9780307280510"
 year = 2016
 cover = 8866252
 tones = ["#1f6fb5", "#d9c27a"]

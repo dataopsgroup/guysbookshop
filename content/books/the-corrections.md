@@ -2,6 +2,7 @@
 title = "The Corrections"
 bookauthor = "Jonathan Franzen"
 authorsite = "https://jonathanfranzen.com/"
+isbn = "9780312421274"
 year = 2001
 cover = 9273701
 tones = ["#7f2c22", "#e8d6bc"]

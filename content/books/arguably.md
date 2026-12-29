@@ -3,6 +3,7 @@ title = "Arguably"
 subtitle = "Essays"
 bookauthor = "Christopher Hitchens"
 authorsite = "https://www.hachettebookgroup.com/contributor/christopher-hitchens/"
+isbn = "9781455502783"
 year = 2011
 cover = 7322180
 tones = ["#c4a51f", "#2f2b1f"]

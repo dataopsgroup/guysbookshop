@@ -4,6 +4,7 @@ subtitle = "A Fragile History"
 bookauthor = "Andrew Pettegree and Arthur der Weduwen"
 authorsite = "https://www.hachettebookgroup.com/contributor/andrew-pettegree/"
 indexas = ["Pettegree, Andrew", "Der Weduwen, Arthur"]
+isbn = "9781541600775"
 year = 2021
 cover = 12392877
 tones = ["#3a3f45", "#d8c98a"]

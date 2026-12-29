@@ -2,6 +2,7 @@
 title = "Time Salvager"
 bookauthor = "Wesley Chu"
 authorsite = "https://wesleychu.com/"
+isbn = "9780765377197"
 year = 2015
 cover = 9862697
 tones = ["#3b3029", "#e3b45c"]

@@ -2,6 +2,7 @@
 title = "Slow Horses"
 bookauthor = "Mick Herron"
 authorsite = "https://www.mickherron.com/"
+isbn = "9781641292979"
 year = 2010
 cover = 12861756
 tones = ["#199190", "#090d13"]

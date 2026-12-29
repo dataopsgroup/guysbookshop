@@ -2,6 +2,7 @@
 title = "This Year You Write Your Novel"
 bookauthor = "Walter Mosley"
 authorsite = "https://www.penguinrandomhouse.com/authors/21423/walter-mosley/"
+isbn = "9780316065498"
 year = 2007
 cover = 1174897
 tones = ["#c4521f", "#f3dfc4"]

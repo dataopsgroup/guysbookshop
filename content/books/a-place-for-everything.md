@@ -3,6 +3,7 @@ title = "A Place for Everything"
 subtitle = "The Curious History of Alphabetical Order"
 bookauthor = "Judith Flanders"
 authorsite = "https://www.judithflanders.co.uk/"
+isbn = "9781541675070"
 year = 2020
 cover = "https://covers.openlibrary.org/b/isbn/9781541675070-L.jpg"
 tones = ["#4a7a72", "#e8d6b8"]

@@ -3,6 +3,7 @@ title = "One Nation Under God"
 subtitle = "How Corporate America Invented Christian America"
 bookauthor = "Kevin M. Kruse"
 authorsite = "https://www.hachettebookgroup.com/contributor/kevin-m-kruse/"
+isbn = "9780465097418"
 year = 2015
 cover = "https://www.hachettebookgroup.com/wp-content/uploads/2026/05/9780465097418.jpg"
 tones = ["#23262a", "#c8963a"]

@@ -2,6 +2,7 @@
 title = "The Early Stories of Truman Capote"
 bookauthor = "Truman Capote"
 authorsite = "https://www.penguinrandomhouse.com/authors/2172664/truman-capote/"
+isbn = "9780812987690"
 year = 2015
 cover = 11623556
 tones = ["#a8242c", "#f0cdb8"]

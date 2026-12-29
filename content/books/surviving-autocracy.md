@@ -2,6 +2,7 @@
 title = "Surviving Autocracy"
 bookauthor = "Masha Gessen"
 authorsite = "https://www.penguinrandomhouse.com/authors/9953/masha-gessen/"
+isbn = "9780593188934"
 year = 2020
 cover = 10110442
 tones = ["#d9d9d6", "#c02a2a"]

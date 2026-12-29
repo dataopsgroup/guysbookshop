@@ -4,6 +4,7 @@ subtitle = "Expert Advice for Writing with Authenticity in Science Fiction, Fant
 bookauthor = "Edited by Dan Koboldt"
 authorsite = "https://www.penguinrandomhouse.com/authors/2208575/dan-koboldt/"
 indexas = ["Koboldt, Dan"]
+isbn = "9781440353383"
 year = 2018
 cover = 8826276
 tones = ["#2f6a7a", "#d8e4e4"]

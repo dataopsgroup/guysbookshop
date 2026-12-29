@@ -3,6 +3,7 @@ title = "End Times"
 subtitle = "Elites, Counter-Elites, and the Path of Political Disintegration"
 bookauthor = "Peter Turchin"
 authorsite = "https://peterturchin.com/"
+isbn = "9780593490501"
 year = 2023
 cover = "https://images.penguinrandomhouse.com/cover/9780593490501"
 tones = ["#b5261f", "#f3ddd6"]

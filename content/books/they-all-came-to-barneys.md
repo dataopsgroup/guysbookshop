@@ -3,6 +3,7 @@ title = "They All Came to Barneys"
 subtitle = "A Personal History of the World’s Greatest Store"
 bookauthor = "Gene Pressman"
 authorsite = "https://www.penguinrandomhouse.com/authors/2283025/gene-pressman/"
+isbn = "9780593654798"
 year = 2025
 cover = "https://images.penguinrandomhouse.com/cover/9780593654798"
 tones = ["#c0202a", "#f3e8dc"]

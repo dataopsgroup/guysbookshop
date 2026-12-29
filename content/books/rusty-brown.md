@@ -2,6 +2,7 @@
 title = "Rusty Brown"
 bookauthor = "Chris Ware"
 authorsite = "https://www.penguinrandomhouse.com/authors/32447/chris-ware/"
+isbn = "9780375424328"
 year = 2019
 cover = 12369627
 tones = ["#c8482f", "#f2c23a"]

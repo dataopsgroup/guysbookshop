@@ -1,6 +1,7 @@
 +++
 title = "A Technique for Producing Ideas"
 bookauthor = "James Webb Young"
+isbn = "9780071410946"
 year = 1940
 cover = 58577
 tones = ["#27356e", "#e4e2ea"]

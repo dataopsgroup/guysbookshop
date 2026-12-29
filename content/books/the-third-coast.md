@@ -3,6 +3,7 @@ title = "The Third Coast"
 subtitle = "When Chicago Built the American Dream"
 bookauthor = "Thomas Dyja"
 authorsite = "https://www.thomasdyja.com/"
+isbn = "9780143125099"
 year = 2013
 cover = "https://images.penguinrandomhouse.com/cover/9780143125099"
 tones = ["#26282c", "#d9572c"]

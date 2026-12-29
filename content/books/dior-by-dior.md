@@ -2,6 +2,7 @@
 title = "Dior by Dior"
 subtitle = "The Autobiography of Christian Dior"
 bookauthor = "Christian Dior"
+isbn = "9781851779789"
 year = 1956
 cover = 2044071
 tones = ["#b01f24", "#f0dcd6"]

@@ -2,6 +2,7 @@
 title = "The Darkening Age"
 subtitle = "The Christian Destruction of the Classical World"
 bookauthor = "Catherine Nixey"
+isbn = "9781328589286"
 year = 2017
 cover = 10179180
 tones = ["#232f55", "#d8b04a"]

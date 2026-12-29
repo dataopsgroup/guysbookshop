@@ -1,6 +1,7 @@
 +++
 title = "The Iliad"
 bookauthor = "Homer"
+isbn = "9780140275360"
 year = 1990
 cover = 401279
 tones = ["#23262b", "#b9965a"]

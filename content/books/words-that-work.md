@@ -4,6 +4,7 @@ subtitle = "It’s Not What You Say, It’s What People Hear"
 bookauthor = "Dr. Frank Luntz"
 authorsite = "https://www.hachettebookgroup.com/contributor/dr-frank-luntz/"
 indexas = ["Luntz, Frank"]
+isbn = "9781401309299"
 year = 2007
 cover = 749768
 tones = ["#e0502c", "#2f4f9a"]

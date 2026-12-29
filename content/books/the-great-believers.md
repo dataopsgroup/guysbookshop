@@ -2,6 +2,7 @@
 title = "The Great Believers"
 bookauthor = "Rebecca Makkai"
 authorsite = "https://rebeccamakkai.com/"
+isbn = "9780735223530"
 year = 2018
 cover = 8365453
 tones = ["#e0722c", "#f8d58a"]

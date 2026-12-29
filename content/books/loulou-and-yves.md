@@ -3,6 +3,7 @@ title = "Loulou & Yves"
 subtitle = "The Untold Story of Loulou de La Falaise and the House of Saint Laurent"
 bookauthor = "Christopher Petkanas"
 authorsite = "https://us.macmillan.com/author/christopherpetkanas"
+isbn = "9781250051691"
 year = 2018
 cover = 12675124
 tones = ["#26262a", "#c9263a"]

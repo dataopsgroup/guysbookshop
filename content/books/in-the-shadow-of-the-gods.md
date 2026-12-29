@@ -3,6 +3,7 @@ title = "In the Shadow of the Gods"
 subtitle = "The Emperor in World History"
 bookauthor = "Dominic Lieven"
 authorsite = "https://www.penguinrandomhouse.com/authors/48835/dominic-lieven/"
+isbn = "9780735222199"
 year = 2022
 cover = "https://images.penguinrandomhouse.com/cover/9780735222199"
 tones = ["#1f5f58", "#e0b86a"]

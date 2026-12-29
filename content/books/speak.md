@@ -2,6 +2,7 @@
 title = "Speak"
 bookauthor = "Louisa Hall"
 authorsite = "https://www.louisahall.net/"
+isbn = "9780062391209"
 year = 2015
 cover = 8443206
 tones = ["#1f1f24", "#e0343a"]

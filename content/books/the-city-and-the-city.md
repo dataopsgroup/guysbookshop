@@ -3,6 +3,7 @@ title = "The City & the City"
 bookauthor = "China Miéville"
 authorsite = "https://www.panmacmillan.com/authors/china-mieville/1968"
 indexas = ["Miéville, China"]
+isbn = "9780345497529"
 year = 2009
 cover = "https://images.penguinrandomhouse.com/cover/9780345497529"
 tones = ["#5d2430", "#c9ab9a"]

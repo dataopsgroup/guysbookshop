@@ -2,6 +2,7 @@
 title = "Bossypants"
 bookauthor = "Tina Fey"
 authorsite = "https://www.hachettebookgroup.com/contributor/tina-fey/"
+isbn = "9780316056861"
 year = 2011
 cover = 6717606
 tones = ["#8fa3b5", "#f2ead8"]

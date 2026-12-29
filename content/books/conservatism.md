@@ -3,6 +3,7 @@ title = "Conservatism"
 subtitle = "A Rediscovery"
 bookauthor = "Yoram Hazony"
 authorsite = "https://www.yoramhazony.org/"
+isbn = "9781684511099"
 year = 2022
 cover = 13336080
 tones = ["#7a1f28", "#e6c45c"]

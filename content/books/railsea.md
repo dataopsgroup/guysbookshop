@@ -3,6 +3,7 @@ title = "Railsea"
 bookauthor = "China Miéville"
 authorsite = "https://www.panmacmillan.com/authors/china-mieville/1968"
 indexas = ["Miéville, China"]
+isbn = "9780345524546"
 year = 2012
 cover = 7172616
 tones = ["#3a4550", "#cfd4d6"]

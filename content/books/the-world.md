@@ -3,6 +3,7 @@ title = "The World"
 subtitle = "A Brief Introduction"
 bookauthor = "Richard Haass"
 authorsite = "https://richardhaass.substack.com/"
+isbn = "9780399562396"
 year = 2020
 cover = "https://images.penguinrandomhouse.com/cover/9780399562396"
 tones = ["#6fa8b8", "#f4f4f0"]

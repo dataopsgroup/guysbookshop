@@ -3,6 +3,7 @@ title = "To Overthrow the World"
 subtitle = "The Rise and Fall and Rise of Communism"
 bookauthor = "Sean McMeekin"
 authorsite = "https://www.hachettebookgroup.com/contributor/sean-mcmeekin/"
+isbn = "9781541601963"
 year = 2024
 cover = 14663900
 tones = ["#c03a2f", "#ece4cc"]

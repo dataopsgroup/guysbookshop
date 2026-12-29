@@ -1,6 +1,7 @@
 +++
 title = "The Count of Monte Cristo"
 bookauthor = "Alexandre Dumas"
+isbn = "9780141392462"
 year = 1844
 cover = "https://images.penguinrandomhouse.com/cover/9780141392462"
 tones = ["#1f6a5a", "#e0452f"]

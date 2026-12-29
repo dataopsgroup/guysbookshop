@@ -2,6 +2,7 @@
 title = "The Elements of Style"
 bookauthor = "William Strunk Jr. and E. B. White, illustrated by Maira Kalman"
 indexas = ["Strunk, William", "White, E. B.", "Kalman, Maira"]
+isbn = "9780143112723"
 year = 1959
 cover = "https://images.penguinrandomhouse.com/cover/9780143112723"
 tones = ["#d8707a", "#f4ead8"]

@@ -3,6 +3,7 @@ title = "The Pleasures and Sorrows of Work"
 bookauthor = "Alain de Botton"
 authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
+isbn = "9780307277251"
 year = 2009
 cover = 11411665
 tones = ["#8f4f26", "#e6c99a"]

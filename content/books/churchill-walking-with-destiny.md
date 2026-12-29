@@ -3,6 +3,7 @@ title = "Churchill"
 subtitle = "Walking with Destiny"
 bookauthor = "Andrew Roberts"
 authorsite = "https://www.andrew-roberts.net/"
+isbn = "9781101980996"
 year = 2018
 cover = "https://images.penguinrandomhouse.com/cover/9781101980996"
 tones = ["#3a3a3a", "#d6cdb8"]

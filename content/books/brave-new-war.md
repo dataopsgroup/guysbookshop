@@ -2,6 +2,7 @@
 title = "Brave New War"
 subtitle = "The Next Stage of Terrorism and the End of Globalization"
 bookauthor = "John Robb"
+isbn = "9780470261958"
 year = 2007
 cover = 2424565
 tones = ["#2a2a26", "#c8a06a"]

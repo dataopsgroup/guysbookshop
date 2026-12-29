@@ -1,6 +1,7 @@
 +++
 title = "Natural Right and History"
 bookauthor = "Leo Strauss"
+isbn = "9780226776941"
 year = 1953
 cover = 143176
 tones = ["#2d2f34", "#9fb8d0"]

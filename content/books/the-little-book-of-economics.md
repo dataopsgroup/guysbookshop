@@ -2,6 +2,7 @@
 title = "The Little Book of Economics"
 subtitle = "How the Economy Works in the Real World"
 bookauthor = "Greg Ip"
+isbn = "9781118391570"
 year = 2010
 cover = 10335437
 tones = ["#5a2a55", "#dccbd8"]

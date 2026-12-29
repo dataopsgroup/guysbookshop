@@ -2,6 +2,7 @@
 title = "20 Master Plots"
 subtitle = "And How to Build Them"
 bookauthor = "Ronald B. Tobias"
+isbn = "9781599635378"
 year = 1993
 cover = "https://images.penguinrandomhouse.com/cover/9781599635378"
 tones = ["#c44a35", "#f3ded0"]

@@ -4,6 +4,7 @@ subtitle = "The 4-Step Solution for Changing Bad Habits, Ending Unhealthy Thinki
 bookauthor = "Jeffrey M. Schwartz and Rebecca Gladding"
 authorsite = "https://jeffreymschwartz.com/"
 indexas = ["Schwartz, Jeffrey M.", "Gladding, Rebecca"]
+isbn = "9781583334836"
 year = 2011
 cover = 9825397
 tones = ["#2a2c22", "#d6e04a"]

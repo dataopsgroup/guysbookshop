@@ -1,6 +1,7 @@
 +++
 title = "The Theory of the Leisure Class"
 bookauthor = "Thorstein Veblen"
+isbn = "9780140187953"
 year = 1899
 cover = 14915032
 tones = ["#6b5f45", "#e0d3ae"]

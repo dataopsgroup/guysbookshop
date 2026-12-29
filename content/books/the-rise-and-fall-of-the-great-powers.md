@@ -3,6 +3,7 @@ title = "The Rise and Fall of the Great Powers"
 subtitle = "Economic Change and Military Conflict from 1500 to 2000"
 bookauthor = "Paul Kennedy"
 authorsite = "https://www.penguinrandomhouse.com/authors/15432/paul-kennedy/"
+isbn = "9780679720195"
 year = 1987
 cover = 15179492
 tones = ["#a8434a", "#ece6e0"]

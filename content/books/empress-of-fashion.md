@@ -2,6 +2,7 @@
 title = "Empress of Fashion"
 subtitle = "A Life of Diana Vreeland"
 bookauthor = "Amanda Mackenzie Stuart"
+isbn = "9780061691751"
 year = 2012
 cover = 7812853
 tones = ["#a82230", "#efe0dc"]

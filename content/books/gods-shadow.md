@@ -2,6 +2,7 @@
 title = "God’s Shadow"
 subtitle = "Sultan Selim, His Ottoman Empire, and the Making of the Modern World"
 bookauthor = "Alan Mikhail"
+isbn = "9781631492396"
 year = 2020
 cover = 10362738
 tones = ["#5c2a22", "#d8a85a"]

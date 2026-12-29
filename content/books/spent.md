@@ -3,6 +3,7 @@ title = "Spent"
 subtitle = "Sex, Evolution, and Consumer Behavior"
 bookauthor = "Geoffrey Miller"
 authorsite = "https://www.primalpoly.com/"
+isbn = "9780143117230"
 year = 2009
 cover = 6307418
 tones = ["#7d5a4a", "#ece7e2"]

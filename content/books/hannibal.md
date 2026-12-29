@@ -1,6 +1,7 @@
 +++
 title = "Hannibal"
 bookauthor = "Patrick N. Hunt"
+isbn = "9781439102183"
 year = 2017
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781439102183/hannibal-9781439102183_xlg.jpg"
 tones = ["#26282c", "#7fc8cc"]

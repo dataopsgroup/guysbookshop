@@ -1,6 +1,7 @@
 +++
 title = "The Merman"
 bookauthor = "Carl-Johan Vallgren"
+isbn = "9781605989136"
 year = 2012
 cover = 8573631
 tones = ["#27505a", "#cfe2dc"]

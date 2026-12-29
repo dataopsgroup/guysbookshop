@@ -2,6 +2,7 @@
 title = "Ohio"
 bookauthor = "Stephen Markley"
 authorsite = "https://www.stephenmarkley.com/"
+isbn = "9781501174483"
 year = 2018
 cover = 15777538
 tones = ["#4b5b3c", "#e6e07a"]

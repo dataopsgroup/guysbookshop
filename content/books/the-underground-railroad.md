@@ -2,6 +2,7 @@
 title = "The Underground Railroad"
 bookauthor = "Colson Whitehead"
 authorsite = "https://www.colsonwhitehead.com/"
+isbn = "9780345804327"
 year = 2016
 cover = 7899016
 tones = ["#c0342c", "#f3e2cc"]

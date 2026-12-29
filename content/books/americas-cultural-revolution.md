@@ -3,6 +3,7 @@ title = "America’s Cultural Revolution"
 subtitle = "How the Radical Left Conquered Everything"
 bookauthor = "Christopher F. Rufo"
 authorsite = "https://christopherrufo.com/"
+isbn = "9780063227538"
 year = 2023
 cover = 13837777
 tones = ["#7a2326", "#ddd2c4"]

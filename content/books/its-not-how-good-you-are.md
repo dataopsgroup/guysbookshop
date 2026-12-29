@@ -1,6 +1,7 @@
 +++
 title = "It’s Not How Good You Are, It’s How Good You Want to Be"
 bookauthor = "Paul Arden"
+isbn = "9780714843377"
 year = 2003
 cover = 454026
 tones = ["#8f8a80", "#f2d9a0"]

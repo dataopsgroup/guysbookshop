@@ -2,6 +2,7 @@
 title = "Motherless Brooklyn"
 bookauthor = "Jonathan Lethem"
 authorsite = "https://www.jonathanlethem.com/"
+isbn = "9781984899392"
 year = 1999
 cover = 10658916
 tones = ["#2f6f82", "#d5e6ea"]

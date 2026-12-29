@@ -3,6 +3,7 @@ title = "Going East"
 bookauthor = "Matthew d’Ancona"
 authorsite = "https://www.penguinrandomhouse.com/authors/6254/matthew-dancona/"
 indexas = ["d’Ancona, Matthew"]
+isbn = "9781400076031"
 year = 2003
 cover = "https://images.penguinrandomhouse.com/cover/9781400076031"
 tones = ["#7f8f94", "#e6d6c2"]

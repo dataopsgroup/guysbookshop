@@ -3,6 +3,7 @@ title = "The Unwinding"
 subtitle = "An Inner History of the New America"
 bookauthor = "George Packer"
 authorsite = "https://www.penguinrandomhouse.com/authors/23027/george-packer/"
+isbn = "9780374534608"
 year = 2013
 cover = 12659935
 tones = ["#3a6a9a", "#f0ece0"]

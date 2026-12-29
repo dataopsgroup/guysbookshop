@@ -3,6 +3,7 @@ title = "A Life on Our Planet"
 subtitle = "My Witness Statement and a Vision for the Future"
 bookauthor = "David Attenborough"
 authorsite = "https://www.hachettebookgroup.com/contributor/sir-david-attenborough/"
+isbn = "9781538719992"
 year = 2020
 cover = 10465916
 tones = ["#4a6a7a", "#e4e6df"]

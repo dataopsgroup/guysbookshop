@@ -1,6 +1,7 @@
 +++
 title = "Neutra"
 bookauthor = "Barbara Lamprecht"
+isbn = "9783836535960"
 year = 2004
 cover = 1029747
 tones = ["#3a7ab0", "#d8c8a0"]

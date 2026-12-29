@@ -1,6 +1,7 @@
 +++
 title = "Pure"
 bookauthor = "Andrew Miller"
+isbn = "9781609450670"
 year = 2011
 cover = "https://images.penguinrandomhouse.com/cover/9781609450670"
 tones = ["#9fc23a", "#2c2f26"]

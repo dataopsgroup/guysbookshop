@@ -3,6 +3,7 @@ title = "Principles"
 subtitle = "Life & Work"
 bookauthor = "Ray Dalio"
 authorsite = "https://www.principles.com/"
+isbn = "9781501124020"
 year = 2017
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781501124020/principles-9781501124020_xlg.jpg"
 tones = ["#242426", "#d6c6c4"]

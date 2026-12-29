@@ -2,6 +2,7 @@
 title = "The Closing of the American Mind"
 subtitle = "How Higher Education Has Failed Democracy and Impoverished the Souls of Today’s Students"
 bookauthor = "Allan Bloom"
+isbn = "9781451683202"
 year = 1987
 cover = 392154
 tones = ["#2f6f6a", "#ece3cd"]

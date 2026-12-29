@@ -1,6 +1,7 @@
 +++
 title = "A Confederacy of Dunces"
 bookauthor = "John Kennedy Toole"
+isbn = "9780802130204"
 year = 1980
 cover = 320687
 tones = ["#a8683c", "#f0dc8a"]

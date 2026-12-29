@@ -3,6 +3,7 @@ title = "These Truths"
 subtitle = "A History of the United States"
 bookauthor = "Jill Lepore"
 authorsite = "https://www.penguinrandomhouse.com/authors/17313/jill-lepore/"
+isbn = "9780393357424"
 year = 2018
 cover = 11153287
 tones = ["#33506b", "#e0d3c0"]

@@ -3,6 +3,7 @@ title = "Bad Blood"
 subtitle = "Secrets and Lies in a Silicon Valley Startup"
 bookauthor = "John Carreyrou"
 authorsite = "https://www.penguinrandomhouse.com/authors/2144061/john-carreyrou/"
+isbn = "9780525431992"
 year = 2018
 cover = 15773861
 tones = ["#2a2526", "#e0483a"]

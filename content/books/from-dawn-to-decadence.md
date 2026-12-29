@@ -2,6 +2,7 @@
 title = "From Dawn to Decadence"
 subtitle = "500 Years of Western Cultural Life, 1500 to the Present"
 bookauthor = "Jacques Barzun"
+isbn = "9780060928834"
 year = 2000
 cover = 8657
 tones = ["#2a2620", "#d8b45c"]

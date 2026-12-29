@@ -1,6 +1,7 @@
 +++
 title = "Plutarch’s Lives"
 bookauthor = "Plutarch"
+isbn = "9780375756764"
 year = 100
 cover = "https://images.penguinrandomhouse.com/cover/9780375756764"
 tones = ["#3a4a2a", "#e8d9a0"]

@@ -1,6 +1,7 @@
 +++
 title = "Economics in One Lesson"
 bookauthor = "Henry Hazlitt"
+isbn = "9780517548233"
 year = 1946
 cover = "https://images.penguinrandomhouse.com/cover/9780517548233"
 tones = ["#c0392c", "#f0d9a0"]

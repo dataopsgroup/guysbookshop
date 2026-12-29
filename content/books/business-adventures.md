@@ -2,6 +2,7 @@
 title = "Business Adventures"
 subtitle = "Twelve Classic Tales from the World of Wall Street"
 bookauthor = "John Brooks"
+isbn = "9781497644892"
 year = 1969
 cover = 8231778
 tones = ["#c4302b", "#ece3c4"]

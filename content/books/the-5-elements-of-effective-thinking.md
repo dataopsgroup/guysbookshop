@@ -2,6 +2,7 @@
 title = "The 5 Elements of Effective Thinking"
 bookauthor = "Edward B. Burger and Michael Starbird"
 indexas = ["Burger, Edward B.", "Starbird, Michael"]
+isbn = "9780691156668"
 year = 2012
 cover = 12450328
 tones = ["#4a8fc8", "#ecebe4"]

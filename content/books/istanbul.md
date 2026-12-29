@@ -3,6 +3,7 @@ title = "Istanbul"
 subtitle = "A Tale of Three Cities"
 bookauthor = "Bettany Hughes"
 authorsite = "https://www.bettanyhughes.co.uk/"
+isbn = "9780306825859"
 year = 2017
 cover = 11412993
 tones = ["#1f5f86", "#e2c66a"]

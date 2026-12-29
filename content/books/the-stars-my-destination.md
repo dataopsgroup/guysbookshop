@@ -1,6 +1,7 @@
 +++
 title = "The Stars My Destination"
 bookauthor = "Alfred Bester"
+isbn = "9781876963460"
 year = 1956
 cover = 421455
 tones = ["#5d6190", "#c9cbe6"]

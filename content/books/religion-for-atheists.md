@@ -4,6 +4,7 @@ subtitle = "A Non-believer’s Guide to the Uses of Religion"
 bookauthor = "Alain de Botton"
 authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
+isbn = "9780307476821"
 year = 2012
 cover = 8260128
 tones = ["#3a3026", "#d8c49a"]

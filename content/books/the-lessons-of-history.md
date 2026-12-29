@@ -3,6 +3,7 @@ title = "The Lessons of History"
 bookauthor = "Will and Ariel Durant"
 authorsite = "https://www.will-durant.com/"
 indexas = ["Durant, Will", "Durant, Ariel"]
+isbn = "9781439149959"
 year = 1968
 cover = 15159135
 tones = ["#1f5f6a", "#e8d9b4"]

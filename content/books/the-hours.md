@@ -2,6 +2,7 @@
 title = "The Hours"
 bookauthor = "Michael Cunningham"
 authorsite = "https://www.penguinrandomhouse.com/authors/6172/michael-cunningham/"
+isbn = "9780312243029"
 year = 1998
 cover = 223032
 tones = ["#4a3a22", "#e2cc98"]

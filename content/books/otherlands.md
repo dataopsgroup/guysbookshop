@@ -3,6 +3,7 @@ title = "Otherlands"
 subtitle = "A Journey Through Earth’s Extinct Worlds"
 bookauthor = "Thomas Halliday"
 authorsite = "https://www.thomashalliday.co.uk/"
+isbn = "9780593132906"
 year = 2022
 cover = 14588023
 tones = ["#23332a", "#cfd8a4"]

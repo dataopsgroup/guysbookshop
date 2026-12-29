@@ -3,6 +3,7 @@ title = "The Political Brain"
 subtitle = "The Role of Emotion in Deciding the Fate of the Nation"
 bookauthor = "Drew Westen"
 authorsite = "https://www.westenstrategies.com/"
+isbn = "9781586485733"
 year = 2007
 cover = 2942894
 tones = ["#a83a2a", "#ece4d0"]

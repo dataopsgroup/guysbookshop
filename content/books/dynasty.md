@@ -3,6 +3,7 @@ title = "Dynasty"
 subtitle = "The Rise and Fall of the House of Caesar"
 bookauthor = "Tom Holland"
 authorsite = "https://www.tom-holland.org/"
+isbn = "9780385537902"
 year = 2015
 cover = "https://images.penguinrandomhouse.com/cover/9780385537841"
 tones = ["#1a6e70", "#e2d8c4"]

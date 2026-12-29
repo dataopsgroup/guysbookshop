@@ -2,6 +2,7 @@
 title = "The Borrower"
 bookauthor = "Rebecca Makkai"
 authorsite = "https://rebeccamakkai.com/"
+isbn = "9780143120957"
 year = 2011
 cover = 10316130
 tones = ["#3a4048", "#e88a3a"]

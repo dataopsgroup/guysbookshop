@@ -2,6 +2,7 @@
 title = "The Plot Against America"
 bookauthor = "Philip Roth"
 authorsite = "https://www.penguinrandomhouse.com/authors/2118621/philip-roth/"
+isbn = "9780593310885"
 year = 2004
 cover = 8349174
 tones = ["#7a5a7f", "#e6d9c0"]

@@ -2,6 +2,7 @@
 title = "All Systems Red"
 bookauthor = "Martha Wells"
 authorsite = "https://www.marthawells.com/"
+isbn = "9780765397539"
 year = 2017
 cover = 9157148
 tones = ["#8e2f22", "#e09a88"]

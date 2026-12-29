@@ -2,6 +2,7 @@
 title = "A Farewell to Arms"
 bookauthor = "Ernest Hemingway"
 authorsite = "https://www.hemingwaysociety.org/"
+isbn = "9781476764528"
 year = 1929
 cover = "https://covers.openlibrary.org/b/isbn/9781476764528-L.jpg"
 tones = ["#2f3f63", "#e8b86a"]

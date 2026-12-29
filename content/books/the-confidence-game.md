@@ -3,6 +3,7 @@ title = "The Confidence Game"
 subtitle = "Why We Fall for It . . . Every Time"
 bookauthor = "Maria Konnikova"
 authorsite = "https://www.mariakonnikova.com/"
+isbn = "9780143109877"
 year = 2016
 cover = "https://images.penguinrandomhouse.com/cover/9780525427414"
 tones = ["#b01f2a", "#f3dcd6"]

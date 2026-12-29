@@ -3,6 +3,7 @@ title = "The Romans"
 subtitle = "A 2,000-Year History"
 bookauthor = "Edward J. Watts"
 authorsite = "https://www.hachettebookgroup.com/contributor/edward-j-watts/"
+isbn = "9781541619814"
 year = 2025
 cover = "https://www.hachettebookgroup.com/wp-content/uploads/2026/11/9781541619814.jpg"
 tones = ["#2c2f33", "#d99a2c"]

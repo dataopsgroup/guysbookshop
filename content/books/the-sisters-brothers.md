@@ -1,6 +1,7 @@
 +++
 title = "The Sisters Brothers"
 bookauthor = "Patrick deWitt"
+isbn = "9780062041289"
 year = 2011
 cover = 7438807
 tones = ["#4f6a99", "#d5deee"]

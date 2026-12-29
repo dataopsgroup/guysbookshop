@@ -3,6 +3,7 @@ title = "Against the Machine"
 subtitle = "On the Unmaking of Humanity"
 bookauthor = "Paul Kingsnorth"
 authorsite = "https://www.paulkingsnorth.net/"
+isbn = "9780593850633"
 year = 2025
 cover = "https://images.penguinrandomhouse.com/cover/9780593850633"
 tones = ["#1f3b30", "#a8c8a0"]

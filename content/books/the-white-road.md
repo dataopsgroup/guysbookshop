@@ -4,6 +4,7 @@ subtitle = "Journey into an Obsession"
 bookauthor = "Edmund de Waal"
 authorsite = "https://www.edmunddewaal.com/"
 indexas = ["de Waal, Edmund"]
+isbn = "9781250097323"
 year = 2015
 cover = 11617851
 tones = ["#8fa8b8", "#f4f4f0"]

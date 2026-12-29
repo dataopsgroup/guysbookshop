@@ -3,6 +3,7 @@ title = "Brunelleschi’s Dome"
 subtitle = "How a Renaissance Genius Reinvented Architecture"
 bookauthor = "Ross King"
 authorsite = "https://www.rosskingbooks.com/"
+isbn = "9781620401934"
 year = 2000
 cover = 109275
 tones = ["#5f7d3a", "#ecd79a"]

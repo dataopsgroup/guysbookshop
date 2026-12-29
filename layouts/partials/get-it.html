@@ -1,4 +1,6 @@
-{{/* Library first, then Bookshop.org. Search links by default; override with worldcat / bookshop in front matter. */}}
+{{/* Library first, then Bookshop.org. With an isbn (front matter, or per volume) the Bookshop.org link carries our affiliate ID
+     and the disclosure shows; without one it is a plain search link, because Bookshop.org has no affiliate search links. */}}
+{{- $aff := site.Params.bookshopAffiliate }}{{ $paid := false }}
 {{- if .Params.bookauthor }}
 {{- if .Params.volumes }}
 <aside class="get-it" id="get-it">
@@ -6,15 +8,21 @@
   <ul>
     {{- range .Params.volumes }}
     {{- $q := printf "%s %s" (.search | default .title) $.Params.bookauthor | urlquery }}
-    <li><strong>{{ .title }}</strong> <a href="https://search.worldcat.org/search?q={{ $q }}" target="_blank" rel="noopener" aria-label="Find {{ .title }} at your library">Library</a> <a href="https://bookshop.org/search?keywords={{ $q }}" target="_blank" rel="noopener" aria-label="Find {{ .title }} at Bookshop.org">Bookshop.org</a></li>
+    {{- $shop := printf "https://bookshop.org/search?keywords=%s" $q }}{{ $rel := "noopener" }}
+    {{- if and $aff .isbn }}{{ $shop = printf "https://bookshop.org/a/%s/%s" $aff .isbn }}{{ $rel = "sponsored noopener" }}{{ $paid = true }}{{ end }}
+    <li><strong>{{ .title }}</strong> <a href="https://search.worldcat.org/search?q={{ $q }}" target="_blank" rel="noopener" aria-label="Find {{ .title }} at your library">Library</a> <a href="{{ $shop }}" target="_blank" rel="{{ $rel }}" aria-label="Find {{ .title }} at Bookshop.org">Bookshop.org</a></li>
     {{- end }}
   </ul>
+  {{- if $paid }}{{ partial "disclosure.html" . }}{{ end }}
 </aside>
 {{- else }}
 {{- $q := printf "%s %s" (.Params.linktitle | default .Title) .Params.bookauthor | urlquery }}
+{{- $shop := printf "https://bookshop.org/search?keywords=%s" $q }}{{ $rel := "noopener" }}
+{{- if and $aff .Params.isbn }}{{ $shop = printf "https://bookshop.org/a/%s/%s" $aff .Params.isbn }}{{ $rel = "sponsored noopener" }}{{ $paid = true }}{{ end }}
 <aside class="get-it">
   <a class="get-library" href="{{ .Params.worldcat | default (printf "https://search.worldcat.org/search?q=%s" $q) }}" target="_blank" rel="noopener">Find it at your library</a>
-  <p>Rather own a copy? <a href="{{ .Params.bookshop | default (printf "https://bookshop.org/search?keywords=%s" $q) }}" target="_blank" rel="noopener">Bookshop.org</a></p>
+  <p>Rather own a copy? <a href="{{ $shop }}" target="_blank" rel="{{ $rel }}">Bookshop.org</a></p>
+  {{- if $paid }}{{ partial "disclosure.html" . }}{{ end }}
 </aside>
 {{- end }}
 {{- end }}

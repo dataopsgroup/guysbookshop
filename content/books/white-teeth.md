@@ -2,6 +2,7 @@
 title = "White Teeth"
 bookauthor = "Zadie Smith"
 authorsite = "https://www.zadiesmith.com/"
+isbn = "9780375703867"
 year = 2000
 cover = 14896222
 tones = ["#b23a35", "#bfe0dc"]

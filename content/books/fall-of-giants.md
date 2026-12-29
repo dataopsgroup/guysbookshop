@@ -3,6 +3,7 @@ title = "Fall of Giants"
 subtitle = "The Century Trilogy, Book One"
 bookauthor = "Ken Follett"
 authorsite = "https://ken-follett.com/"
+isbn = "9780451232571"
 year = 2010
 cover = "https://images.penguinrandomhouse.com/cover/9780451232571"
 tones = ["#a8431f", "#f2c27a"]

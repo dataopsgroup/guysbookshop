@@ -170,3 +170,6 @@
 .letter-btn { display: inline-block; padding: .9rem 1.75rem; background: #6e2420; color: #fbf6e6; font: 700 1rem/1 var(--font-heading); }
 .letter-btn:hover { background: #55190f; color: #fbf6e6; }
 .letter .letter-note { margin-top: .5rem; font-size: .867rem; }
+
+/* Affiliate disclosure under the Bookshop.org link */
+.get-it .disclosure { margin-top: .5rem; font-size: .867rem; }

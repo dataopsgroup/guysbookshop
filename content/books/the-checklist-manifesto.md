@@ -3,6 +3,7 @@ title = "The Checklist Manifesto"
 subtitle = "How to Get Things Right"
 bookauthor = "Atul Gawande"
 authorsite = "https://atulgawande.com/"
+isbn = "9780312430009"
 year = 2009
 cover = 15774239
 tones = ["#b01f24", "#f4dcd6"]

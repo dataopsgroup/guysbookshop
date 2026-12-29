@@ -4,6 +4,7 @@ subtitle = "The Struggle Between Faith and Reason, 1798 to Modern Times"
 bookauthor = "Christopher de Bellaigue"
 authorsite = "https://www.christopherdebellaigue.com/"
 indexas = ["de Bellaigue, Christopher"]
+isbn = "9780871403735"
 year = 2017
 cover = 13733328
 tones = ["#2f3a6a", "#d9b85a"]

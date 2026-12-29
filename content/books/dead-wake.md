@@ -3,6 +3,7 @@ title = "Dead Wake"
 subtitle = "The Last Crossing of the Lusitania"
 bookauthor = "Erik Larson"
 authorsite = "https://eriklarsonbooks.com/"
+isbn = "9780307408877"
 year = 2015
 cover = "https://images.penguinrandomhouse.com/cover/9780307408877"
 tones = ["#8a4a2e", "#e6bb9c"]

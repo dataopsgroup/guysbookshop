@@ -2,6 +2,7 @@
 title = "Civilization and Its Discontents"
 bookauthor = "Sigmund Freud"
 authorsite = "https://www.freud.org.uk/"
+isbn = "9780393304510"
 year = 1930
 cover = "https://images.penguinrandomhouse.com/cover/9780141018997"
 tones = ["#5a9a90", "#f0efe8"]

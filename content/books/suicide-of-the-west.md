@@ -3,6 +3,7 @@ title = "Suicide of the West"
 subtitle = "How the Rebirth of Tribalism, Populism, Nationalism, and Identity Politics Is Destroying American Democracy"
 bookauthor = "Jonah Goldberg"
 authorsite = "https://jonahgoldberg.com/"
+isbn = "9781101904954"
 year = 2018
 cover = "https://images.penguinrandomhouse.com/cover/9781101904930"
 tones = ["#2f9a94", "#dff0ec"]

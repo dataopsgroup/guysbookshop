@@ -3,6 +3,7 @@ title = "Hip"
 subtitle = "The History"
 bookauthor = "John Leland"
 authorsite = "https://www.penguinrandomhouse.com/authors/236980/john-leland/"
+isbn = "9780060528188"
 year = 2004
 cover = 27557
 tones = ["#c46a28", "#f2e2cc"]

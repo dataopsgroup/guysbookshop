@@ -2,6 +2,7 @@
 title = "The Landmark Thucydides"
 subtitle = "A Comprehensive Guide to the Peloponnesian War"
 bookauthor = "Thucydides"
+isbn = "9780684827902"
 year = 1996
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9780684827902/the-landmark-thucydides-9780684827902_xlg.jpg"
 tones = ["#a8853f", "#efe0b8"]

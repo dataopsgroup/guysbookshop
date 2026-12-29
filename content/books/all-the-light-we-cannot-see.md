@@ -2,6 +2,7 @@
 title = "All the Light We Cannot See"
 bookauthor = "Anthony Doerr"
 authorsite = "https://www.anthonydoerr.com/"
+isbn = "9781501173219"
 year = 2014
 cover = 14559680
 tones = ["#24475f", "#c8dbe4"]

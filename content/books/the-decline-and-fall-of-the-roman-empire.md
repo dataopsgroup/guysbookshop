@@ -2,6 +2,7 @@
 title = "The Decline and Fall of the Roman Empire"
 subtitle = "Abridged Edition"
 bookauthor = "Edward Gibbon"
+isbn = "9780375758119"
 year = 1776
 cover = "https://images.penguinrandomhouse.com/cover/9780375758119"
 tones = ["#b8651f", "#f0dcb4"]

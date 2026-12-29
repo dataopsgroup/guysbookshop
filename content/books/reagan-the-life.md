@@ -3,6 +3,7 @@ title = "Reagan"
 subtitle = "The Life"
 bookauthor = "H. W. Brands"
 authorsite = "https://www.penguinrandomhouse.com/authors/2168121/h-w-brands/"
+isbn = "9780307951144"
 year = 2015
 cover = "https://images.penguinrandomhouse.com/cover/9780307951144"
 tones = ["#7a5a2a", "#ebe3d0"]

@@ -3,6 +3,7 @@ title = "Cod"
 subtitle = "A Biography of the Fish That Changed the World"
 bookauthor = "Mark Kurlansky"
 authorsite = "https://www.markkurlansky.com/"
+isbn = "9780140275018"
 year = 1997
 cover = 415115
 tones = ["#5a6f78", "#e2d9c2"]

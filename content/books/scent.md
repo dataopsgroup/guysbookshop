@@ -3,6 +3,7 @@ title = "Scent"
 subtitle = "A Natural History of Fragrance"
 bookauthor = "Elise Vernon Pearlstine"
 authorsite = "https://www.elisevernonpearlstine.com/"
+isbn = "9780300246964"
 year = 2022
 cover = 13140966
 tones = ["#6e7a55", "#eee6d8"]

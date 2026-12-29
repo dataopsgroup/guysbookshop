@@ -2,6 +2,7 @@
 title = "Scaling People"
 subtitle = "Tactics for Management and Company Building"
 bookauthor = "Claire Hughes Johnson"
+isbn = "9781953953216"
 year = 2023
 cover = 13555875
 tones = ["#8a5f3a", "#2f3f8a"]

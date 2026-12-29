@@ -2,6 +2,7 @@
 title = "Norse Mythology"
 bookauthor = "Neil Gaiman"
 authorsite = "https://www.neilgaiman.com/"
+isbn = "9780393356182"
 year = 2017
 cover = 7898682
 tones = ["#5c4a35", "#e2b98a"]

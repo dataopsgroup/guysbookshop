@@ -3,6 +3,7 @@ title = "Looking for Jake"
 subtitle = "Stories"
 bookauthor = "China Miéville"
 authorsite = "https://www.panmacmillan.com/authors/china-mieville/1968"
+isbn = "9780345476074"
 year = 2005
 cover = 211605
 tones = ["#2a3345", "#a9b8cc"]

@@ -1,6 +1,7 @@
 +++
 title = "The Polished Hoe"
 bookauthor = "Austin Clarke"
+isbn = "9780060557621"
 year = 2002
 cover = 29240
 tones = ["#4a3a34", "#e9e2d3"]

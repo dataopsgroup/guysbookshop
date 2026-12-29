@@ -3,6 +3,7 @@ title = "Stiff"
 subtitle = "The Curious Lives of Human Cadavers"
 bookauthor = "Mary Roach"
 authorsite = "https://maryroach.net/"
+isbn = "9780393324822"
 year = 2003
 cover = 250591
 tones = ["#c23a68", "#f7c3d3"]

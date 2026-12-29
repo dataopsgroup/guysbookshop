@@ -3,6 +3,7 @@ title = "Maximum City"
 subtitle = "Bombay Lost and Found"
 bookauthor = "Suketu Mehta"
 authorsite = "https://www.suketumehta.com/"
+isbn = "9780375703409"
 year = 2004
 cover = 225645
 tones = ["#4a2a5c", "#d98a8a"]

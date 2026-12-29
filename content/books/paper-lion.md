@@ -2,6 +2,7 @@
 title = "Paper Lion"
 subtitle = "Confessions of a Last-String Quarterback"
 bookauthor = "George Plimpton"
+isbn = "9780316284509"
 year = 1966
 cover = 13060423
 tones = ["#1f5f9a", "#d9dee3"]

@@ -3,6 +3,7 @@ title = "We Wish to Inform You That Tomorrow We Will Be Killed with Our Families
 subtitle = "Stories from Rwanda"
 bookauthor = "Philip Gourevitch"
 authorsite = "https://www.penguinrandomhouse.com/authors/117407/philip-gourevitch/"
+isbn = "9780312243357"
 year = 1998
 cover = 223588
 tones = ["#3f7f93", "#e8dcd0"]

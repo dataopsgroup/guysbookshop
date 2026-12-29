@@ -2,6 +2,7 @@
 title = "Inventing the Individual"
 subtitle = "The Origins of Western Liberalism"
 bookauthor = "Larry Siedentop"
+isbn = "9780674979888"
 year = 2014
 cover = 7849063
 tones = ["#b8522f", "#f0dccb"]

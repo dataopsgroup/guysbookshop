@@ -3,6 +3,7 @@ title = "A History of Knowledge"
 subtitle = "Past, Present, and Future"
 bookauthor = "Charles Van Doren"
 indexas = ["Van Doren, Charles"]
+isbn = "9780345373168"
 year = 1991
 cover = 207830
 tones = ["#5a2a2a", "#e8c890"]

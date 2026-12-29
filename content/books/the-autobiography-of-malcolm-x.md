@@ -3,6 +3,7 @@ title = "The Autobiography of Malcolm X"
 bookauthor = "Malcolm X with Alex Haley"
 authorsite = "https://www.malcolmx.com/"
 indexas = ["X, Malcolm", "Haley, Alex"]
+isbn = "9780345350688"
 year = 1965
 cover = 7253273
 tones = ["#2f6662", "#e8826f"]

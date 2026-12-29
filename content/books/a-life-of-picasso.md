@@ -2,6 +2,7 @@
 title = "A Life of Picasso"
 subtitle = "Volumes II to IV"
 bookauthor = "John Richardson"
+isbn = "9780375711510"
 year = 1996
 cover = 253799
 tones = ["#b02a30", "#e8dcc8"]

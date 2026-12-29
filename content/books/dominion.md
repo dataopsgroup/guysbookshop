@@ -3,6 +3,7 @@ title = "Dominion"
 subtitle = "How the Christian Revolution Remade the World"
 bookauthor = "Tom Holland"
 authorsite = "https://www.tom-holland.org/"
+isbn = "9781541675599"
 year = 2019
 cover = 9094964
 tones = ["#4a3a22", "#5ab8d0"]

@@ -2,6 +2,7 @@
 title = "The Rise and Fall of the Third Reich"
 subtitle = "A History of Nazi Germany"
 bookauthor = "William L. Shirer"
+isbn = "9781451651683"
 year = 1960
 cover = 15354441
 tones = ["#2b2b2e", "#b9a98a"]

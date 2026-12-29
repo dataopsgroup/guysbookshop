@@ -3,6 +3,7 @@ title = "Truth"
 subtitle = "How the Many Sides to Every Story Shape Our Reality"
 bookauthor = "Hector Macdonald"
 authorsite = "https://www.hectormacdonald.com/"
+isbn = "9780316510837"
 year = 2018
 cover = 8809674
 tones = ["#e0a82a", "#2f9a8a"]

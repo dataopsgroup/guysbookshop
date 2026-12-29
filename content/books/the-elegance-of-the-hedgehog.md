@@ -1,6 +1,7 @@
 +++
 title = "The Elegance of the Hedgehog"
 bookauthor = "Muriel Barbery"
+isbn = "9781933372600"
 year = 2006
 cover = 5698313
 tones = ["#3f6b94", "#f2d469"]

@@ -2,6 +2,7 @@
 title = "East Village Tetralogy"
 subtitle = "Four Plays"
 bookauthor = "Arthur Nersesian"
+isbn = "9781888451856"
 year = 2006
 cover = 936352
 tones = ["#5a5a60", "#e3df7a"]

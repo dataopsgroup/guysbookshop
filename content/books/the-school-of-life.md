@@ -3,6 +3,7 @@ title = "The School of Life"
 subtitle = "An Emotional Education"
 bookauthor = "The School of Life, introduced by Alain de Botton"
 indexas = ["School of Life, The"]
+isbn = "9781912891160"
 year = 2019
 cover = 10329695
 tones = ["#e0b81c", "#3a3a3a"]

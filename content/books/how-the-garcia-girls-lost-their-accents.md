@@ -2,6 +2,7 @@
 title = "How the García Girls Lost Their Accents"
 bookauthor = "Julia Alvarez"
 authorsite = "https://www.juliaalvarez.com/"
+isbn = "9780143136552"
 year = 1991
 cover = 721470
 tones = ["#a8562f", "#f3dca8"]

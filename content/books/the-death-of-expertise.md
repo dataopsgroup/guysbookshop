@@ -2,6 +2,7 @@
 title = "The Death of Expertise"
 subtitle = "The Campaign Against Established Knowledge and Why It Matters"
 bookauthor = "Tom Nichols"
+isbn = "9780190469412"
 year = 2017
 cover = 14456978
 tones = ["#5fa58f", "#ece8dc"]

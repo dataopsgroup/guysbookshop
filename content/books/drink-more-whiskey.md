@@ -2,6 +2,7 @@
 title = "Drink More Whiskey"
 subtitle = "Everything You Need to Know About Your New Favorite Drink"
 bookauthor = "Daniel Yaffe"
+isbn = "9781452126340"
 year = 2013
 tones = ["#a8282a", "#e8c23a"]
 date = 2026-12-26T14:27:17Z

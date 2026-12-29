@@ -2,6 +2,7 @@
 title = "The Complete Stories"
 bookauthor = "Bernard Malamud"
 authorsite = "https://us.macmillan.com/author/bernardmalamud"
+isbn = "9780374525750"
 year = 1997
 cover = 222842
 tones = ["#1f3a56", "#c9d3dc"]

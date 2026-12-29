@@ -3,6 +3,7 @@ title = "SPQR"
 subtitle = "A History of Ancient Rome"
 bookauthor = "Mary Beard"
 authorsite = "https://www.penguinrandomhouse.com/authors/232121/mary-beard/"
+isbn = "9781631492228"
 year = 2015
 cover = 10382021
 tones = ["#9a8b6c", "#ece3cd"]

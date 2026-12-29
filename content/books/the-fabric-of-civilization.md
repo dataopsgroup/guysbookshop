@@ -3,6 +3,7 @@ title = "The Fabric of Civilization"
 subtitle = "How Textiles Made the World"
 bookauthor = "Virginia Postrel"
 authorsite = "https://vpostrel.com/"
+isbn = "9781541617605"
 year = 2020
 cover = 10513142
 tones = ["#2f5f86", "#e2b45a"]

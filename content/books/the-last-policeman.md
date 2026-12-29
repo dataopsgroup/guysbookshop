@@ -14,18 +14,21 @@ take = """This trilogy was really good. Spare, detailed, absolutely believable, 
 
 [[volumes]]
   title = "The Last Policeman"
+isbn = "9781594746741"
   id = "the-last-policeman"
   year = 2012
   cover = 7249125
 
 [[volumes]]
   title = "Countdown City"
+isbn = "9781594746260"
   id = "countdown-city"
   year = 2013
   cover = "https://images.penguinrandomhouse.com/cover/9781594746260"
 
 [[volumes]]
   title = "World of Trouble"
+isbn = "9781594746857"
   id = "world-of-trouble"
   year = 2014
   cover = 10796706

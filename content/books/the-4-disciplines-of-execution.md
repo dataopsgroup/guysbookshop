@@ -4,6 +4,7 @@ subtitle = "Achieving Your Wildly Important Goals"
 bookauthor = "Chris McChesney, Sean Covey and Jim Huling"
 authorsite = "https://www.penguinrandomhouse.com/authors/2172773/chris-mcchesney/"
 indexas = ["McChesney, Chris", "Covey, Sean", "Huling, Jim"]
+isbn = "9781982156978"
 year = 2012
 cover = 9136687
 tones = ["#2f5f9a", "#e8c050"]

@@ -3,6 +3,7 @@ title = "Tinker Tailor Soldier Spy"
 bookauthor = "John le Carré"
 authorsite = "https://johnlecarre.com/"
 indexas = ["le Carré, John"]
+isbn = "9780143119784"
 year = 1974
 cover = 8752853
 tones = ["#7fa0a8", "#e6e2d2"]

@@ -2,6 +2,7 @@
 title = "Armada"
 bookauthor = "Ernest Cline"
 authorsite = "https://www.penguinrandomhouse.com/authors/130867/ernest-cline/"
+isbn = "9780804137270"
 year = 2015
 cover = 7421644
 tones = ["#1f3f5a", "#4ad0e0"]

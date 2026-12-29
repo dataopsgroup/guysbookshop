@@ -2,6 +2,7 @@
 title = "Let’s Talk About Love"
 subtitle = "A Journey to the End of Taste"
 bookauthor = "Carl Wilson"
+isbn = "9781441166777"
 year = 2007
 cover = 1572313
 tones = ["#7a3427", "#e3d3b0"]

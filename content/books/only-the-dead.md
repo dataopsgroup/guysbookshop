@@ -2,6 +2,7 @@
 title = "Only the Dead"
 bookauthor = "Jack Carr"
 authorsite = "https://www.officialjackcarr.com/"
+isbn = "9781982181697"
 year = 2023
 cover = 14317401
 tones = ["#22394a", "#e8552b"]

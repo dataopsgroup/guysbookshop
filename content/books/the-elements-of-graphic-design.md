@@ -2,6 +2,7 @@
 title = "The Elements of Graphic Design"
 bookauthor = "Alex W. White"
 authorsite = "https://www.alexanderwwhite.com/"
+isbn = "9781621537595"
 year = 2002
 cover = 12730687
 tones = ["#b5281e", "#f0d8cc"]

@@ -3,6 +3,7 @@ title = "Paul"
 subtitle = "The Pagans’ Apostle"
 bookauthor = "Paula Fredriksen"
 authorsite = "https://www.penguinrandomhouse.com/authors/9274/paula-fredriksen/"
+isbn = "9780300225884"
 year = 2017
 cover = "https://yale-press-us.imgix.net/covers/9780300225884.jpg"
 tones = ["#a82a30", "#f0e6cc"]

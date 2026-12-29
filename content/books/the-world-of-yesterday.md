@@ -2,6 +2,7 @@
 title = "The World of Yesterday"
 subtitle = "Memoirs of a European"
 bookauthor = "Stefan Zweig"
+isbn = "9780803226616"
 year = 1942
 cover = 13349056
 tones = ["#2fa8c0", "#2f4448"]

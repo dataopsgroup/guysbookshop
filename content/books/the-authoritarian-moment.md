@@ -3,6 +3,7 @@ title = "The Authoritarian Moment"
 subtitle = "How the Left Weaponized America’s Institutions Against Dissent"
 bookauthor = "Ben Shapiro"
 authorsite = "https://www.dailywire.com/author/ben-shapiro"
+isbn = "9780063001848"
 year = 2021
 cover = 12420291
 tones = ["#a82630", "#f0d8d4"]

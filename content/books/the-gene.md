@@ -3,6 +3,7 @@ title = "The Gene"
 subtitle = "An Intimate History"
 bookauthor = "Siddhartha Mukherjee"
 authorsite = "https://siddharthamukherjee.com/"
+isbn = "9781476733500"
 year = 2016
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781476733500/the-gene-9781476733500_xlg.jpg"
 tones = ["#e0b020", "#c8302c"]

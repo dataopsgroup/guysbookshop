@@ -2,6 +2,7 @@
 title = "A Soldier of the Great War"
 bookauthor = "Mark Helprin"
 authorsite = "https://www.markhelprin.org/"
+isbn = "9780156031134"
 year = 1991
 cover = 115855
 tones = ["#6e4a22", "#e8c58a"]

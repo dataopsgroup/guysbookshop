@@ -3,6 +3,7 @@ title = "Papyrus"
 subtitle = "The Invention of Books in the Ancient World"
 bookauthor = "Irene Vallejo"
 authorsite = "https://www.penguinrandomhouse.com/authors/2241964/irene-vallejo/"
+isbn = "9780593318898"
 year = 2019
 cover = "https://images.penguinrandomhouse.com/cover/9780593318898"
 tones = ["#7a6a7a", "#dfe6d8"]

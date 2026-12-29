@@ -2,6 +2,7 @@
 title = "Empire of the Elite"
 subtitle = "Inside Condé Nast, the Media Dynasty That Reshaped America"
 bookauthor = "Michael M. Grynbaum"
+isbn = "9781668003916"
 year = 2025
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668003916/empire-of-the-elite-9781668003916_xlg.jpg"
 tones = ["#d02a2a", "#f4efe8"]

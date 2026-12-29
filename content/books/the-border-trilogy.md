@@ -3,6 +3,7 @@ title = "The Border Trilogy"
 subtitle = "All the Pretty Horses, The Crossing, Cities of the Plain"
 bookauthor = "Cormac McCarthy"
 authorsite = "https://www.penguinrandomhouse.com/authors/19680/cormac-mccarthy/"
+isbn = "9780375407932"
 year = 1998
 cover = 225981
 tones = ["#9c2f24", "#ecd2a0"]

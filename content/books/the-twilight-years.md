@@ -2,6 +2,7 @@
 title = "The Twilight Years"
 subtitle = "Paris in the 1930s"
 bookauthor = "William Wiser"
+isbn = "9780143118114"
 year = 2000
 cover = 543128
 tones = ["#6b2f3a", "#e6d9ae"]

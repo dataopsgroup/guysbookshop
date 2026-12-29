@@ -2,6 +2,7 @@
 title = "Walkaway"
 bookauthor = "Cory Doctorow"
 authorsite = "https://craphound.com/"
+isbn = "9780765392770"
 year = 2017
 cover = 8458597
 tones = ["#e0461f", "#2c2624"]

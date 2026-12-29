@@ -2,6 +2,7 @@
 title = "A God in Ruins"
 bookauthor = "Kate Atkinson"
 authorsite = "https://www.kateatkinson.co.uk/"
+isbn = "9780316176507"
 year = 2015
 cover = 8354517
 tones = ["#a88a5c", "#efe3c8"]

@@ -3,6 +3,7 @@ title = "The Right Side of History"
 subtitle = "How Reason and Moral Purpose Made the West Great"
 bookauthor = "Ben Shapiro"
 authorsite = "https://www.dailywire.com/author/ben-shapiro"
+isbn = "9780062857903"
 year = 2019
 cover = 8797704
 tones = ["#2f5f8f", "#f0d6d0"]

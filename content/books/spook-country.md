@@ -2,6 +2,7 @@
 title = "Spook Country"
 bookauthor = "William Gibson"
 authorsite = "https://williamgibsonbooks.com/"
+isbn = "9780425226711"
 year = 2007
 cover = 8355736
 tones = ["#2e3236", "#a9b4ba"]

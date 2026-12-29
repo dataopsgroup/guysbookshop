@@ -2,6 +2,7 @@
 title = "Zero World"
 bookauthor = "Jason M. Hough"
 authorsite = "https://www.jasonhough.com/"
+isbn = "9780553391282"
 year = 2015
 cover = 8754148
 tones = ["#8d9499", "#c8252b"]

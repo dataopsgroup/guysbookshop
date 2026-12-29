@@ -2,6 +2,7 @@
 title = "Neuromancer"
 bookauthor = "William Gibson"
 authorsite = "https://williamgibsonbooks.com/"
+isbn = "9780441569595"
 year = 1984
 cover = "https://covers.openlibrary.org/b/isbn/9780441569595-L.jpg"
 tones = ["#2b2f6b", "#c9b8d8"]

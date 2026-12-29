@@ -3,6 +3,7 @@ title = "The Man Who Made Lists"
 subtitle = "Love, Death, Madness, and the Creation of Roget’s Thesaurus"
 bookauthor = "Joshua Kendall"
 authorsite = "https://www.joshuackendall.com/"
+isbn = "9780425225899"
 year = 2008
 cover = 2413500
 tones = ["#2f2f2f", "#c8b892"]

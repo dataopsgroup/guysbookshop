@@ -2,6 +2,7 @@
 title = "The Sun Also Rises"
 bookauthor = "Ernest Hemingway"
 authorsite = "https://www.hemingwaysociety.org/"
+isbn = "9780743297332"
 year = 1926
 cover = "https://covers.openlibrary.org/b/isbn/9780743297332-L.jpg"
 tones = ["#c4552a", "#f6d08a"]

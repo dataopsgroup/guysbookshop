@@ -3,6 +3,7 @@ title = "The Irresistible Consultant’s Guide to Winning Clients"
 subtitle = "6 Steps to Unlimited Clients & Financial Freedom"
 bookauthor = "David A. Fields"
 authorsite = "https://www.davidafields.com/"
+isbn = "9781683501640"
 year = 2017
 cover = 12419737
 tones = ["#a83226", "#e9dccb"]

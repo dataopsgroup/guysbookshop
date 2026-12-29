@@ -4,6 +4,7 @@ subtitle = "A User’s Manual"
 bookauthor = "Alain de Botton"
 authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
+isbn = "9780307476838"
 year = 2014
 cover = "https://images.penguinrandomhouse.com/cover/9780307379122"
 tones = ["#8a857c", "#efe9dd"]

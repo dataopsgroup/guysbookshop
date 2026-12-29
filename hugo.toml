@@ -150,6 +150,8 @@ enableRobotsTXT = true
   # Formspree form address, like "https://formspree.io/f/abcdwxyz". Empty hides the contact form.
   contactForm = "https://formspree.io/f/mjyrlvgr"
   contactEmail = "geoff@guysbookshop.com"
+  # Bookshop.org affiliate ID. Books with an isbn in their front matter get an affiliate link and the disclosure; others get a plain search link.
+  bookshopAffiliate = "134338"
   # Substack address, no slash at the end. Empty hides the newsletter panel.
   newsletter = "https://guysbookshop.substack.com"
   # Picture shown when a page without its own image is shared

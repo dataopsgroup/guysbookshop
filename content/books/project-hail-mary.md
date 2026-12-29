@@ -2,6 +2,7 @@
 title = "Project Hail Mary"
 bookauthor = "Andy Weir"
 authorsite = "https://andyweirauthor.com/"
+isbn = "9780593135228"
 year = 2021
 cover = 14567764
 tones = ["#9a8631", "#020202"]

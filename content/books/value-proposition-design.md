@@ -4,6 +4,7 @@ subtitle = "How to Create Products and Services Customers Want"
 bookauthor = "Alexander Osterwalder, Yves Pigneur, Greg Bernarda and Alan Smith"
 authorsite = "https://www.strategyzer.com/"
 indexas = ["Osterwalder, Alexander", "Pigneur, Yves", "Bernarda, Greg", "Smith, Alan"]
+isbn = "9781118968055"
 year = 2014
 cover = 10196709
 tones = ["#2f9ac8", "#f0a02a"]

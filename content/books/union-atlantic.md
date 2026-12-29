@@ -2,6 +2,7 @@
 title = "Union Atlantic"
 bookauthor = "Adam Haslett"
 authorsite = "https://www.adamhaslett.net/"
+isbn = "9780307388292"
 year = 2010
 cover = 6420967
 tones = ["#8d3038", "#efe6d2"]

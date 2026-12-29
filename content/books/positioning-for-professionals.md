@@ -2,6 +2,7 @@
 title = "Positioning for Professionals"
 subtitle = "How Professional Knowledge Firms Can Differentiate Their Way to Success"
 bookauthor = "Tim Williams"
+isbn = "9780470587157"
 year = 2010
 cover = 9804657
 tones = ["#1f6f9a", "#d3e4ec"]

@@ -2,6 +2,7 @@
 title = "Roadside Picnic"
 bookauthor = "Arkady and Boris Strugatsky"
 indexas = ["Strugatsky, Arkady", "Strugatsky, Boris"]
+isbn = "9781613743416"
 year = 1972
 cover = 14356127
 tones = ["#5f7a74", "#c9d8d2"]

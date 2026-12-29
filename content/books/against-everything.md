@@ -3,6 +3,7 @@ title = "Against Everything"
 subtitle = "Essays"
 bookauthor = "Mark Greif"
 authorsite = "https://www.penguinrandomhouse.com/authors/2017680/mark-greif/"
+isbn = "9781101971741"
 year = 2016
 cover = 7894800
 tones = ["#b03a34", "#e9dfc6"]

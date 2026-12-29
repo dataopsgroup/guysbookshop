@@ -1,6 +1,7 @@
 +++
 title = "The Ten Books on Architecture"
 bookauthor = "Vitruvius"
+isbn = "9780486206455"
 year = 1914
 cover = 308574
 tones = ["#8a4a1f", "#e9c48f"]

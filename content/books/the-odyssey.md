@@ -1,6 +1,7 @@
 +++
 title = "The Odyssey"
 bookauthor = "Homer"
+isbn = "9780140268867"
 year = 1996
 cover = 401244
 tones = ["#8c3a22", "#f0dcc0"]

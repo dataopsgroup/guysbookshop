@@ -3,6 +3,7 @@ title = "The End of the End of the Earth"
 subtitle = "Essays"
 bookauthor = "Jonathan Franzen"
 authorsite = "https://jonathanfranzen.com/"
+isbn = "9781250234896"
 year = 2018
 cover = 8431724
 tones = ["#4a4a3a", "#e8c23a"]

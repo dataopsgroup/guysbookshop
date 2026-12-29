@@ -1,6 +1,7 @@
 +++
 title = "The Shadow of the Sun"
 bookauthor = "Ryszard Kapuściński"
+isbn = "9780679779070"
 year = 1998
 cover = "https://images.penguinrandomhouse.com/cover/9780679779070"
 tones = ["#6b3f24", "#e4c48f"]

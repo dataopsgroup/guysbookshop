@@ -1,6 +1,7 @@
 +++
 title = "At Swim, Two Boys"
 bookauthor = "Jamie O’Neill"
+isbn = "9780743222952"
 year = 2001
 cover = "https://covers.openlibrary.org/b/isbn/9780743222952-L.jpg"
 tones = ["#4a5360", "#d9d2c0"]

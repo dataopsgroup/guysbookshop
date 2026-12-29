@@ -1,6 +1,7 @@
 +++
 title = "The Gardens of Consolation"
 bookauthor = "Parisa Reza"
+isbn = "9781609453503"
 year = 2015
 cover = "https://images.penguinrandomhouse.com/cover/9781609453503"
 tones = ["#d98a5a", "#2f2a26"]
