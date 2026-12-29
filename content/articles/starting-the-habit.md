@@ -1,7 +1,8 @@
 +++
 title = "How to Get Started With a Reading Habit"
 date = 2026-12-29T18:20:00Z
-featureimage = "/images/starting-the-habit.jpg"
+featureimage = "/images/friant-student-reading.jpg"
+featureimagecaption = "Émile Friant, *Self-Portrait Reading in the Studio*, also known as *The Student* (detail). Image via [Artvee](https://artvee.com/dl/self-portrait-reading-in-the-studio-also-known-as-the-student/)."
 description = "Start small, clear away distractions, and pick a book you actually want to read."
 +++
 
