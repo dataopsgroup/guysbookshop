@@ -11,6 +11,7 @@ description = "One snowy school day in 1970s Omaha, drawn in enormous detail, an
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """It’s kind of dark, to be honest. It shows an abused kid being abandoned, and how sad his life turns out."""
 +++
 
 ## What it’s about

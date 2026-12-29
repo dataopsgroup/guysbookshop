@@ -11,6 +11,7 @@ description = "Tailors, grocers and matchmakers in old New York, with an angel n
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """There’s such good variety here, and short stories are easy to get through. So even though it’s a thick book, you can go a story at a time, at your own pace."""
 +++
 
 ## What it’s about

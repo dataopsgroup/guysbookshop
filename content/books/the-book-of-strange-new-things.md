@@ -11,6 +11,7 @@ description = "A preacher goes to another planet to talk about Jesus. The locals
 categories = ["sci-fi", "literature"]
 tags = ["contemporary"]
 read = true
+take = """The alien planet and the trip to it were more of the pull for me. For the marriage falling apart to have had more impact, his wife’s story needed more space, and we needed to be told more about what was happening on Earth instead of just hints of disasters."""
 +++
 
 ## What it’s about
