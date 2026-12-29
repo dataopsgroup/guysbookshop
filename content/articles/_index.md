@@ -3,10 +3,6 @@ title = "Articles"
 description = "Thoughts and Recommendations"
 
 # Placeholders shown under Coming Soon. Delete an entry when its article is published.
-[[params.upcoming]]
-  title = "Keeping notes can help"
-  tones = ["#4f6b4a", "#d3dfc4"]
-
 [cascade.params]
   showHero = true
 [[params.upcoming]]
