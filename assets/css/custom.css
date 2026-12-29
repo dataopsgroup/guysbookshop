@@ -21,7 +21,7 @@
 .masthead { display: none; }
 .bar-logo svg { height: 1.75rem; width: auto; display: block; }
 @media (min-width: 1024px) {
-  .masthead { display: flex; justify-content: center; padding: 2.25rem 1.5rem .75rem; background: var(--c-bg); color: var(--c-head); }
+  .masthead { display: flex; justify-content: center; padding: 1.75rem 1.5rem 1.5rem; }
   .masthead svg { height: 4.4rem; width: auto; display: block; }
   .bar-logo { display: none !important; }
   #site-header { --hh: 60px !important; box-shadow: 0 8px 12px -8px rgba(128,128,128,.4); }
@@ -118,3 +118,12 @@
 .browse a { color: var(--c-head); text-decoration: underline; text-underline-offset: 4px; }
 .browse span { color: var(--c-muted); font-size: .85em; }
 .picks { display: grid; gap: 2.5rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+
+/* Header colour: oxblood waves behind a cream logo; on small screens the whole bar is oxblood */
+.masthead { --ox: #6e2420; position: relative; isolation: isolate; background: var(--ox); color: #fbf6e6; }
+.masthead::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #8f3f38; -webkit-mask: var(--waves) center / cover no-repeat; mask: var(--waves) center / cover no-repeat; }
+.masthead a { color: inherit; }
+@media (max-width: 1023px) {
+  #site-header { background: #6e2420; }
+  #site-header :is(a, button, svg) { color: #fbf6e6; }
+}
