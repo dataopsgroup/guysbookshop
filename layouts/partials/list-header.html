@@ -1,4 +1,4 @@
-{{/* Theme copy; only change: the Articles page counts articles, not books */}}
+{{/* Theme copy; changes: the Articles page counts articles, not books; genre pages get a wallpaper from assets/wallpapers/<genre>.svg in the colours below */}}
 {{/* Archive header for list / term / taxonomy pages: label, title, count, description, content.
      dict: page, scope ("list" | "term" | "taxonomy"), count (number shown under the title, 0 = hide), label, content (false = leave .Content out).
      <scope>.showHero: background / thumbAndBackground → image behind the header; basic / big → wide image below it. */}}
@@ -9,7 +9,11 @@
   {{- $img = partial "hero/image.html" $p }}
 {{- end }}
 {{- $bg := and $img (in (slice "background" "thumbAndBackground") $style) }}
-<header class="relative border-b border-line {{ if $bg }}band-dark flex items-center min-h-[360px] bg-[#111] border-0{{ end }}">
+{{- $k := path.Base $p.RelPermalink }}
+{{- $wall := cond (eq $p.Kind "term") (resources.Get (printf "wallpapers/%s.svg" $k)) false }}
+{{- $papers := dict "literature" (slice "#23655c" "#32786e") "crime" (slice "#2e3238" "#3a3f47") "sci-fi" (slice "#1f3f63" "#34608c") "westerns" (slice "#94491c" "#a95d2e") "thriller" (slice "#1f4650" "#33636f") "history" (slice "#565c30" "#6b7240") "business" (slice "#33475b" "#495f75") "science" (slice "#5b3f66" "#73547f") "biography" (slice "#694733" "#7e5b45") "sports" (slice "#1f5a3a" "#31704e") "development" (slice "#735410" "#8a691f") "ideas-culture" (slice "#83324b" "#984761") }}
+{{- $wc := index $papers $k | default (slice "#444444" "#575757") }}
+<header class="relative border-b border-line {{ if $wall }}genre-paper {{ end }}{{ if $bg }}band-dark flex items-center min-h-[360px] bg-[#111] border-0{{ end }}"{{ with $wall }} style="{{ printf "--a:%s;--b:%s;--paper:url(%s)" (index $wc 0) (index $wc 1) (. | fingerprint).RelPermalink | safeCSS }}"{{ end }}>
   {{- if $bg }}
   <img src="{{ $img }}" alt="" aria-hidden="true" class="nozoom absolute inset-0 w-full h-full object-cover">
   <div class="absolute inset-0 bg-black/60"></div>
