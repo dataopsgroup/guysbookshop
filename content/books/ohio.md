@@ -25,7 +25,7 @@ They cross paths over a few hours. Each of them knows a piece of what really hap
 
 It’s in four long sections, one for each person, with an opening and an ending around them. Every section covers the same night and keeps sliding back into the past, so you see the same party or the same fight from different sides. Small things you barely noticed turn out to matter.
 
-The sentences are long and packed, sometimes angry and sometimes beautiful. It takes attention. Around the halfway point you realize you’ve been reading a mystery.
+The sentences are long and packed, sometimes angry and sometimes beautiful. It takes attention, and you may need to go back over a paragraph now and then. There’s a mystery in it, but it takes its time showing itself.
 
 ## The story behind it
 
@@ -33,10 +33,14 @@ Markley grew up in Mount Vernon, Ohio, a small town with some things in common w
 
 It was his first novel. He wanted to get down what the years after 9/11, the wars and the recession did to people his age.
 
-## Good if you like
+## Is it the right book for you?
 
-Small-town secrets, mysteries that sneak up on you, and books that are angry about the right things.
+**A good fit if** you grew up in a town like this one, or you want a serious novel about what the last twenty-five years did to places like it.
 
-## Good to know
+**Maybe not now if** you’re just getting back into reading, or you need some hope at the end. It’s long, dense and bleak.
 
-It’s almost 500 pages and goes to very dark places, including rape, self-harm, addiction and war. This isn’t a comfort read.
+**Know going in:** it’s almost 500 pages and goes to very dark places, including rape, self-harm, addiction and war.
+
+## Where to go next
+
+[*Razorblade Tears*](/books/razorblade-tears/) is also violent and also about people living with what they did, but it’s faster and easier to follow. For the nonfiction side of the same subject, [*Coming Apart*](/books/coming-apart/) looks at how working-class towns came undone. It’s a book people argue with.

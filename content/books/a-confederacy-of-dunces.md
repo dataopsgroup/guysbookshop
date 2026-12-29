@@ -28,9 +28,9 @@ Then she wrecks the car and owes money for the damage, so Ignatius has to work. 
 
 ## How it reads
 
-It’s a farce, told in short scenes that jump from one character to the next. About half of it is dialogue, and Toole had a perfect ear for how different parts of New Orleans talked. In between you get Ignatius’s own writing, which is grand, furious and ridiculous.
+It’s a farce, told in short scenes that jump from one character to the next. About half of it is dialogue, written in the accents of different parts of New Orleans. In between you get Ignatius’s own writing, which is grand, furious and ridiculous.
 
-There’s a little sadness under it. These are lonely people, and the book knows it.
+There’s some sadness under it, too. Most of these people are lonely.
 
 ## The story behind it
 
@@ -38,10 +38,14 @@ Toole wrote most of it in the early 1960s, while he was in the Army teaching Eng
 
 He couldn’t get it published, and he took his own life in 1969. His mother, Thelma, spent years pushing the manuscript on people until the novelist Walker Percy agreed to read it. It came out in 1980 and won the Pulitzer Prize the next year. The title comes from Jonathan Swift, who wrote that you can spot a genius because the dunces all gang up on him.
 
-## Good if you like
+## Is it the right book for you?
 
-New Orleans, slapstick, and characters who can’t hear themselves.
+**A good fit if** you enjoy ridiculous characters and don’t need a hero. It’s easy to read in short sittings, since the scenes are brief.
 
-## Good to know
+**Maybe not now if** you need somebody to root for. Ignatius doesn’t learn much, and readers who can’t stand him by page 50 usually don’t come around.
 
-It’s around 400 pages and quick to read. The Black and gay characters are drawn in the broad comic style of the time, and some of the language shows its age.
+**Know going in:** it’s around 400 pages. The Black and gay characters are drawn in the broad comic style of the time, and some of the language shows its age.
+
+## Where to go next
+
+[*Straight Man*](/books/straight-man/) by Richard Russo is a gentler comedy about a man who makes his own trouble. [*Vernon God Little*](/books/vernon-god-little/) is a darker one, with another strong voice.

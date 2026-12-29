@@ -30,7 +30,7 @@ The first half is the journey. The second half is slower and tenser: Odysseus co
 
 ## How it reads
 
-Robert Fagles wrote it in free, modern lines, so it moves like a story and not like homework. There’s no rhyme. The language is plain, with a bit of grandeur when the gods show up. It’s divided into 24 books, each about the length of a chapter, which makes it easy to read one a night.
+Robert Fagles wrote it in free, modern lines, and there’s no rhyme. The language is plain, with a bit of grandeur when the gods show up. It’s divided into 24 books, each about the length of a chapter, which makes it easy to read one a night.
 
 Try a page out loud. It was made for that.
 
@@ -40,10 +40,14 @@ Nobody knows who Homer was, or whether he was one person. The poem was probably 
 
 Later Greeks treated it as the book everyone should know. Writers have been borrowing from it ever since, including James Joyce for *Ulysses* and the Coen brothers for *O Brother, Where Art Thou?*
 
-## Good if you like
+## Is it the right book for you?
 
-Adventure, revenge, and long roads home.
+**A good fit if** you like adventure and revenge stories, or you’ve always meant to read one of the old epics. This is the easier of Homer’s two to follow.
 
-## Good to know
+**Maybe not now if** repetition wears on you, or you want something you can finish in a few days. It runs about 500 pages with the notes.
 
-This listing is for the 1996 Fagles translation, with a long, helpful introduction by Bernard Knox. The ending is very violent. The poem also stands on its own if you only have time for one.
+**Know going in:** the ending is very violent, including toward the household’s servants.
+
+## Where to go next
+
+[*The Iliad*](/books/the-iliad/) comes first in the story and is the heavier of the two: more war, less travel. For the same gods in small doses, a different tradition works well too: Neil Gaiman’s [*Norse Mythology*](/books/norse-mythology/) is short and easy. If a verse translation isn’t working for you, ask your library for a prose one, such as E. V. Rieu’s.

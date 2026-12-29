@@ -23,7 +23,7 @@ Then Frank gets stabbed on a job, with Lionel listening in on a wire. He dies wi
 
 Lionel tells the story, and he has Tourette’s. Words tumble out of him, get twisted and come back as something else. He has to touch things, count things and tap people on the shoulder. Lethem turns that into a kind of music, and it’s often very funny, though the joke usually isn’t on Lionel.
 
-Underneath, it’s a proper detective story with a body, suspects and a woman who may be trouble. The mystery is good, but the voice is the reason to read it.
+Underneath, it’s a proper detective story with a body, suspects and a woman who may be trouble. The case gets solved, but you’ll spend more time in Lionel’s head than on clues.
 
 ## The story behind it
 
@@ -31,10 +31,14 @@ Lethem has said the idea came from reading Oliver Sacks, the neurologist who wro
 
 It won the National Book Critics Circle Award.
 
-## Good if you like
+## Is it the right book for you?
 
-Old detective stories, wordplay, and people everybody underestimates.
+**A good fit if** you like old detective stories and wouldn’t mind one with an unusual narrator, or if you know that part of Brooklyn.
 
-## Good to know
+**Maybe not now if** you want a tight, clue-by-clue puzzle, or if wordplay gets on your nerves. There’s a lot of it, on nearly every page.
 
-It’s a little over 300 pages, with plenty of swearing. The 2019 Edward Norton movie moves the story to the 1950s and changes most of the plot, so seeing it won’t spoil the book.
+**Know going in:** it’s a little over 300 pages, with plenty of swearing. The 2019 Edward Norton movie moves the story to the 1950s and changes most of the plot, so seeing it won’t spoil the book.
+
+## Where to go next
+
+[*The Maltese Falcon*](/books/the-maltese-falcon/) is the kind of detective story this one is playing with, and it’s short. [*The Yiddish Policemen’s Union*](/books/the-yiddish-policemens-union/) is another detective novel by a literary writer having fun with the form.

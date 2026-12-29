@@ -26,9 +26,9 @@ That’s Rooster Cogburn: one-eyed, fat, usually drunk, and quick to shoot. He t
 
 ## How it reads
 
-It’s short, it moves, and Mattie’s voice carries all of it. She tells you about gunfights in the same tone she uses for bookkeeping, and she stops to give her views on lawyers, Presbyterians and the price of cotton. It’s a real adventure, and it’s very funny.
+Mattie tells the whole thing, in a plain, formal voice. She tells you about gunfights in the same tone she uses for bookkeeping, and she stops to give her views on lawyers, Presbyterians and the price of cotton. It’s an adventure story, and most of the humor is deadpan.
 
-It also gets sadder and stranger as it goes. The last few pages stay with people.
+It gets sadder toward the end.
 
 ## The story behind it
 
@@ -36,10 +36,14 @@ Portis was born in Arkansas and worked as a newspaperman. One of his first jobs 
 
 The background is real, too. Judge Isaac Parker’s court in Fort Smith did send deputy marshals into Indian Territory, and Portis meant Rooster to stand for those men. The story first ran in *The Saturday Evening Post* in 1968.
 
-## Good if you like
+## Is it the right book for you?
 
-Either movie, the 1969 one with John Wayne or the 2010 one by the Coen brothers. The book is funnier than both.
+**A good fit if** you’ve been away from reading for a while. It’s a little over 200 pages, the story is easy to follow, and you don’t need to like westerns.
 
-## Good to know
+**Maybe not now if** you want a big, sweeping western, or a stiff, old-fashioned narrator would bother you.
 
-It’s a little over 200 pages, so you could finish it in a weekend. The characters talk about Black and Native people the way people of the time did.
+**Know going in:** people get shot, and it isn’t dressed up. The characters talk about Black and Native people the way people of the time did. If you’ve seen the movies, you know the story; the 2010 one by the Coen brothers is closer to the book than the 1969 one with John Wayne.
+
+## Where to go next
+
+[*The Sisters Brothers*](/books/the-sisters-brothers/) is another western told by an oddly formal narrator, and it’s a little darker. [*Lonesome Dove*](/books/lonesome-dove/) is the big, sweeping one, at more than 800 pages.
