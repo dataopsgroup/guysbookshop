@@ -2,6 +2,7 @@
 title = "The Library"
 subtitle = "A Fragile History"
 bookauthor = "Andrew Pettegree and Arthur der Weduwen"
+authorsite = "https://www.hachettebookgroup.com/contributor/andrew-pettegree/"
 indexas = ["Pettegree, Andrew", "Der Weduwen, Arthur"]
 year = 2021
 cover = 12392877

@@ -2,6 +2,7 @@
 title = "Genesis"
 subtitle = "The Deep Origin of Societies"
 bookauthor = "Edward O. Wilson"
+authorsite = "https://www.penguinrandomhouse.com/authors/33383/edward-o-wilson/"
 year = 2019
 cover = 8793088
 tones = ["#4a4a7a", "#e8dcc0"]

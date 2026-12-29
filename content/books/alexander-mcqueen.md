@@ -2,6 +2,7 @@
 title = "Alexander McQueen"
 subtitle = "Blood Beneath the Skin"
 bookauthor = "Andrew Wilson"
+authorsite = "https://www.hachettebookgroup.com/contributor/andrew-wilson/"
 year = 2015
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781476776743/alexander-mcqueen-9781476776743_xlg.jpg"
 tones = ["#1f5a6a", "#c98a4a"]

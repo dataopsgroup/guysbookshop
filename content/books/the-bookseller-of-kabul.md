@@ -1,6 +1,7 @@
 +++
 title = "The Bookseller of Kabul"
 bookauthor = "Åsne Seierstad"
+authorsite = "https://us.macmillan.com/author/asneseierstad"
 year = 2002
 cover = 190006
 tones = ["#6f6257", "#bfe0e6"]

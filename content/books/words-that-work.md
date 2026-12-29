@@ -2,6 +2,7 @@
 title = "Words That Work"
 subtitle = "It’s Not What You Say, It’s What People Hear"
 bookauthor = "Dr. Frank Luntz"
+authorsite = "https://www.hachettebookgroup.com/contributor/dr-frank-luntz/"
 indexas = ["Luntz, Frank"]
 year = 2007
 cover = 749768

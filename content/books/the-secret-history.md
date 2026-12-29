@@ -1,6 +1,7 @@
 +++
 title = "The Secret History"
 bookauthor = "Donna Tartt"
+authorsite = "https://www.penguinrandomhouse.com/authors/30597/donna-tartt/"
 year = 1992
 cover = "https://images.penguinrandomhouse.com/cover/9781400031702"
 tones = ["#7d7a72", "#ece8dc"]

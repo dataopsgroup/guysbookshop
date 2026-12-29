@@ -1,6 +1,7 @@
 +++
 title = "True Grit"
 bookauthor = "Charles Portis"
+authorsite = "https://www.penguinrandomhouse.com/authors/2274597/charles-portis/"
 year = 1968
 cover = 1953478
 tones = ["#b5692c", "#f0cf92"]

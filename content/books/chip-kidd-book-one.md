@@ -2,6 +2,7 @@
 title = "Chip Kidd: Book One"
 subtitle = "Work: 1986–2006"
 bookauthor = "Chip Kidd"
+authorsite = "https://www.penguinrandomhouse.com/authors/68435/chip-kidd/"
 year = 2005
 cover = 644137
 tones = ["#c8202a", "#d9b48a"]

@@ -2,6 +2,7 @@
 title = "The Third Chimpanzee"
 subtitle = "The Evolution and Future of the Human Animal"
 bookauthor = "Jared Diamond"
+authorsite = "https://www.penguinrandomhouse.com/authors/61039/jared-diamond/"
 year = 1992
 cover = 12915215
 tones = ["#2f5a5a", "#d8a85a"]

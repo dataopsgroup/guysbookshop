@@ -2,6 +2,7 @@
 title = "Coming Apart"
 subtitle = "The State of White America, 1960–2010"
 bookauthor = "Charles Murray"
+authorsite = "https://www.penguinrandomhouse.com/authors/21659/charles-murray/"
 year = 2012
 cover = "https://images.penguinrandomhouse.com/cover/9780307453433"
 tones = ["#a82f4a", "#efe6d4"]

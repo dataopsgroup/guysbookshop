@@ -1,6 +1,7 @@
 +++
 title = "Saint Augustine"
 bookauthor = "Garry Wills"
+authorsite = "https://www.penguinrandomhouse.com/authors/33353/garry-wills/"
 year = 1999
 cover = 501321
 tones = ["#a83a2a", "#f0d49a"]

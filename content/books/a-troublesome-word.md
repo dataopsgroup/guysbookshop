@@ -2,6 +2,7 @@
 title = "N*****"
 subtitle = "The Strange Career of a Troublesome Word"
 bookauthor = "Randall Kennedy"
+authorsite = "https://www.penguinrandomhouse.com/authors/15433/randall-kennedy/"
 year = 2002
 cover = 226820
 tones = ["#3a2426", "#cbb8b0"]

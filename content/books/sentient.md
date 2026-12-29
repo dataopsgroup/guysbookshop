@@ -1,6 +1,7 @@
 +++
 title = "Sentient"
 bookauthor = "Jeff Lemire and Gabriel Walta"
+authorsite = "https://www.penguinrandomhouse.com/authors/98887/jeff-lemire/"
 indexas = ["Lemire, Jeff", "Walta, Gabriel"]
 year = 2019
 tones = ["#1f2a38", "#5ab0e0"]

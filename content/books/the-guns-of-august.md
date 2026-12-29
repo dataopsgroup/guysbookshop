@@ -1,6 +1,7 @@
 +++
 title = "The Guns of August"
 bookauthor = "Barbara W. Tuchman"
+authorsite = "https://www.penguinrandomhouse.com/authors/31515/barbara-w-tuchman/"
 year = 1962
 cover = 211606
 tones = ["#6a2f2a", "#e4dcc8"]

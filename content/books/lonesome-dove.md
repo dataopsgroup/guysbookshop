@@ -1,6 +1,7 @@
 +++
 title = "Lonesome Dove"
 bookauthor = "Larry McMurtry"
+authorsite = "https://www.penguinrandomhouse.com/authors/20106/larry-mcmurtry/"
 year = 1985
 cover = 14819521
 tones = ["#b08a1e", "#f4e2a0"]

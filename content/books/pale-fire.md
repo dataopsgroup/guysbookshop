@@ -1,6 +1,7 @@
 +++
 title = "Pale Fire"
 bookauthor = "Vladimir Nabokov"
+authorsite = "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/"
 year = 1962
 cover = "https://images.penguinrandomhouse.com/cover/9780679723424"
 tones = ["#6a5a78", "#e2d6e6"]

@@ -1,6 +1,7 @@
 +++
 title = "Whiskey Tango Foxtrot"
 bookauthor = "David Shafer"
+authorsite = "https://www.hachettebookgroup.com/contributor/david-shafer/"
 year = 2014
 cover = 8566916
 tones = ["#4a2f8a", "#c8e03a"]

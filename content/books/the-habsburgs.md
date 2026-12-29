@@ -2,6 +2,7 @@
 title = "The Habsburgs"
 subtitle = "To Rule the World"
 bookauthor = "Martyn Rady"
+authorsite = "https://www.hachettebookgroup.com/contributor/martyn-rady/"
 year = 2020
 cover = 10449346
 tones = ["#8f2f2a", "#dcb45c"]

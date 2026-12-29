@@ -2,6 +2,7 @@
 title = "Philip Roth"
 subtitle = "The Biography"
 bookauthor = "Blake Bailey"
+authorsite = "https://www.penguinrandomhouse.com/authors/59961/blake-bailey/"
 year = 2021
 cover = 10858929
 tones = ["#8a6f1f", "#efe2b4"]

@@ -2,6 +2,7 @@
 title = "How the World Made the West"
 subtitle = "A 4,000-Year History"
 bookauthor = "Josephine Quinn"
+authorsite = "https://www.penguinrandomhouse.com/authors/2289610/josephine-quinn/"
 year = 2024
 cover = "https://images.penguinrandomhouse.com/cover/9780593729793"
 tones = ["#27407a", "#ece0cc"]

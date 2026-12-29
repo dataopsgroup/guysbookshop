@@ -2,6 +2,7 @@
 title = "Albert Camus"
 subtitle = "A Life"
 bookauthor = "Olivier Todd"
+authorsite = "https://www.penguinrandomhouse.com/authors/31195/olivier-todd/"
 year = 1996
 cover = 417900
 tones = ["#5a5750", "#e4dccb"]

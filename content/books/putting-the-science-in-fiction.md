@@ -2,6 +2,7 @@
 title = "Putting the Science in Fiction"
 subtitle = "Expert Advice for Writing with Authenticity in Science Fiction, Fantasy, & Other Genres"
 bookauthor = "Edited by Dan Koboldt"
+authorsite = "https://www.penguinrandomhouse.com/authors/2208575/dan-koboldt/"
 indexas = ["Koboldt, Dan"]
 year = 2018
 cover = 8826276

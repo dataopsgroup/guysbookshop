@@ -1,6 +1,7 @@
 +++
 title = "The Talented Mr. Ripley"
 bookauthor = "Patricia Highsmith"
+authorsite = "https://www.penguinrandomhouse.com/authors/12941/patricia-highsmith/"
 year = 1955
 cover = 14640311
 tones = ["#6e6f70", "#d4d5d7"]

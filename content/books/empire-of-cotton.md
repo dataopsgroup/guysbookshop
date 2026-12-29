@@ -2,6 +2,7 @@
 title = "Empire of Cotton"
 subtitle = "A Global History"
 bookauthor = "Sven Beckert"
+authorsite = "https://www.penguinrandomhouse.com/authors/47124/sven-beckert/"
 year = 2014
 cover = 7353342
 tones = ["#b8906a", "#f3e4cf"]

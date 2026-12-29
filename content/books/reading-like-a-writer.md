@@ -2,6 +2,7 @@
 title = "Reading Like a Writer"
 subtitle = "A Guide for People Who Love Books and for Those Who Want to Write Them"
 bookauthor = "Francine Prose"
+authorsite = "https://www.penguinrandomhouse.com/authors/24601/francine-prose/"
 year = 2006
 cover = 6397118
 tones = ["#8a7ab0", "#f0ece0"]

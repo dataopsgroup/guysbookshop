@@ -1,6 +1,7 @@
 +++
 title = "The Bottom of the Harbor"
 bookauthor = "Joseph Mitchell"
+authorsite = "https://www.penguinrandomhouse.com/authors/20880/joseph-mitchell/"
 year = 1959
 cover = 71942
 tones = ["#4a5a5a", "#d9d4c0"]

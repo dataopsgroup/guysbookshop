@@ -1,6 +1,7 @@
 +++
 title = "Elements of Fiction"
 bookauthor = "Walter Mosley"
+authorsite = "https://www.penguinrandomhouse.com/authors/21423/walter-mosley/"
 year = 2019
 cover = 8780397
 tones = ["#22366a", "#d9b45a"]

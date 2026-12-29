@@ -2,6 +2,7 @@
 title = "Mindset"
 subtitle = "The New Psychology of Success"
 bookauthor = "Carol S. Dweck"
+authorsite = "https://www.penguinrandomhouse.com/authors/234605/carol-s-dweck/"
 year = 2006
 cover = 1185470
 tones = ["#2f78a8", "#dfe9c8"]

@@ -1,6 +1,7 @@
 +++
 title = "Child of God"
 bookauthor = "Cormac McCarthy"
+authorsite = "https://www.penguinrandomhouse.com/authors/19680/cormac-mccarthy/"
 year = 1973
 cover = 9158768
 tones = ["#33302a", "#cfc6b0"]

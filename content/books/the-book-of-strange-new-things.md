@@ -1,6 +1,7 @@
 +++
 title = "The Book of Strange New Things"
 bookauthor = "Michel Faber"
+authorsite = "https://www.penguinrandomhouse.com/authors/88588/michel-faber/"
 year = 2014
 cover = 7434877
 tones = ["#2a2a30", "#d9b46a"]

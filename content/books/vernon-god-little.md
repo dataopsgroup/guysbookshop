@@ -1,6 +1,7 @@
 +++
 title = "Vernon God Little"
 bookauthor = "DBC Pierre"
+authorsite = "https://groveatlantic.com/author/dbc-pierre/"
 year = 2003
 cover = 10392204
 tones = ["#1f5f86", "#e9e3d0"]

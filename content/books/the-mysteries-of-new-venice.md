@@ -2,6 +2,7 @@
 title = "The Mysteries of New Venice"
 subtitle = "Aurorarama and Luminous Chaos"
 bookauthor = "Jean-Christophe Valtat"
+authorsite = "https://us.macmillan.com/author/jeanchristophevaltat"
 year = "2010–2013"
 tones = ["#3d5560", "#e6d3a0"]
 date = 2026-12-29T16:00:23Z

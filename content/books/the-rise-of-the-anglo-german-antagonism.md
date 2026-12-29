@@ -2,6 +2,7 @@
 title = "The Rise of the Anglo-German Antagonism"
 subtitle = "1860–1914"
 bookauthor = "Paul M. Kennedy"
+authorsite = "https://www.penguinrandomhouse.com/authors/15432/paul-kennedy/"
 indexas = ["Kennedy, Paul"]
 year = 1980
 cover = 9929004

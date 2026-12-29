@@ -1,6 +1,7 @@
 +++
 title = "Arkansas"
 bookauthor = "John Brandon"
+authorsite = "https://groveatlantic.com/author/john-brandon/"
 year = 2008
 cover = 6878923
 tones = ["#6f1f2c", "#efd59a"]

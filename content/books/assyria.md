@@ -2,6 +2,7 @@
 title = "Assyria"
 subtitle = "The Rise and Fall of the World’s First Empire"
 bookauthor = "Eckart Frahm"
+authorsite = "https://www.hachettebookgroup.com/contributor/eckart-frahm/"
 year = 2023
 cover = 13295550
 tones = ["#2f4a5c", "#cfc3a4"]

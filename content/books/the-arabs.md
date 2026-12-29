@@ -2,6 +2,7 @@
 title = "The Arabs"
 subtitle = "A History"
 bookauthor = "Eugene Rogan"
+authorsite = "https://www.hachettebookgroup.com/contributor/eugene-rogan/"
 year = 2009
 cover = 8444558
 tones = ["#2f4f5c", "#dcc07a"]

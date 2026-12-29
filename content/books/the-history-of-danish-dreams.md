@@ -1,6 +1,7 @@
 +++
 title = "The History of Danish Dreams"
 bookauthor = "Peter Høeg"
+authorsite = "https://us.macmillan.com/author/peterhoeg"
 indexas = ["Høeg, Peter"]
 year = 1988
 cover = 10130547

@@ -2,6 +2,7 @@
 title = "Paris"
 subtitle = "The Secret History"
 bookauthor = "Andrew Hussey"
+authorsite = "https://us.macmillan.com/author/andrewhussey"
 year = 2006
 cover = 877275
 tones = ["#7d6a4a", "#eadfc6"]

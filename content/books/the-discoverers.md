@@ -2,6 +2,7 @@
 title = "The Discoverers"
 subtitle = "A History of Man’s Search to Know His World and Himself"
 bookauthor = "Daniel J. Boorstin"
+authorsite = "https://www.penguinrandomhouse.com/authors/2789/daniel-j-boorstin/"
 year = 1983
 cover = 253601
 tones = ["#1f2a3c", "#d8b45a"]

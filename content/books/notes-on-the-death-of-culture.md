@@ -2,6 +2,7 @@
 title = "Notes on the Death of Culture"
 subtitle = "Essays on Spectacle and Society"
 bookauthor = "Mario Vargas Llosa"
+authorsite = "https://us.macmillan.com/author/mariovargasllosa"
 indexas = ["Vargas Llosa, Mario"]
 year = 2012
 cover = 9659689

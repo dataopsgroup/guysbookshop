@@ -2,6 +2,7 @@
 title = "Rainbows End"
 subtitle = "A Novel with One Foot in the Future"
 bookauthor = "Vernor Vinge"
+authorsite = "https://us.macmillan.com/author/vernorvinge"
 year = 2006
 cover = 182444
 tones = ["#6f6fb0", "#ded6f0"]

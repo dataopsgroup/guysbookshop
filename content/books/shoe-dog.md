@@ -2,6 +2,7 @@
 title = "Shoe Dog"
 subtitle = "A Memoir by the Creator of Nike"
 bookauthor = "Phil Knight"
+authorsite = "https://www.penguinrandomhouse.com/authors/2194171/phil-knight/"
 year = 2016
 cover = 13169683
 tones = ["#34363a", "#dd4038"]

@@ -2,6 +2,7 @@
 title = "This America"
 subtitle = "The Case for the Nation"
 bookauthor = "Jill Lepore"
+authorsite = "https://www.penguinrandomhouse.com/authors/17313/jill-lepore/"
 year = 2019
 cover = 10190560
 tones = ["#a8853a", "#e9e2cc"]

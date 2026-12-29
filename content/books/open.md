@@ -2,6 +2,7 @@
 title = "Open"
 subtitle = "An Autobiography"
 bookauthor = "Andre Agassi"
+authorsite = "https://www.penguinrandomhouse.com/authors/79555/andre-agassi/"
 year = 2009
 cover = 6714053
 tones = ["#4a6b47", "#e0bf9c"]

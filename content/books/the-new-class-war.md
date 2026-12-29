@@ -2,6 +2,7 @@
 title = "The New Class War"
 subtitle = "Saving Democracy from the Managerial Elite"
 bookauthor = "Michael Lind"
+authorsite = "https://www.penguinrandomhouse.com/authors/37141/michael-lind/"
 year = 2020
 cover = "https://images.penguinrandomhouse.com/cover/9780593083697"
 tones = ["#2b2b30", "#d9b0a4"]

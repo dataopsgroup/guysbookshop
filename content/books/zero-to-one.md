@@ -2,6 +2,7 @@
 title = "Zero to One"
 subtitle = "Notes on Startups, or How to Build the Future"
 bookauthor = "Peter Thiel with Blake Masters"
+authorsite = "https://www.penguinrandomhouse.com/authors/185896/peter-thiel/"
 indexas = ["Thiel, Peter", "Masters, Blake"]
 year = 2014
 cover = 9002334

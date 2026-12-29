@@ -2,6 +2,7 @@
 title = "English, August"
 subtitle = "An Indian Story"
 bookauthor = "Upamanyu Chatterjee"
+authorsite = "https://www.penguinrandomhouse.com/authors/71782/upamanyu-chatterjee/"
 year = 1988
 cover = 859199
 tones = ["#c9702c", "#2f3a2c"]

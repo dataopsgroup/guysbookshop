@@ -2,6 +2,7 @@
 title = "Life 3.0"
 subtitle = "Being Human in the Age of Artificial Intelligence"
 bookauthor = "Max Tegmark"
+authorsite = "https://www.penguinrandomhouse.com/authors/142370/max-tegmark/"
 year = 2017
 cover = 8566543
 tones = ["#1f2f4f", "#e08a4a"]

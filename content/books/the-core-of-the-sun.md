@@ -1,6 +1,7 @@
 +++
 title = "The Core of the Sun"
 bookauthor = "Johanna Sinisalo"
+authorsite = "https://groveatlantic.com/author/johanna-sinisalo/"
 year = 2013
 cover = 13083755
 tones = ["#1f1f22", "#f2dd2e"]

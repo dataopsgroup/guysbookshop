@@ -1,6 +1,7 @@
 +++
 title = "Straight Man"
 bookauthor = "Richard Russo"
+authorsite = "https://www.penguinrandomhouse.com/authors/26540/richard-russo/"
 year = 1997
 cover = 228352
 tones = ["#7d1c0a", "#e18d78"]

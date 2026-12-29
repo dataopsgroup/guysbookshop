@@ -1,6 +1,7 @@
 +++
 title = "Thinking, Fast and Slow"
 bookauthor = "Daniel Kahneman"
+authorsite = "https://www.penguinrandomhouse.com/authors/78911/daniel-kahneman/"
 year = 2011
 cover = 13290711
 tones = ["#d9d3c2", "#6a5a3a"]

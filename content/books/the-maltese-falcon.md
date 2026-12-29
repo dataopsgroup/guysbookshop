@@ -1,6 +1,7 @@
 +++
 title = "The Maltese Falcon"
 bookauthor = "Dashiell Hammett"
+authorsite = "https://www.penguinrandomhouse.com/authors/11744/dashiell-hammett/"
 year = 1930
 cover = 15116311
 tones = ["#2f3b36", "#cfc8a8"]

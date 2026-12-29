@@ -2,6 +2,7 @@
 title = "The Feather Thief"
 subtitle = "Beauty, Obsession, and the Natural History Heist of the Century"
 bookauthor = "Kirk Wallace Johnson"
+authorsite = "https://www.penguinrandomhouse.com/authors/2160118/kirk-wallace-johnson/"
 year = 2018
 cover = 8793397
 tones = ["#2c6f8f", "#bfe0ea"]

@@ -2,6 +2,7 @@
 title = "Head and Heart"
 subtitle = "A History of Christianity in America"
 bookauthor = "Garry Wills"
+authorsite = "https://www.penguinrandomhouse.com/authors/33353/garry-wills/"
 year = 2007
 cover = "https://images.penguinrandomhouse.com/cover/9780143114079"
 tones = ["#c4591f", "#f3e2c8"]

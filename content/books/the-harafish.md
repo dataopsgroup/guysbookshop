@@ -1,6 +1,7 @@
 +++
 title = "The Harafish"
 bookauthor = "Naguib Mahfouz"
+authorsite = "https://www.penguinrandomhouse.com/authors/18698/naguib-mahfouz/"
 year = 1977
 cover = 14816462
 tones = ["#5f8a94", "#efe0c4"]

@@ -1,6 +1,7 @@
 +++
 title = "Children of the Alley"
 bookauthor = "Naguib Mahfouz"
+authorsite = "https://www.penguinrandomhouse.com/authors/18698/naguib-mahfouz/"
 year = 1959
 cover = 238864
 tones = ["#4a7d6b", "#cfe6cf"]

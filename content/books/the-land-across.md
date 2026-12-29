@@ -1,6 +1,7 @@
 +++
 title = "The Land Across"
 bookauthor = "Gene Wolfe"
+authorsite = "https://us.macmillan.com/author/genewolfe"
 year = 2013
 cover = 9565381
 tones = ["#a8301f", "#f0a03a"]

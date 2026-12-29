@@ -1,6 +1,7 @@
 +++
 title = "The Line of Beauty"
 bookauthor = "Alan Hollinghurst"
+authorsite = "https://www.penguinrandomhouse.com/authors/13330/alan-hollinghurst/"
 year = 2004
 cover = 10841026
 tones = ["#2f5563", "#b9c98a"]
