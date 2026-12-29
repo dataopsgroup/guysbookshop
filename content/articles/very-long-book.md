@@ -1,6 +1,8 @@
 +++
 title = "How to Read a Very Long Book"
 date = 2026-12-29T19:20:00Z
+featureimage = "/images/peto-still-life-books.jpg"
+featureimagecaption = "John Frederick Peto, *Still Life With Books* (detail). Image via [Artvee](https://artvee.com/dl/still-life-with-books-2/)."
 description = "Set a pace, keep a few notes, and bring a friend."
 +++
 
