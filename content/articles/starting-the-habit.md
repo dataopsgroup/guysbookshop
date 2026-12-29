@@ -4,6 +4,8 @@ date = 2026-12-29T18:20:00Z
 featureimage = "/images/friant-student-reading.jpg"
 featureimagecaption = "Émile Friant, *Self-Portrait Reading in the Studio*, also known as *The Student* (detail). Image via [Artvee](https://artvee.com/dl/self-portrait-reading-in-the-studio-also-known-as-the-student/)."
 description = "Start small, clear away distractions, and pick a book you actually want to read."
+nextbooks = ["true-grit", "the-last-policeman", "all-systems-red"]
+nextpath = "back-in-the-habit"
 +++
 
 If you want to become a regular reader, you are not alone—and you do not need to overhaul your schedule or tackle dense, intimidating books on day one.

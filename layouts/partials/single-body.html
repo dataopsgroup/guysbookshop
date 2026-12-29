@@ -1,4 +1,4 @@
-{{/* Theme copy; only changes: the large cover and "Our take" above the content, and get-it.html below it */}}
+{{/* Theme copy; only changes: the large cover and "Our take" above the content, and get-it.html and read-next.html below it */}}
 {{- $p := .page }}{{ $P := dict "page" $p }}
 {{- $bottomAuthor := partial "functions/param.html" (merge $P (dict "key" "showAuthorBottom" "default" false)) }}
 <article>
@@ -23,6 +23,7 @@
   {{- end }}
   <div class="article-content">{{ $p.Content }}</div>
   {{ partial "get-it.html" $p }}
+  {{ partial "read-next.html" $p }}
 
   {{- $email := (site.Language.Params.author | default site.Params.author).email }}
   {{- if and $email (partial "functions/param.html" (dict "page" $p "section" "_" "key" "replyByEmail" "default" site.Params.replyByEmail)) }}

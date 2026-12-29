@@ -1,0 +1,9 @@
+{{/* Theme copy; only change: cards with pictures instead of text rows */}}
+{{- if partial "functions/param.html" (dict "page" . "key" "showRelatedContent" "default" false) }}
+{{- with first (partial "functions/param.html" (dict "page" . "key" "relatedContentLimit" "default" 3)) (where (site.RegularPages.Related .) "Section" "books") }}
+<section class="mt-16">
+  {{ partial "section-header.html" (dict "title" "More Like This" "header" "modern aligned") }}
+  {{ partial "book-row.html" . }}
+</section>
+{{- end }}
+{{- end }}

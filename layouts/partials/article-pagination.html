@@ -1,9 +1,9 @@
-{{/* Theme copy; only change: books use book-tile.html for the image */}}
+{{/* Theme copy; changes: books use book-tile.html for the image, and book pages have no previous / next (it was only the order they were added) */}}
 {{/* Previous / next post with thumbnails (article.showPagination, invertPagination) */}}
 {{- if partial "functions/param.html" (dict "page" . "key" "showPagination" "default" true) }}
 {{- $prev := .PrevInSection }}{{ $next := .NextInSection }}
 {{- if partial "functions/param.html" (dict "page" . "key" "invertPagination" "default" false) }}{{ $prev = .NextInSection }}{{ $next = .PrevInSection }}{{ end }}
-{{- if or $prev $next }}
+{{- if and (or $prev $next) (ne .Section "books") }}
 <nav class="grid sm:grid-cols-2 gap-6 mt-12 py-8 border-y border-line" aria-label="{{ i18n "foliogrid.prev_post" }} / {{ i18n "foliogrid.next_post" }}">
   {{- range $i, $item := slice (dict "p" $prev "label" (cond (eq .Section "articles") "Previous" (i18n "foliogrid.prev_post"))) (dict "p" $next "label" (cond (eq .Section "articles") "Next" (i18n "foliogrid.next_post"))) }}
   {{- with $item.p }}

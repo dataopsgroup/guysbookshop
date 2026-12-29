@@ -4,6 +4,8 @@ date = 2026-12-29T18:45:00Z
 featureimage = "/images/bles-man-at-desk.jpg"
 featureimagecaption = "David Bles, *Man Writing* (detail). Image via [Artvee](https://artvee.com/dl/man-writing-2/)."
 description = "A few handwritten lines beside your book can help you understand more of it and remember it longer."
+nextbooks = ["a-technique-for-producing-ideas", "the-picture-of-dorian-gray", "london"]
+nextpath = "get-better-at-something"
 +++
 
 Once you have a comfortable reading routine, you might notice that some books spark fascinating thoughts, while others slip out of memory just days after turning the last page. If you want to hold onto the best parts of what you read without turning your cozy reading sessions into a chore, a simple handwritten notebook kept beside your book is the ultimate companion.

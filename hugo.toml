@@ -36,6 +36,10 @@ enableRobotsTXT = true
 
 [menus]
   [[menus.main]]
+    name = "Where to Start"
+    pageRef = "/paths"
+    weight = 5
+  [[menus.main]]
     name = "Fiction"
     identifier = "fiction"
     weight = 10
@@ -172,7 +176,7 @@ enableRobotsTXT = true
     showReadingTime = false
     showBreadcrumbs = true
     showRelatedContent = true
-    showTaxonomies = true
+    showTaxonomies = false
     showTableOfContents = false
     showHeadingAnchors = false
 

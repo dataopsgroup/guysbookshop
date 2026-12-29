@@ -21,7 +21,7 @@
 .masthead { display: none; }
 .bar-logo svg { height: 1.75rem; width: auto; display: block; }
 @media (min-width: 1024px) {
-  .masthead { display: flex; justify-content: center; padding: 1.75rem 1.5rem 1.5rem; }
+  .masthead { display: flex; justify-content: center; padding: 1.75rem 1.5rem 2.1rem; }
   .masthead svg { height: 4.4rem; width: auto; display: block; }
   .bar-logo { display: none !important; }
   #site-header { --hh: 60px !important; box-shadow: 0 8px 12px -8px rgba(128,128,128,.4); }
@@ -119,11 +119,39 @@
 .browse span { color: var(--c-muted); font-size: .85em; }
 .picks { display: grid; gap: 2.5rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
 
-/* Header colour: oxblood waves behind a cream logo; on small screens the whole bar is oxblood */
-.masthead { --ox: #6e2420; position: relative; isolation: isolate; background: var(--ox); color: #fbf6e6; }
-.masthead::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #8f3f38; -webkit-mask: var(--waves) center / cover no-repeat; mask: var(--waves) center / cover no-repeat; }
+/* Header colour: cream logo on oxblood with two gold rules, like a hardback's spine; on small screens the whole bar is oxblood */
+.masthead { position: relative; background: #6e2420; color: #fbf6e6; }
+.masthead::after { content: ""; position: absolute; inset: auto 0 8px; height: 7px; border-top: 2px solid #d9a93f; border-bottom: 1px solid #d9a93f; }
 .masthead a { color: inherit; }
 @media (max-width: 1023px) {
-  #site-header { background: #6e2420; }
+  #site-header { background: #6e2420; border-bottom: 3px solid #d9a93f; }
   #site-header :is(a, button, svg) { color: #fbf6e6; }
 }
+@media (min-width: 1024px) and (max-width: 1240px) { #site-header nav :is(a, button) { padding-inline: .6rem; } }
+
+/* Small print: nothing under 13px */
+.fg-cat, .fg-meta, .read-badge, .contact-form .cf-note, .cover-credit, footer .text-xs { font-size: .867rem; }
+.fg-post-title .subtitle { font-size: max(.82em, 13px); }
+
+/* Library link under the author's name on a book's page */
+.quick-library { margin-top: .6rem; }
+.quick-library a { display: inline-block; padding-block: .2rem; color: var(--c-head); font: 600 .95rem/1.5 var(--font-heading); text-decoration: underline; text-underline-offset: 4px; }
+.quick-library a:hover { opacity: .75; }
+
+/* The genre and shelf lists are in the menu and footer on small screens */
+@media (max-width: 1023px) { [data-sidebar] { display: none; } }
+
+/* Read next, at the end of an article */
+.read-next-more { margin-top: 1.5rem; }
+.read-next-more a { color: var(--c-head); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Three books in a row; on phones, a compact list with the picture on the left */
+.book-row { display: grid; gap: 1.5rem; }
+@media (min-width: 640px) { .book-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 639px) {
+  .book-row { gap: 1rem; }
+  .book-row article { flex-direction: row; align-items: center; gap: 1rem; }
+  .book-row .fg-pic { flex: 0 0 8.5rem; }
+  .book-row article > div { padding-top: 0; min-width: 0; }
+}
+.book-row .read-badge { display: none; }

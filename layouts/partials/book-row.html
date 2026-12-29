@@ -1,0 +1,4 @@
+{{/* A row of three book cards. Context: pages */}}
+<div class="book-row">
+  {{- range . }}{{ partial "article-link/card.html" (dict "page" . "style" "plain" "size" "sm" "excerpt" 0) }}{{ end }}
+</div>

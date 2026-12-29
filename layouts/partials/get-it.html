@@ -1,7 +1,7 @@
 {{/* Library first, then Bookshop.org. Search links by default; override with worldcat / bookshop in front matter. */}}
 {{- if .Params.bookauthor }}
 {{- if .Params.volumes }}
-<aside class="get-it">
+<aside class="get-it" id="get-it">
   <h2>Find them at your library</h2>
   <ul>
     {{- range .Params.volumes }}
