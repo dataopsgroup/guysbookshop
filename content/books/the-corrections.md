@@ -9,6 +9,7 @@ description = "A Midwestern mother wants one last family Christmas. Her husband 
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """I thought *The Corrections* was great. It was my first Franzen novel, and I felt he was on par with the great male writers of the 20th century, like Roth. I also got amused by the Oprah controversy at the time and sided with him."""
 +++
 
 ## What it’s about

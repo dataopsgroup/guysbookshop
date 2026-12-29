@@ -1,6 +1,8 @@
 +++
 title = "Why Keep a Reading Notebook"
 date = 2026-12-29T18:45:00Z
+featureimage = "/images/bles-man-writing.jpg"
+featureimagecaption = "David Bles, *Man Writing* (detail). Image via [Artvee](https://artvee.com/dl/man-writing-2/)."
 description = "A few handwritten lines beside your book can help you understand more of it and remember it longer."
 +++
 

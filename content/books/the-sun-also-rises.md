@@ -9,13 +9,18 @@ description = "Americans and Brits drink their way from Paris to the bullfights 
 categories = ["literature"]
 tags = ["classics"]
 read = true
+take = """Is this where a guy should start with Hemingway? Yes, as long as you know a little about the era and the mores shown. These people were serious drinkers, but that was the norm then, too."""
 +++
 
 ## Before You Start
 
 **Jake’s wound matters.** The book only hints at it, early on, and then expects you to remember. He was hurt in the groin. He still feels everything else.
 
-**Everyone here is recovering.** They’re in their twenties and thirties, the war ended a few years ago, and drinking is how they manage it.
+**It’s the mid-1920s, and the war is still close.** The First World War ended in 1918. Most of these people are in their twenties and thirties, and they fought in it, nursed in it or lost someone. They rarely say so.
+
+**The drinking is constant, and nobody finds it strange.** Prohibition was on back home, so alcohol was illegal in the United States and easy to get in Paris. The dollar also went a long way in France, which is how writers and drifters could afford all those cafés.
+
+**Brett is breaking rules.** She has short hair, she’s waiting on a divorce with another marriage lined up, and she sleeps with whom she likes. That was shocking in 1926. The men want her and judge her for it, sometimes in the same evening.
 
 **It may be called Fiesta.** That’s the British title for the same book.
 

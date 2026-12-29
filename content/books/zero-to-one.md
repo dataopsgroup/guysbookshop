@@ -11,6 +11,7 @@ description = "An investor says competition is for losers, and you should build 
 categories = ["business"]
 tags = ["contemporary"]
 read = true
+take = """Is it useful if you’re not starting a company? No, not really. But it’s a good business read and shows how Thiel thinks."""
 +++
 
 ## What it’s about
