@@ -9,15 +9,28 @@ date = 2026-12-28T19:18:30Z
 description = "Paris from the street up: rebels, criminals, prostitutes, poets and the poor."
 categories = ["history"]
 tags = ["contemporary"]
-read = true
 +++
 
-Most histories of Paris stick to kings and monuments. Hussey starts in Roman times and spends his pages on everyone else: the workers, thieves, drinkers, revolutionaries and writers on the edges. His Paris is dirty, violent and a lot of fun.
+## What it’s about
 
-## Good if you like
+Most histories of Paris stick to kings and monuments. Hussey starts in Roman times and spends his pages on everyone else: the workers, thieves, prostitutes, drinkers, revolutionaries and writers on the edges. He’s interested in the streets where things happened, and in what people were afraid of.
 
-City history with the ugly parts left in.
+## How it reads
 
-## Good to know
+In short chapters, in order, with plenty of odd characters. His Paris is dirty, violent and a lot of fun. He has strong opinions and shares them.
 
-It’s about 500 pages and moves in order, so you can jump to the century you want. For the same city as a novel, try Edward Rutherfurd’s *Paris*.
+## The story behind it
+
+Hussey is a British writer and scholar who has lived and taught in Paris. The idea of telling a city from below has older French models, and he says so.
+
+## Is it the right book for you?
+
+**A good fit if** you like city history with the ugly parts left in.
+
+**Maybe not now if** you need a basic outline of French history first. He assumes a little.
+
+**Know going in:** it’s about 500 pages. You can jump to the century you want.
+
+## Where to go next
+
+For the same city as a novel, try Edward Rutherfurd’s [*Paris*](/books/paris/).
