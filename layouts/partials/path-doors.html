@@ -1,0 +1,15 @@
+{{/* Doors: one card per entry in content/paths/, with three covers from its picks */}}
+{{- $waves := resources.Get "patterns/waves.svg" | fingerprint }}
+<div class="doors">
+  {{- range where (site.GetPage "/paths").RegularPages.ByWeight "Permalink" "ne" (.skip | default "") }}
+  <a class="door" href="{{ .RelPermalink }}" style="{{ printf "--a:%s;--b:%s;--waves:url(%s)" (index .Params.tones 0) (index .Params.tones 1) $waves.RelPermalink | safeCSS }}">
+    <span class="door-pic" aria-hidden="true">
+      {{- range first 3 .Params.picks }}{{ with site.GetPage (printf "/books/%s" .book) }}
+      {{- $c := .Params.cover }}{{ with .Params.volumes }}{{ $c = (index . 0).cover }}{{ end }}
+      {{- $src := cond (hasPrefix (string $c) "http") (string $c) (printf "https://covers.openlibrary.org/b/id/%v-M.jpg" $c) }}
+      <img class="nozoom" src="{{ $src }}" alt="" loading="lazy" decoding="async">{{ end }}{{ end }}
+    </span>
+    <span class="door-text"><strong>{{ .Title }}</strong><span>{{ .Description }}</span></span>
+  </a>
+  {{- end }}
+</div>

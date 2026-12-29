@@ -1,0 +1,12 @@
+{{/* Browse: every genre as a plain link with its count, taken from the Fiction and Nonfiction menus */}}
+<div class="browse">
+  {{- range site.Menus.main }}{{ if .HasChildren }}
+  <div><h3>{{ .Name }}</h3><ul>{{ range .Children }}<li><a href="{{ .URL }}">{{ .Name }}</a> <span>{{ with .Page }}{{ len .Pages }}{{ end }}</span></li>{{ end }}</ul></div>
+  {{- end }}{{ end }}
+  <div><h3>Shelves</h3><ul>
+    <li><a href="{{ "shelves/contemporary/" | relURL }}">Contemporary &amp; Living Writers</a></li>
+    <li><a href="{{ "shelves/classics/" | relURL }}">Guided Classics</a></li>
+    <li><a href="{{ "author-index/" | relURL }}">Index of Authors</a></li>
+    <li><a href="{{ "books/" | relURL }}">All Books</a></li>
+  </ul></div>
+</div>

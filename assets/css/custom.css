@@ -93,3 +93,28 @@
 /* Room for a thumb around the genre and title links on the tiles */
 .fg-cat a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
 .fg-post-title a { display: inline-block; padding-block: 2px; }
+
+/* Where to Start: doors on the home page and on /paths/ */
+.doors { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+.door { display: flex; flex-direction: column; background: var(--c-card); box-shadow: 0 0 32px rgba(128,128,128,.18); }
+.door-pic { position: relative; display: flex; align-items: center; justify-content: center; gap: 4%; height: 9.5rem; background: var(--a); overflow: hidden; }
+.door-pic::before { content: ""; position: absolute; inset: 0; background: var(--b); -webkit-mask: var(--waves) center / cover no-repeat; mask: var(--waves) center / cover no-repeat; }
+.door-pic img { position: relative; height: 72%; width: auto; max-width: 27%; object-fit: cover; box-shadow: 0 6px 14px rgba(0,0,0,.45); }
+.door-text { padding: 1.1rem 1.25rem 1.35rem; color: var(--c-body); font-size: .95rem; line-height: 1.5; }
+.door-text strong { display: block; margin-bottom: .35rem; color: var(--c-head); font: 700 1.15rem/1.3 var(--font-title, var(--font-heading)); }
+.door:hover strong, .door:focus-visible strong { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 639px) { .door { flex-direction: row; } .door-pic { flex: 0 0 6rem; height: auto; min-height: 7rem; } .door-pic img { height: 5.2rem; max-width: 72%; } .door-pic img ~ img { display: none; } .door-text { padding: .9rem 1rem; } }
+.surprise { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.surprise h2 { font-size: 1.6rem; margin-bottom: .35rem; }
+.surprise-btn { padding: .95rem 2rem; background: #fff; color: #050505; font: 700 1rem/1 var(--font-heading); }
+.surprise-btn:hover { opacity: .85; }
+.counter { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 800px) { .counter { grid-template-columns: 1fr 1fr; } }
+.counter blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 4px solid var(--c-head); font-size: 1.05rem; line-height: 1.7; }
+.counter .more { color: var(--c-head); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.browse { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.browse h3 { font-size: 1.1rem; margin-bottom: .5rem; }
+.browse li { padding-block: .3rem; }
+.browse a { color: var(--c-head); text-decoration: underline; text-underline-offset: 4px; }
+.browse span { color: var(--c-muted); font-size: .85em; }
+.picks { display: grid; gap: 2.5rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
