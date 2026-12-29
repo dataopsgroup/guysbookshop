@@ -9,6 +9,7 @@ description = "A soldier spends ten years trying to get home from a war, and hom
 categories = ["literature"]
 tags = ["classics"]
 read = true
+take = "Read them in order, *The Iliad* and then *The Odyssey*, but be willing to make a commitment, because they are long, and they’re poems."
 +++
 
 ## Before You Start
@@ -29,4 +30,4 @@ Adventure, revenge, and long roads home.
 
 ## Good to know
 
-This listing is for Robert Fagles’s 1996 translation, with an introduction by Bernard Knox. The poem itself is around 2,700 years old. You don’t need to read *The Iliad* first.
+This listing is for Robert Fagles’s 1996 translation, with an introduction by Bernard Knox. The poem itself is around 2,700 years old. It also stands on its own if you only have time for one.

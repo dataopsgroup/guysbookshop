@@ -9,6 +9,7 @@ description = "A few weeks near the end of the Trojan War, when the best Greek f
 categories = ["literature"]
 tags = ["classics"]
 read = true
+take = "Read them in order, *The Iliad* and then *The Odyssey*, but be willing to make a commitment, because they are long, and they’re poems."
 +++
 
 ## Before You Start

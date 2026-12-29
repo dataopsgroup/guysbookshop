@@ -10,6 +10,7 @@ description = "Two friends from the war raise their kids in North London, and no
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = "For a guy ready to read a meaty literary novel, who can deal with the British qualities, yeah, maybe."
 +++
 
 Archie is an ordinary Englishman who makes decisions by flipping a coin. Samad is a Bangladeshi waiter who worries that England is ruining his sons. So he sends one of them back. It doesn’t go how he expects.

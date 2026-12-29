@@ -11,6 +11,7 @@ description = "A writer who gave up on modern life explains what he thinks is wr
 categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
+take = "I appreciate his points, and he makes good sense, but I don’t see how we step away from the machine and the world continues to work."
 +++
 
 Kingsnorth was an environmental activist, then a novelist, and later joined the Orthodox Church. “The Machine” is his name for money, state power and technology working together. He argues that it cuts people off from the past, from places, from each other and from prayer. The end of the book is about how to refuse it.
