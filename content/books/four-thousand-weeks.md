@@ -12,14 +12,28 @@ categories = ["development"]
 tags = ["contemporary"]
 +++
 
-Burkeman spent years testing productivity tricks for a newspaper column. His conclusion is that they don’t work, and that getting faster at clearing your list mostly gets you a longer list.
+## What it’s about
 
-So he starts somewhere else: you’re going to die, you’ll never get to everything, and that’s good news. Once you accept it, you can stop waiting to be on top of things and pick a few that matter.
+If you live to 80, you get about four thousand weeks. Burkeman spent years testing productivity tricks for a newspaper column, and he decided they don’t work. Getting faster at clearing your list mostly gets you a longer list.
 
-## Good if you like
+So he starts somewhere else. You’re going to die, you’ll never get to everything, and that’s good news. Once you accept it, you can stop waiting to be on top of things and pick a few that matter.
 
-Being let off the hook by someone smart and funny.
+## How it reads
 
-## Good to know
+Friendly, funny and calm. The chapters are short, and he brings in monks, philosophers and his own failures as he goes. It’s mostly an argument, with ten practical suggestions at the back.
 
-There are some practical tips at the back, but it’s mostly an argument. If you’re here because reading more has turned into another chore, start with this one.
+## The story behind it
+
+Burkeman wrote a column for the British newspaper *The Guardian* about self-help and happiness. He says this book came from realizing on a park bench that he was never going to get it all done.
+
+## Is it the right book for you?
+
+**A good fit if** reading more has started to feel like another chore, or your to-do list is running you.
+
+**Maybe not now if** you want a system. He’s trying to talk you out of one.
+
+**Know going in:** it’s about 270 pages. Death comes up a lot, in a cheerful way.
+
+## Where to go next
+
+[*The Checklist Manifesto*](/books/the-checklist-manifesto/) is the practical side, for the things you do decide to do.

@@ -18,12 +18,28 @@ tags = ["classics"]
 
 **It’s from 1945.** The setting is Monterey, California, in the Depression. Some descriptions, especially of the Chinese characters, show their age.
 
-## The book
+## What it’s about
 
-Mack and his friends live rent-free in a converted storage shed and work only when they have to. Doc runs a small marine lab and is kind to everybody. They decide he deserves a party. Their planning is poor.
+Mack and his friends live rent-free in a storage shed on a street of sardine canneries in Monterey, California, and work only when they have to. Doc runs a small marine lab nearby and is kind to everybody. They decide he deserves a party. Their planning is poor.
 
-It’s warm, funny and under 200 pages in most editions, with more sadness in it than you’d expect.
+Around that, you meet the rest of the street: the grocer everyone owes money to, the woman who runs the brothel, a couple living in an old boiler.
 
-## Good if you like
+## How it reads
 
-Hanging out. This is one of the best hangout books ever written.
+Warm, funny and easy. The chapters are short, and some have nothing to do with the plot. There’s more sadness in it than you’d expect, and he slips it in quietly.
+
+## The story behind it
+
+Doc is based on Ed Ricketts, a marine biologist who was Steinbeck’s close friend and had a lab on the real street. Monterey later renamed the street after the book.
+
+## Is it the right book for you?
+
+**A good fit if** you want a classic that feels like sitting on a porch with people you like.
+
+**Maybe not now if** you need a story that goes somewhere. This one strolls.
+
+**Know going in:** it’s about 200 pages. There’s a lot of drinking, a suicide or two in passing, and dated language about the Chinese characters.
+
+## Where to go next
+
+[*The Sun Also Rises*](/books/the-sun-also-rises/) has drinkers with more money and less fun. [*A Confederacy of Dunces*](/books/a-confederacy-of-dunces/) is another whole neighborhood of odd people.

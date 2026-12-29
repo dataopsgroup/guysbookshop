@@ -18,10 +18,28 @@ tags = ["classics"]
 
 **It’s from 1930.** Expect period slang, and period attitudes toward women and gay characters.
 
-## The book
+## What it’s about
 
-Spade’s partner is shot on a job for a client who gave them a false name. The police like Spade for it, and a very polite group of criminals thinks he can get them a jeweled statue of a bird. He plays everyone against everyone. The fun is not knowing how crooked he is.
+Sam Spade’s partner is shot on a job for a client who gave them a false name. The police like Spade for it, and he’d been sleeping with the dead man’s wife, which doesn’t help.
 
-## Good if you like
+Then a very polite group of criminals turns up, all of them looking for a jeweled statue of a bird, and all of them thinking he can get it. He plays everyone against everyone. The fun is not knowing how crooked he is.
 
-Fast talk, double-crosses, and heroes you’re not sure about.
+## How it reads
+
+Hard, clean and quick, and mostly talk. Hammett tells you what people do with their hands and faces, and lets you work out the rest. The clothes and rooms are described exactly, which may seem odd until you see that Spade is always checking them.
+
+## The story behind it
+
+Hammett had been a Pinkerton detective, and he knew how the work was done. The 1941 movie with Humphrey Bogart follows the book so closely that much of the dialogue is the same.
+
+## Is it the right book for you?
+
+**A good fit if** you like fast talk, double-crosses, and heroes you’re not sure about.
+
+**Maybe not now if** you want someone to root for. Spade may not be it.
+
+**Know going in:** it’s about 220 pages. Attitudes toward women and gay men are from 1930.
+
+## Where to go next
+
+[*Motherless Brooklyn*](/books/motherless-brooklyn/) is a modern detective story that loves these old ones. [*The Talented Mr. Ripley*](/books/the-talented-mr-ripley/) is a crime told from the other side.

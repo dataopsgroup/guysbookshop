@@ -14,12 +14,28 @@ read = true
 take = "What stuck with me was the city itself. And since this was written, I bet $5 it’s a totally new city once again."
 +++
 
-Mehta grew up in Bombay and left as a teenager. He came back with a family and couldn’t get the plumbing fixed. So he went out and listened: to hit men, a police interrogator, bar dancers, film people and a family giving up everything they own to become monks.
+## What it’s about
 
-## Good if you like
+Mehta grew up in Bombay, now called Mumbai, and left as a teenager. He came back twenty-one years later with a wife and children, and couldn’t get the plumbing fixed. So he went out and listened.
 
-Reporting that reads like a crime novel, and enormous cities.
+He sits with hit men, a police detective who tortures suspects, bar dancers, movie stars, and a family of diamond merchants giving up everything they own to become monks. They tell him things you’d expect people to keep to themselves.
 
-## Good to know
+## How it reads
 
-It was a finalist for the Pulitzer Prize. Some of the violence is described by the men who did it.
+Like a crime novel in places and a memoir in others. It’s long and crowded, and each section follows a different set of people. You can treat them as separate short books.
+
+## The story behind it
+
+It was a finalist for the Pulitzer Prize in 2005. Mehta also helped write a Bollywood movie while he was there, and he tells you how that went.
+
+## Is it the right book for you?
+
+**A good fit if** you like enormous cities, or reporting from places most reporters don’t get into.
+
+**Maybe not now if** you want a tidy history or a travel guide.
+
+**Know going in:** it’s more than 500 pages. Some of the violence is described by the men who did it. The city he describes is the one from around 2000.
+
+## Where to go next
+
+[*Istanbul*](/books/istanbul/) takes another giant city from the beginning. [*The Bookseller of Kabul*](/books/the-bookseller-of-kabul/) stays inside one house.

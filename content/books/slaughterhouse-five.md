@@ -19,12 +19,28 @@ tags = ["classics"]
 
 **The death toll is out of date.** The book uses a figure of 135,000. Historians now put it at no more than about 25,000.
 
-## The book
+## What it’s about
 
-Billy is a hopeless soldier who gets captured, survives the firebombing, comes home and becomes an optometrist. He also says he was kidnapped by aliens who see all of time at once. The book never insists on whether that’s true.
+Billy Pilgrim is a hopeless soldier who gets captured in the Second World War, survives the firebombing of Dresden, comes home and becomes an optometrist. He also says he was kidnapped by aliens who see all of time at once, and who kept him in a zoo.
 
-It’s short, plain and darkly funny, and it reads faster than almost anything with its reputation.
+He jumps from one part of his life to another without warning. The book never insists on whether the aliens are real.
 
-## Good if you like
+## How it reads
 
-Jokes told by someone who has seen too much.
+Short, plain and darkly funny. The chapters are made of small pieces, some only a line or two, and it reads faster than almost anything with its reputation. Every time someone dies, the same three words follow. It happens a lot, and that’s the point.
+
+## The story behind it
+
+Vonnegut tried to write about Dresden for more than twenty years. It came out in 1969, during the Vietnam War, and made him famous. Schools have been banning it ever since.
+
+## Is it the right book for you?
+
+**A good fit if** you want a serious book about war that doesn’t feel like homework, from someone who tells jokes because he’s seen too much.
+
+**Maybe not now if** you need events in order.
+
+**Know going in:** it’s about 200 pages. There’s death on nearly every page, some sex, and rough language.
+
+## Where to go next
+
+[*A Soldier of the Great War*](/books/a-soldier-of-the-great-war/) looks back on a different war, at four times the length. [*Roadside Picnic*](/books/roadside-picnic/) is another short classic with aliens you never quite understand.

@@ -18,12 +18,28 @@ tags = ["classics"]
 
 **Some things go unsaid.** Tom’s feelings about Dickie are more than envy. A 1955 novel could hint at that, but it mostly leaves you to notice.
 
-## The book
+## What it’s about
 
-Tom is scraping by in New York when a wealthy shipbuilder pays him to go to Italy and talk his son Dickie into coming home. Tom finds Dickie living beautifully by the sea, and decides he’d like to stay. Then he starts to feel unwelcome.
+Tom Ripley is scraping by in New York when a wealthy shipbuilder pays him to go to Italy and talk his son Dickie into coming home. Tom finds Dickie living beautifully by the sea, and decides he’d like to stay. Then he starts to feel unwelcome.
 
-The tension comes from small things: a signature, a ring, a knock at the door.
+After that he has a great many things to keep straight. The tension comes from small ones: a signature, a ring, a knock at the door.
 
-## Good if you like
+## How it reads
 
-Slow-tightening suspense, and scams told from the inside.
+Smooth, calm and very close to Tom. Highsmith never raises her voice, and he always has a reason for what he does. You’ll be worrying about whether he’ll be caught before you notice whose side you’re on.
+
+## The story behind it
+
+Highsmith said the idea came from seeing a young man walking alone on a beach in Positano early one morning. She wrote four more Ripley books. There have been several films, and a Netflix series in 2024.
+
+## Is it the right book for you?
+
+**A good fit if** you like suspense that tightens slowly, and scams told from the inside.
+
+**Maybe not now if** you need the villain to pay.
+
+**Know going in:** it’s about 290 pages. The murders are brief but blunt.
+
+## Where to go next
+
+[*The Secret History*](/books/the-secret-history/) also tells you early that someone will be killed, and keeps you reading. [*The Picture of Dorian Gray*](/books/the-picture-of-dorian-gray/) is an older story about a charming young man with a secret.

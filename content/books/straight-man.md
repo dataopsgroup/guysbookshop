@@ -10,14 +10,28 @@ categories = ["literature"]
 tags = ["contemporary"]
 +++
 
-Hank Devereaux runs the English department at a broke college in small-town Pennsylvania, mostly because nobody else could stand to. His colleagues are filing grievances, layoffs are coming, and he can’t stop making jokes at exactly the wrong time. Then he goes on local TV with a goose under his arm and makes a threat.
+## What it’s about
 
-It covers one very bad week in the life of a guy who’s funnier than he is happy. The laughs are real, and so is the rest of it.
+Hank Devereaux runs the English department at a broke college in small-town Pennsylvania, mostly because nobody else could stand to. His colleagues are filing grievances, layoffs are coming, and he can’t stop making jokes at exactly the wrong time. Then he goes on local TV holding a goose and threatens to kill a duck a day until he gets his budget.
 
-## Good if you like
+It covers one very bad week in the life of a guy who’s funnier than he is happy. His famous father is about to move back to town, and his body is letting him down.
 
-Smartasses with a conscience, and workplace comedies.
+## How it reads
 
-## Good to know
+Easy and very funny. Hank tells it, and he’s good company even when he’s being a pain. There’s real slapstick, and the serious parts about fathers and marriage come up behind you.
 
-You don’t need any interest in colleges. Anyone who has sat through a staff meeting is qualified.
+## The story behind it
+
+Russo taught at several colleges before he could live on his books. He won the Pulitzer Prize a few years later for *Empire Falls*. This one became a TV series, *Lucky Hank*, in 2023.
+
+## Is it the right book for you?
+
+**A good fit if** you like smart alecks with a conscience, and workplace comedies.
+
+**Maybe not now if** you want big events. It’s a small town and a small week.
+
+**Know going in:** it’s about 400 pages. You don’t need any interest in colleges. Anyone who’s sat through a staff meeting is qualified.
+
+## Where to go next
+
+[*A Confederacy of Dunces*](/books/a-confederacy-of-dunces/) is wilder. [*A Spot of Bother*](/books/a-spot-of-bother/) is an English family coming apart in much the same way.

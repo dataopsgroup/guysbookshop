@@ -13,14 +13,28 @@ read = true
 take = "I read this when it came out and liked it. It’s been so long that I can’t say much beyond that."
 +++
 
-Crawford had a doctorate in political philosophy and a well-paid job at a Washington think tank. He lasted five months, then opened a motorcycle repair shop. He says the shop is where he had to think harder.
+## What it’s about
 
-The book is his argument for skilled manual work: the satisfaction of a bike that starts or doesn’t, and what goes missing when your job is mostly emails and meetings.
+Crawford had a doctorate in political philosophy and a well-paid job running a Washington think tank. He lasted five months, then opened a motorcycle repair shop. He says the shop is where he had to think harder.
 
-## Good if you like
+The book is his argument for skilled manual work: the satisfaction of a bike that starts or doesn’t, and what goes missing when your job is mostly emails and meetings. He’s also interested in why schools got rid of shop class.
 
-Fixing things, or wishing you knew how. It’s also good company if your job feels pointless.
+## How it reads
 
-## Good to know
+Half stories and half argument. The parts in the garage are clear and often funny. The philosophy gets dense, and when Heidegger shows up, it’s fine to skim to the next motorcycle.
 
-He’s a philosopher, and parts of it get dense. When Heidegger shows up, it’s fine to skim to the next motorcycle. It pairs well with *Zen and the Art of Motorcycle Maintenance*.
+## The story behind it
+
+It began as an essay in a small magazine, *The New Atlantis*, in 2006. Crawford had worked as an electrician when he was young, before graduate school.
+
+## Is it the right book for you?
+
+**A good fit if** you like fixing things, or wish you knew how. It’s also good company if your job feels pointless.
+
+**Maybe not now if** you want a how-to book. There are no instructions.
+
+**Know going in:** it’s about 250 pages. Nearly all the workers in it are men, and some readers have noticed.
+
+## Where to go next
+
+[*Zen and the Art of Motorcycle Maintenance*](/books/zen-and-the-art-of-motorcycle-maintenance/) is the older, stranger book on the same subject. [*Mindset*](/books/mindset/) is about how people get better at things.

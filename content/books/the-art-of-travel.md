@@ -10,6 +10,7 @@ description = "Why the trip in your head is better than the one you took, and wh
 categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
+take = """It’s been so long since I read this, but what I remember is that you should treat travel with an open mind and a blank slate. Don’t bring American ways with you."""
 +++
 
 ## What it’s about
