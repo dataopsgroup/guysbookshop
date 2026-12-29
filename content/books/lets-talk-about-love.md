@@ -13,14 +13,32 @@ read = true
 take = "I knew nothing about Celine Dion beyond her songs. This helped me understand her particular segment of Canadian society and its quirks. It’s a unique view into a country that seems extremely homogenous to Americans. Plus, the title was witty."
 +++
 
-Wilson hated “My Heart Will Go On.” So he spent a year with the album it came from. He looks at Dion’s childhood in Quebec, the history of sentimental music, and the research on where taste comes from. He also talks to her fans.
+## What it’s about
 
-The question underneath is why we’re so sure our own taste is the good one.
+Carl Wilson, a Canadian music critic, hated “My Heart Will Go On.” So he spent a year with the album it came from, trying to work out what millions of people heard that he didn’t.
 
-## Good if you like
+He looks at Celine Dion’s childhood in a big family in Quebec, and at what she means to French Canadians and to fans around the world. He covers the history of sentimental music, and what researchers have found about where taste comes from. He goes to see her in Las Vegas and talks to people who love her.
 
-Music arguments, and changing your mind in public.
+The question underneath is why we’re so sure our own taste is the good one, and how much of it is just showing people what group we belong to.
 
-## Good to know
+## How it reads
 
-It’s number 52 in 33⅓, a series of short books about single albums. A longer edition came out in 2014 with a new subtitle, *Why Other People Have Such Bad Taste*, and essays by other writers.
+It’s like a long conversation with a smart, funny friend who’s willing to be wrong. Each short chapter takes a different angle. A couple of them get into philosophy and sociology, but he explains it plainly.
+
+You don’t need to like Celine Dion, or know anything about her.
+
+## The story behind it
+
+It’s number 52 in 33⅓, a series of pocket-size books about single albums. Most of those are by fans writing about records they love. Wilson picked one he couldn’t stand. It came out in 2007, ten years after the album. A longer edition followed in 2014 with a new subtitle, *Why Other People Have Such Bad Taste*, and essays by other writers.
+
+## Is it the right book for you?
+
+**A good fit if** you like arguing about music, or you’ve ever been embarrassed by something you enjoy. It’s also a good short book to restart with.
+
+**Maybe not now if** you want a biography of Dion, or a lot about how the songs were made.
+
+**Know going in:** the original is under 200 small pages. There are two versions, so check which one your library has.
+
+## Where to go next
+
+[*Hip*](/books/hip/) is a history of the opposite problem: how people decide what’s cool. [*Privilege*](/books/privilege/) looks at how class gets passed on at an elite school.

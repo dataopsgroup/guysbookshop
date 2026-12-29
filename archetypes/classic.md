@@ -31,6 +31,26 @@ tags = ["classics"]
 
 **First thing.** What a reader then knew that you might not.
 
-## The book
+## What it’s about
 
-## Good if you like
+The setup and the people. No endings.
+
+## How it reads
+
+Style, structure, pace. Say what’s hard about it.
+
+## The story behind it
+
+Where the book came from, checked. Delete the section if there’s nothing solid.
+
+## Is it the right book for you?
+
+**A good fit if**
+
+**Maybe not now if**
+
+**Know going in:** length, rough content.
+
+## Where to go next
+
+One or two books, linked to our pages when we have them: [*Title*](/books/slug/)
