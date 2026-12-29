@@ -17,7 +17,7 @@ We simply want good storytelling to find its way into men’s lives in a meaning
 
 We cover titles in fiction and nonfiction alike with an emphasis on contemporary writers and classic authors.
 
-We do not include comics or graphic novels or works heavily based on video games. We feel those works are outside the scope of our goals. By all means, if those works appeal to you, we encourage you to read them!
+We rarely include comics or graphic novels or works heavily based on video games. We feel those works are outside the scope of our goals. By all means, if those works appeal to you, we encourage you to read them!
 
 While our catalog includes a range of titles that suit our format, we will also include what we are reading currently and any personal reviews upon concluding a work.
 
