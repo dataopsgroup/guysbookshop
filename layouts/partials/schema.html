@@ -43,7 +43,10 @@
     {{- with $.Params.authorsite }}{{ $a = merge $a (dict "url" .) }}{{ end }}
     {{- $book := dict "@type" "Book" "@id" (print $url "#book") "name" (printf "%s%s" $.Title (cond (ne ($.Params.subtitle | default "") "") (printf ": %s" $.Params.subtitle) "")) "author" $a }}
     {{- with after 1 $names }}{{ $book = merge $book (dict "contributor" (dict "@type" "Person" "name" (index . 0))) }}{{ end }}
-    {{- with $.Params.year }}{{ $book = merge $book (dict "datePublished" (string .)) }}{{ end }}
+    {{- with $.Params.volumes }}
+      {{- $parts := slice }}{{ range . }}{{ $parts = $parts | append (dict "@type" "Book" "name" .title "author" $a "datePublished" (string .year)) }}{{ end }}
+      {{- $book = merge $book (dict "@type" "BookSeries" "hasPart" $parts) }}
+    {{- else }}{{ with $.Params.year }}{{ $book = merge $book (dict "datePublished" (string .)) }}{{ end }}{{ end }}
     {{- with $.GetTerms "categories" }}{{ $g := slice }}{{ range . }}{{ $g = $g | append .LinkTitle }}{{ end }}{{ $book = merge $book (dict "genre" $g) }}{{ end }}
     {{- $graph = $graph | append $book }}
     {{- $art = merge $art (dict "about" (dict "@id" (print $url "#book"))) }}

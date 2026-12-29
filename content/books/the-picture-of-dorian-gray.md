@@ -9,6 +9,7 @@ description = "A beautiful young man wishes his portrait would grow old instead 
 categories = ["literature"]
 tags = ["classics"]
 read = true
+take = """It’s suitable for someone easing into classics. The wit may not make sense at first, so use your [notebook](/articles/reading-notebook/) to jot the lines down and look them up later. The parable is a good one to understand, in my opinion, especially for the looksmaxxing type of guy."""
 +++
 
 ## Before You Start

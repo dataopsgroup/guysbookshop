@@ -9,6 +9,7 @@ description = "How a drama nerd from outside Philadelphia ended up running a TV 
 categories = ["biography"]
 tags = ["contemporary"]
 read = true
+take = """Would I hand this to a guy? I would, but only because Tina Fey is well known and she’s funny. It’s super easy reading, and if a guy wants points with a woman in his life, this may work."""
 +++
 
 ## What it’s about

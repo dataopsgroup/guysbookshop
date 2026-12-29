@@ -1,8 +1,20 @@
 {{/* Library first, then Bookshop.org. Search links by default; override with worldcat / bookshop in front matter. */}}
 {{- if .Params.bookauthor }}
+{{- if .Params.volumes }}
+<aside class="get-it">
+  <h2>Find them at your library</h2>
+  <ul>
+    {{- range .Params.volumes }}
+    {{- $q := printf "%s %s" (.search | default .title) $.Params.bookauthor | urlquery }}
+    <li><strong>{{ .title }}</strong> <a href="https://search.worldcat.org/search?q={{ $q }}" target="_blank" rel="noopener" aria-label="Find {{ .title }} at your library">Library</a> <a href="https://bookshop.org/search?keywords={{ $q }}" target="_blank" rel="noopener" aria-label="Find {{ .title }} at Bookshop.org">Bookshop.org</a></li>
+    {{- end }}
+  </ul>
+</aside>
+{{- else }}
 {{- $q := printf "%s %s" (.Params.linktitle | default .Title) .Params.bookauthor | urlquery }}
 <aside class="get-it">
   <a class="get-library" href="{{ .Params.worldcat | default (printf "https://search.worldcat.org/search?q=%s" $q) }}" target="_blank" rel="noopener">Find it at your library</a>
   <p>Rather own a copy? <a href="{{ .Params.bookshop | default (printf "https://bookshop.org/search?keywords=%s" $q) }}" target="_blank" rel="noopener">Bookshop.org</a></p>
 </aside>
+{{- end }}
 {{- end }}

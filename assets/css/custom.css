@@ -78,3 +78,18 @@
 
 /* No zoom on images when the mouse is over them, anywhere on the site */
 .fg-pic:hover img, .group:hover img, a:hover img, img:hover { transform: none !important; scale: none !important; }
+
+/* Series: every volume's cover side by side; thumbnails show only the first */
+.fg-pic .books { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 3%; padding-inline: 5%; }
+.fg-pic .books img { position: static; width: auto; height: auto; max-width: 27%; max-height: 74%; object-fit: contain; box-shadow: 0 12px 24px rgba(0,0,0,.5), 0 3px 6px rgba(0,0,0,.4); }
+.fg-pic .books img:first-child:nth-last-child(2), .fg-pic .books img:first-child:nth-last-child(2) ~ img { max-width: 34%; }
+.fg-pic.size-20 .books img { max-width: 90%; max-height: 80%; }
+.fg-pic.size-20 .books img ~ img { display: none; }
+.author-index .vol { padding-left: 1rem; font-size: .92em; }
+.get-it h2 { margin: 0 0 .75rem; font-size: 1.15rem; }
+.get-it li { padding-block: .35rem; }
+.get-it li a { display: inline-block; margin-left: .75rem; color: var(--c-head); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Room for a thumb around the genre and title links on the tiles */
+.fg-cat a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
+.fg-post-title a { display: inline-block; padding-block: 2px; }

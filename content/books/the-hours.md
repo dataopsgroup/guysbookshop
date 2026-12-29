@@ -17,6 +17,10 @@ In 1923, Virginia Woolf is outside London, trying to begin *Mrs. Dalloway* and s
 
 The three days run side by side and finally touch.
 
+**The *Mrs. Dalloway* connection.** Woolf’s novel, from 1925, follows one June day in London. Clarissa Dalloway, a politician’s wife in her fifties, goes out to buy flowers for the party she’s giving that night. An old love turns up, and she wonders about the life she didn’t choose, including a girl named Sally she once kissed. Across town, a shell-shocked veteran she’s never met is having a much worse day, and news of him reaches her party.
+
+*The Hours* takes that apart and hands a piece to each woman. Virginia is writing it. Laura is reading it. Clarissa Vaughan is living it: the same first name, the flowers, the party, the old love, and a partner called Sally. Richard even calls her “Mrs. Dalloway.” Once you know that, you’ll catch most of what Cunningham is doing.
+
 ## How it reads
 
 Closely and quietly. You’re inside each woman’s head, noticing light, food and small embarrassments. Very little happens, and everything seems to be at stake.
@@ -31,7 +35,7 @@ Closely and quietly. You’re inside each woman’s head, noticing light, food a
 
 **Maybe not now if** you’re having a hard time yourself. It opens with Woolf’s suicide, and thoughts of suicide run through it.
 
-**Know going in:** it’s about 230 pages. You don’t need to have read Woolf.
+**Know going in:** it’s about 230 pages. You don’t need to have read Woolf first. The notes above will do.
 
 ## Where to go next
 

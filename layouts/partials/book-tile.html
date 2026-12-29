@@ -1,6 +1,7 @@
 {{/* Book tile: a moire wave pattern in two colours from the cover, with the cover on top.
      Colours: tones = ["<background>", "<lines>"] in front matter; without them, the genre default below.
      Cover: Open Library (cover = <cover ID>), or a publisher's image (cover = "https://..."); without one, or if it fails to load, the drawn cover.
+     Series: [[volumes]] in front matter (title, id, year, cover) instead of cover shows every volume side by side.
      Badge: read = true, or a finished date, in front matter. Any other book without a take gets "Recommended". */}}
 {{- $p := . }}
 {{- $genre := index (.Params.categories | default (slice "")) 0 | urlize }}
@@ -9,7 +10,14 @@
 {{- $waves := resources.Get "patterns/waves.svg" | fingerprint }}
 {{- $drawn := partialCached "functions/drawn-cover.html" . .RelPermalink -}}
 <span class="tone" style="{{ printf "--a:%s;--b:%s;--waves:url(%s)" (index $tones 0) (index $tones 1) $waves.RelPermalink | safeCSS }}"></span>
-{{- with .Params.cover -}}
+{{- with .Params.volumes -}}
+<span class="books">
+{{- range . -}}
+{{- $src := cond (hasPrefix (string .cover) "http") (string .cover) (printf "https://covers.openlibrary.org/b/id/%v-L.jpg?default=false" .cover) -}}
+<img class="nozoom" src="{{ $src }}" alt="{{ .title }}" loading="lazy" decoding="async" data-drawn="{{ $drawn.RelPermalink }}" onerror="this.onerror=null;this.src=this.dataset.drawn">
+{{- end -}}
+</span>
+{{- else with .Params.cover -}}
 {{- $src := cond (hasPrefix (string .) "http") (string .) (printf "https://covers.openlibrary.org/b/id/%v-L.jpg?default=false" .) -}}
 <img class="book nozoom" src="{{ $src }}" alt="{{ $p.Title }}" loading="lazy" decoding="async" data-drawn="{{ $drawn.RelPermalink }}" onerror="this.onerror=null;this.src=this.dataset.drawn">
 {{- else -}}

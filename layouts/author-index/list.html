@@ -21,6 +21,8 @@
     {{- if ne .name $last }}{{ if $i }}</li>{{ end }}
     <li>{{ $l := substr .key 0 1 | upper }}{{ if and $az (ne $l $letter) }}<h2 class="letter">{{ $l }}</h2>{{ $letter = $l }}{{ end }}<span class="name">{{ .name }}</span>{{ $last = .name }}{{ end }}
       <a href="{{ .page.RelPermalink }}">{{ partial "book-title.html" .page }}</a>
+      {{- $u := .page.RelPermalink }}{{ range .page.Params.volumes }}
+      <a class="vol" href="{{ $u }}#{{ .id }}">{{ .title }}</a>{{ end }}
     {{- end }}{{ with $rows }}</li>{{ end }}
   </ul>
 </div>
