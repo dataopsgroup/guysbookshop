@@ -1,5 +1,6 @@
 +++
 title = "Articles"
+wallpaper = "articles"
 description = "Thoughts and Recommendations"
 
 # Placeholders shown under Coming Soon. Delete an entry when its article is published.
