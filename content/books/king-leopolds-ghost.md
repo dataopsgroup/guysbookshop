@@ -10,6 +10,7 @@ description = "A Belgian king owned a country in Africa as private property, and
 categories = ["history"]
 tags = ["contemporary"]
 read = true
+take = """Would I give this to someone who thinks history is boring? Yes, and I’d warn them that this book is anything but boring. The photos alone are pretty horrific. The book’s length lends itself to a newer reader of history as well."""
 +++
 
 ## What it’s about

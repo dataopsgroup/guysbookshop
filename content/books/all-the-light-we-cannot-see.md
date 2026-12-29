@@ -9,6 +9,7 @@ description = "A blind French girl and a German boy who’s good with radios are
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """I think it was on the lite side, masquerading as literature because of its setting and character design. That said, it’s a good read. If someone is reading novels for the first time and wants to try a lengthier one, this is a good choice."""
 +++
 
 ## What it’s about

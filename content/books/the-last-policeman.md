@@ -9,6 +9,7 @@ description = "An asteroid will hit in six months. One young detective is still 
 categories = ["crime", "sci-fi"]
 tags = ["contemporary"]
 read = true
+take = """This trilogy was really good. Spare, detailed, absolutely believable, and what a backdrop for murder mysteries. Does the ending of the series pay off? OMG, yes."""
 +++
 
 ## What it’s about

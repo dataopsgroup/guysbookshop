@@ -10,6 +10,7 @@ description = "Two weeks left. Hank Palace is still looking for his sister."
 categories = ["crime", "sci-fi"]
 tags = ["contemporary"]
 read = true
+take = """Does the ending pay off? OMG, yes. This trilogy was really good. Spare, detailed, absolutely believable, and what a backdrop for murder mysteries."""
 +++
 
 ## What it’s about
