@@ -9,6 +9,7 @@ description = "Two motherless boys grow up on one Brooklyn block in the 1970s, o
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """*Motherless Brooklyn* would be a better starter for Lethem. I can’t remember much about this one."""
 +++
 
 ## What it’s about

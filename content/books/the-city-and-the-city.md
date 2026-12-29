@@ -10,6 +10,7 @@ description = "Two cities share the same streets. Seeing the other one is a crim
 categories = ["crime", "sci-fi"]
 tags = ["contemporary"]
 read = true
+take = """I bought the idea of people “unseeing” the other city once I understood it. Miéville is somewhat opaque in his world building, so once I understood what was happening I thought it was a neat device. Maybe an allegory for Israel?"""
 +++
 
 ## What it’s about

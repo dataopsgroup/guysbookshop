@@ -9,6 +9,7 @@ description = "Funny true stories about a lisp, a guitar teacher, and learning F
 categories = ["biography"]
 tags = ["contemporary"]
 read = true
+take = """Sedaris is not necessarily the right book for a new reader, but he’s a good humorist, and this was a very popular book when it came out."""
 +++
 
 ## What it’s about
