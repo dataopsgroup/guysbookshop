@@ -1,5 +1,6 @@
 +++
 title = "About"
+wallpaper = "about"
 +++
 
 We started this site as a way for men to find books they *want* to read.

@@ -163,13 +163,13 @@
 .genre-paper h1 { font-size: clamp(2.1rem, 5vw, 3.2rem); }
 
 /* Newsletter panel */
-.letter { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2.5rem; padding: 1.75rem 2rem; background: #f3ead6; color: #3a322a; border-top: 4px solid #6e2420; }
-.letter > div:first-child { flex: 1 1 20rem; }
-.letter h2 { margin: 0 0 .35rem; color: #1d1714; font-size: 1.5rem; }
-.letter p { margin: 0; line-height: 1.6; }
-.letter-btn { display: inline-block; padding: .9rem 1.75rem; background: #6e2420; color: #fbf6e6; font: 700 1rem/1 var(--font-heading); }
-.letter-btn:hover { background: #55190f; color: #fbf6e6; }
-.letter .letter-note { margin-top: .5rem; font-size: .867rem; }
+.newsletter { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2.5rem; padding: 1.75rem 2rem; background: #f3ead6; color: #3a322a; border-top: 4px solid #6e2420; }
+.newsletter > div:first-child { flex: 1 1 20rem; }
+.newsletter h2 { margin: 0 0 .35rem; color: #1d1714; font-size: 1.5rem; }
+.newsletter p { margin: 0; line-height: 1.6; }
+.newsletter-btn { display: inline-block; padding: .9rem 1.75rem; background: #6e2420; color: #fbf6e6; font: 700 1rem/1 var(--font-heading); }
+.newsletter-btn:hover { background: #55190f; color: #fbf6e6; }
+.newsletter .newsletter-note { margin-top: .5rem; font-size: .867rem; }
 
 /* Affiliate disclosure under the Bookshop.org link */
 .get-it .disclosure { margin-top: .5rem; font-size: .867rem; }
