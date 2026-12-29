@@ -11,6 +11,7 @@ description = "Four sisters leave the Dominican Republic in a hurry and grow up 
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """This is the first book I ever bought with my own money, which is part of why I’ve held on to it. I remember it was about sisters, and that I liked it, but that’s about it."""
 +++
 
 ## What it’s about

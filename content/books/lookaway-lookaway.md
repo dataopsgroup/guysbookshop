@@ -11,6 +11,7 @@ description = "A grand old Charlotte family is out of money and determined that 
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """Funny, catty and satirical, with some very believable characters. That said, I think you have to get affluent, Christian, Southern suburbia and exurbia to really appreciate them. Done right, it would make a cute film."""
 +++
 
 ## What it’s about
