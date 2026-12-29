@@ -28,3 +28,9 @@ While I have a bias toward printed books, I also use ebooks when I’m traveling
 I also recognize some individuals need e-readers to aid with vision issues.
 
 Last, note I am not including audiobooks in my recommendations, because that’s fundamentally a different learning mode and outside Guy’s Bookshop’s scope.
+
+## Recommended Apps
+
+Since we prioritize using books from the public library, we recommend using the app [Libby](https://libbyapp.com/) as your e-reader app. It will connect with your local library using your library card number. From there, you can check out ebooks and get in line for the ones that are out. To reserve hard copies for pickup, use your library’s own website or app. Side benefit: many public libraries also provide access to [Kanopy](https://www.kanopy.com/) and [Hoopla](https://www.hoopladigital.com/), which are streaming services with good shows and films to watch.
+
+[Everand](https://www.everand.com/) is another good e-reader app. Similar to Kindle, you can subscribe to a monthly plan. Plans start at about $12 a month, which gets you one premium book of your choice plus all you want from a smaller, rotating selection. Start and stop any time, which is useful for when you are traveling.
