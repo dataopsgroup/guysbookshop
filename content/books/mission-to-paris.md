@@ -11,6 +11,7 @@ description = "A Hollywood star arrives in Paris in 1938 to make a movie. The Ge
 categories = ["thriller"]
 tags = ["contemporary"]
 read = true
+take = """I’ve read this and Furst’s *The Spies of Warsaw*. I’d hand someone *The Spies of Warsaw* first."""
 +++
 
 ## What it’s about

@@ -11,6 +11,7 @@ description = "A French officer in Warsaw in 1937 can see how the next war will 
 categories = ["thriller"]
 tags = ["contemporary"]
 read = true
+take = """I’ve read this and Furst’s *Mission to Paris*. This is the one I’d hand someone first."""
 +++
 
 ## What it’s about

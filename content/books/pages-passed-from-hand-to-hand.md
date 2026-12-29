@@ -11,6 +11,7 @@ description = "What gay men read, and wrote, when it had to be kept in a drawer.
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """Some of these were quite good, while others weren’t memorable or relevant, but it was nice to see some hidden history being surfaced."""
 +++
 
 ## What it’s about
