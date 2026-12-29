@@ -14,7 +14,4 @@ description = "Thoughts and Recommendations"
 [[params.upcoming]]
   title = "Read what isn’t familiar"
   tones = ["#5b6b2f", "#ecdf9e"]
-[[params.upcoming]]
-  title = "How to read a very long book"
-  tones = ["#4a3a5c", "#dccfe6"]
 +++
