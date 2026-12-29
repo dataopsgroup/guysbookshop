@@ -6,10 +6,6 @@ date = 2026-12-29T18:04:00Z
 tones = ["#5b3f66", "#dccfe2"]
 
 [[picks]]
-  book = "true-grit"
-  why = "Two good movies, and neither gets all of Mattie’s voice."
-
-[[picks]]
   book = "the-talented-mr-ripley"
   why = "You’ll find yourself hoping he gets away with it."
 
@@ -24,6 +20,10 @@ tones = ["#5b3f66", "#dccfe2"]
 [[picks]]
   book = "friday-night-lights"
   why = "Before the movie and the TV show, it was reporting from one season in Odessa, Texas."
+
+[[picks]]
+  book = "neuromancer"
+  why = "The hardest one here, and the hacker story the others borrowed from. The Apple TV series starts January 22, 2027."
 
 [[picks]]
   book = "the-sisters-brothers"
