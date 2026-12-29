@@ -10,7 +10,7 @@ description = "A machine lets you upload your memories and look through everyone
 categories = ["literature", "sci-fi"]
 tags = ["contemporary"]
 read = true
-take = """Yes, it works even if you haven’t read *A Visit from the Goon Squad*."""
+take = """It works on its own, even if you haven’t read *A Visit from the Goon Squad*."""
 +++
 
 ## What it’s about
