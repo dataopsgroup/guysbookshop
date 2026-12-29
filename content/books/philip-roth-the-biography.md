@@ -6,7 +6,7 @@ year = 2021
 cover = 10858929
 tones = ["#8a6f1f", "#efe2b4"]
 date = 2026-12-26T19:15:17Z
-description = "The authorized life of the man who wrote *Portnoy’s Complaint* and *American Pastoral*."
+description = "The authorized life of the man who wrote Portnoy’s Complaint and American Pastoral."
 categories = ["biography"]
 tags = ["contemporary"]
 +++
