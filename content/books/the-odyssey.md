@@ -20,9 +20,25 @@ take = "Read them in order, *The Iliad* and then *The Odyssey*, but be willing t
 
 **Expect repeats.** These poems were performed aloud. Stock phrases like “wine-dark sea” helped the singer and the audience keep up.
 
-## The book
+## What it’s about
 
-Odysseus wants to get back to Ithaca after the Trojan War. Gods, monsters and his own bad decisions keep getting in the way. At home, a crowd of men have moved into his house and want to marry his wife, Penelope.
+The Trojan War has been over for ten years, and Odysseus still isn’t home. He has lost his ships and his men, and he’s stuck on an island with a goddess who won’t let him go. When he finally gets away, the sea god Poseidon has a grudge and wrecks him again.
+
+Back in Ithaca, everyone assumes he’s dead. More than a hundred men have moved into his house, where they eat his food and pressure his wife, Penelope, to pick one of them. She’s been stalling for years. Their son was a baby when Odysseus left, and now he’s old enough to be in danger.
+
+The first half is the journey. The second half is slower and tenser: Odysseus comes home disguised as a beggar and works out whom he can trust.
+
+## How it reads
+
+Robert Fagles wrote it in free, modern lines, so it moves like a story and not like homework. There’s no rhyme. The language is plain, with a bit of grandeur when the gods show up. It’s divided into 24 books, each about the length of a chapter, which makes it easy to read one a night.
+
+Try a page out loud. It was made for that.
+
+## The story behind it
+
+Nobody knows who Homer was, or whether he was one person. The poem was probably put together around 2,700 years ago from stories that singers had been passing down for generations. They worked from memory, building each performance out of familiar phrases and scenes.
+
+Later Greeks treated it as the book everyone should know. Writers have been borrowing from it ever since, including James Joyce for *Ulysses* and the Coen brothers for *O Brother, Where Art Thou?*
 
 ## Good if you like
 
@@ -30,4 +46,4 @@ Adventure, revenge, and long roads home.
 
 ## Good to know
 
-This listing is for Robert Fagles’s 1996 translation, with an introduction by Bernard Knox. The poem itself is around 2,700 years old. It also stands on its own if you only have time for one.
+This listing is for the 1996 Fagles translation, with a long, helpful introduction by Bernard Knox. The ending is very violent. The poem also stands on its own if you only have time for one.

@@ -13,9 +13,23 @@ read = true
 take = "Lionel’s Tourette’s did not bother me. I thought it gave the character unusual depth and made him sympathetic."
 +++
 
-Lionel Essrog grew up in a Brooklyn orphanage. Frank Minna, a neighborhood operator, picked him and three other boys to run errands and never quite explained what the business was. Now Frank has been stabbed, and Lionel wants to know who did it.
+## What it’s about
 
-He also has Tourette’s. He can’t stop his mouth or his hands, which is a problem when you’re trying to tail somebody, and it makes him a narrator like no other.
+Lionel Essrog grew up at St. Vincent’s Home for Boys in Brooklyn. When he was a teenager, a small-time neighborhood operator named Frank Minna picked him and three other boys to move boxes, no questions asked. Frank became the closest thing they had to a father. Years later the four of them still work for him, at a car service that’s really a detective agency, and not much of one.
+
+Then Frank gets stabbed on a job, with Lionel listening in on a wire. He dies without saying who did it. The other guys start eyeing each other over who’ll take over. Lionel is the one everybody writes off, and he’s the one who starts asking questions. They lead him to a Zen meditation center in Manhattan, some old and dangerous men in Brooklyn, and things about Frank he’d rather not know.
+
+## How it reads
+
+Lionel tells the story, and he has Tourette’s. Words tumble out of him, get twisted and come back as something else. He has to touch things, count things and tap people on the shoulder. Lethem turns that into a kind of music, and it’s often very funny, though the joke usually isn’t on Lionel.
+
+Underneath, it’s a proper detective story with a body, suspects and a woman who may be trouble. The mystery is good, but the voice is the reason to read it.
+
+## The story behind it
+
+Lethem has said the idea came from reading Oliver Sacks, the neurologist who wrote about unusual minds. He’d also moved back to Brooklyn, where he grew up, and the book is full of the streets around Court and Smith just before they got fashionable. It’s a tribute to Raymond Chandler as well, with a hero who can’t keep quiet instead of one who won’t talk.
+
+It won the National Book Critics Circle Award.
 
 ## Good if you like
 
@@ -23,4 +37,4 @@ Old detective stories, wordplay, and people everybody underestimates.
 
 ## Good to know
 
-The 2019 Edward Norton movie moves the story to the 1950s and changes most of the plot, so seeing it won’t spoil the book. It won the National Book Critics Circle Award.
+It’s a little over 300 pages, with plenty of swearing. The 2019 Edward Norton movie moves the story to the 1950s and changes most of the plot, so seeing it won’t spoil the book.

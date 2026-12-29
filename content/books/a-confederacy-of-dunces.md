@@ -20,9 +20,23 @@ take = "I found the whole cast of characters amusing and the story kept me going
 
 **Read the talk out loud in your head.** Much of the humor is in how New Orleans people speak.
 
-## The book
+## What it’s about
 
-Ignatius has a master’s degree, a green hunting cap and a low opinion of the modern world. When his mother runs up a debt in a car accident, she sends him out to work. Every job he takes ends in disaster, usually for somebody else.
+Ignatius J. Reilly is thirty, enormous, and convinced that civilization has gone downhill since the Middle Ages. He has a master’s degree and no job. He spends his days in his bedroom, filling notepads with complaints about the modern world while his mother drinks in the kitchen.
+
+Then she wrecks the car and owes money for the damage, so Ignatius has to work. He gets hired in the office of a failing pants factory and tries to lead a revolt. He sells hot dogs in the French Quarter and eats most of the stock. Meanwhile a hopeless policeman, a sour bar owner, a sharp-tongued porter named Jones and an old girlfriend in New York all get pulled into the mess he’s making.
+
+## How it reads
+
+It’s a farce, told in short scenes that jump from one character to the next. About half of it is dialogue, and Toole had a perfect ear for how different parts of New Orleans talked. In between you get Ignatius’s own writing, which is grand, furious and ridiculous.
+
+There’s a little sadness under it. These are lonely people, and the book knows it.
+
+## The story behind it
+
+Toole wrote most of it in the early 1960s, while he was in the Army teaching English in Puerto Rico. Parts came from his own life: he’d filled in for a friend on a hot tamale cart and worked for a family clothing business. Ignatius owes a lot to Bobby Byrne, a medieval scholar Toole taught with in Louisiana.
+
+He couldn’t get it published, and he took his own life in 1969. His mother, Thelma, spent years pushing the manuscript on people until the novelist Walker Percy agreed to read it. It came out in 1980 and won the Pulitzer Prize the next year. The title comes from Jonathan Swift, who wrote that you can spot a genius because the dunces all gang up on him.
 
 ## Good if you like
 
@@ -30,4 +44,4 @@ New Orleans, slapstick, and characters who can’t hear themselves.
 
 ## Good to know
 
-Toole wrote it in the early 1960s and died in 1969 without finding a publisher. His mother kept pushing until the novelist Walker Percy agreed to read it. It came out in 1980 and won the Pulitzer Prize the next year.
+It’s around 400 pages and quick to read. The Black and gay characters are drawn in the broad comic style of the time, and some of the language shows its age.
