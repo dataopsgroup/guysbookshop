@@ -10,6 +10,7 @@ description = "For about twenty years, much of what we think of as American was 
 categories = ["history"]
 tags = ["contemporary"]
 read = true
+take = """It showed me why the city’s corruption is so endemic. I used to live in Chicago, and what soured me on it was how everyone seemed to always be out to cheat someone else out of a dollar."""
 +++
 
 ## What it’s about

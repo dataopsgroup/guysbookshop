@@ -9,6 +9,7 @@ description = "A group of friends in 1980s Chicago are going to too many funeral
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """Would I hand this to a straight guy in his twenties? Maybe, and only if he’s pretty open-minded. The author got rather descriptive about gay sex, and I think, too, that you almost had to have lived through that era for this book to truly resonate. It was well written just the same."""
 +++
 
 ## What it’s about
@@ -31,7 +32,7 @@ Makkai lives in the Chicago area and interviewed doctors, nurses, activists and 
 
 **Maybe not now if** you’re grieving. It’s about that on nearly every page.
 
-**Know going in:** it’s about 420 pages. You may want to know now that not everyone you like lives.
+**Know going in:** it’s about 420 pages. The sex between men is described in some detail. You may want to know now that not everyone you like lives.
 
 ## Where to go next
 

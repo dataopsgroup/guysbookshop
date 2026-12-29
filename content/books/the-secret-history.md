@@ -9,6 +9,7 @@ description = "Five Greek students at a small Vermont college kill a friend. Tha
 categories = ["literature", "crime"]
 tags = ["contemporary"]
 read = true
+take = """I felt for Richard, the one who got left behind when the others all went away for the holidays. I got this book when it came out, at a signing by the author, so it says something that this detail has stayed with me all these years. What I also noticed was how the second half of the book almost felt like a different story, and not as well written."""
 +++
 
 ## What it’s about
