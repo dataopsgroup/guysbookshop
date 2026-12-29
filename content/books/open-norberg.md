@@ -2,6 +2,7 @@
 title = "Open"
 subtitle = "How Collaboration and Curiosity Shaped Humankind"
 bookauthor = "Johan Norberg"
+authorsite = "https://www.johannorberg.net/"
 year = 2020
 cover = "https://dam.bibliolive.com/atlantic/getimage.aspx?class=books&assetversionid=174415&cat=default&size=origjpg&id=7000"
 tones = ["#2a2826", "#d9774a"]

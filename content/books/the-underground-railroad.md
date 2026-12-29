@@ -1,6 +1,7 @@
 +++
 title = "The Underground Railroad"
 bookauthor = "Colson Whitehead"
+authorsite = "https://www.colsonwhitehead.com/"
 year = 2016
 cover = 7899016
 tones = ["#c0342c", "#f3e2cc"]

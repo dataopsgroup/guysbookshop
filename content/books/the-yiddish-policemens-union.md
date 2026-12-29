@@ -1,6 +1,7 @@
 +++
 title = "The Yiddish Policemen’s Union"
 bookauthor = "Michael Chabon"
+authorsite = "https://www.penguinrandomhouse.com/authors/4580/michael-chabon/"
 year = 2007
 cover = 12745258
 tones = ["#1f8a92", "#e8473f"]

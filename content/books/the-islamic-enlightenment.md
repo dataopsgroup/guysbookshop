@@ -2,6 +2,7 @@
 title = "The Islamic Enlightenment"
 subtitle = "The Struggle Between Faith and Reason, 1798 to Modern Times"
 bookauthor = "Christopher de Bellaigue"
+authorsite = "https://www.christopherdebellaigue.com/"
 indexas = ["de Bellaigue, Christopher"]
 year = 2017
 cover = 13733328

@@ -2,6 +2,7 @@
 title = "The White Road"
 subtitle = "Journey into an Obsession"
 bookauthor = "Edmund de Waal"
+authorsite = "https://www.edmunddewaal.com/"
 indexas = ["de Waal, Edmund"]
 year = 2015
 cover = 11617851

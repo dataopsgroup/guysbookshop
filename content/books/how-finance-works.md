@@ -2,6 +2,7 @@
 title = "How Finance Works"
 subtitle = "The HBR Guide to Thinking Smart About the Numbers"
 bookauthor = "Mihir A. Desai"
+authorsite = "https://www.mihirdesai.org/"
 year = 2019
 cover = 10330403
 tones = ["#e8d020", "#2a2a2a"]

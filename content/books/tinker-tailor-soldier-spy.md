@@ -1,6 +1,7 @@
 +++
 title = "Tinker Tailor Soldier Spy"
 bookauthor = "John le Carré"
+authorsite = "https://johnlecarre.com/"
 indexas = ["le Carré, John"]
 year = 1974
 cover = 8752853

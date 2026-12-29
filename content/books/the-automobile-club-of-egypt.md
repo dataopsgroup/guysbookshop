@@ -1,6 +1,7 @@
 +++
 title = "The Automobile Club of Egypt"
 bookauthor = "Alaa Al Aswany"
+authorsite = "https://www.alaaalaswany.com/"
 indexas = ["Al Aswany, Alaa"]
 year = 2013
 cover = "https://images.penguinrandomhouse.com/cover/9780307957214"

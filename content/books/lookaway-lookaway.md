@@ -1,6 +1,7 @@
 +++
 title = "Lookaway, Lookaway"
 bookauthor = "Wilton Barnhardt"
+authorsite = "https://www.wiltonbarnhardt.com/"
 year = 2013
 cover = 9407595
 tones = ["#b02a5c", "#f3dc8a"]

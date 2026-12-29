@@ -2,6 +2,7 @@
 title = "You Are Not Your Brain"
 subtitle = "The 4-Step Solution for Changing Bad Habits, Ending Unhealthy Thinking, and Taking Control of Your Life"
 bookauthor = "Jeffrey M. Schwartz and Rebecca Gladding"
+authorsite = "https://jeffreymschwartz.com/"
 indexas = ["Schwartz, Jeffrey M.", "Gladding, Rebecca"]
 year = 2011
 cover = 9825397

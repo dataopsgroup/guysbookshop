@@ -1,6 +1,7 @@
 +++
 title = "Modern Romance"
 bookauthor = "Aziz Ansari"
+authorsite = "https://azizansari.com/"
 year = 2015
 cover = 7445038
 tones = ["#d98a94", "#2f2f33"]

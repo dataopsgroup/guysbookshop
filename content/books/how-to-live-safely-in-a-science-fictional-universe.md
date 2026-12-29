@@ -1,6 +1,7 @@
 +++
 title = "How to Live Safely in a Science Fictional Universe"
 bookauthor = "Charles Yu"
+authorsite = "https://www.charlesyuauthor.com/"
 year = 2010
 cover = "https://images.penguinrandomhouse.com/cover/9780307739452"
 tones = ["#c8372d", "#d9e2e6"]

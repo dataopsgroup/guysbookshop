@@ -1,6 +1,7 @@
 +++
 title = "The Spies of Warsaw"
 bookauthor = "Alan Furst"
+authorsite = "https://www.penguinrandomhouse.com/authors/9514/alan-furst/"
 year = 2008
 cover = 6299324
 tones = ["#2f4358", "#c94a3a"]

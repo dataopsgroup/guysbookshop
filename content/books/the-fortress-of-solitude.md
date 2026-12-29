@@ -1,6 +1,7 @@
 +++
 title = "The Fortress of Solitude"
 bookauthor = "Jonathan Lethem"
+authorsite = "https://www.jonathanlethem.com/"
 year = 2003
 cover = "https://images.penguinrandomhouse.com/cover/9780375724886"
 tones = ["#2f86b8", "#f4d23c"]

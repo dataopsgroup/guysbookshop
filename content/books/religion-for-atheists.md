@@ -2,6 +2,7 @@
 title = "Religion for Atheists"
 subtitle = "A Non-believer’s Guide to the Uses of Religion"
 bookauthor = "Alain de Botton"
+authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
 year = 2012
 cover = 8260128

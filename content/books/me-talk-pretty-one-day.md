@@ -1,6 +1,7 @@
 +++
 title = "Me Talk Pretty One Day"
 bookauthor = "David Sedaris"
+authorsite = "https://www.davidsedarisbooks.com/"
 year = 2000
 cover = 8567510
 tones = ["#2f7a66", "#f0ead6"]

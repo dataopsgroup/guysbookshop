@@ -2,6 +2,7 @@
 title = "Finding the Mother Tree"
 subtitle = "Discovering the Wisdom of the Forest"
 bookauthor = "Suzanne Simard"
+authorsite = "https://suzannesimard.com/"
 year = 2021
 cover = "https://images.penguinrandomhouse.com/cover/9780525656098"
 tones = ["#5f8a2f", "#e4edc8"]

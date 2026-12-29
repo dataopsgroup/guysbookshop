@@ -2,6 +2,7 @@
 title = "Liberal Fascism"
 subtitle = "The Secret History of the American Left, from Mussolini to the Politics of Meaning"
 bookauthor = "Jonah Goldberg"
+authorsite = "https://jonahgoldberg.com/"
 year = 2008
 cover = 242661
 tones = ["#a8242a", "#f0d25a"]

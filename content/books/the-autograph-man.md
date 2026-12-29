@@ -1,6 +1,7 @@
 +++
 title = "The Autograph Man"
 bookauthor = "Zadie Smith"
+authorsite = "https://www.zadiesmith.com/"
 year = 2002
 cover = 15484108
 tones = ["#c02f3a", "#e4e0d4"]

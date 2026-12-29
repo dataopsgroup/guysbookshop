@@ -1,6 +1,7 @@
 +++
 title = "Cannery Row"
 bookauthor = "John Steinbeck"
+authorsite = "https://steinbeck.org/"
 year = 1945
 cover = 14813388
 tones = ["#9ca16d", "#041117"]

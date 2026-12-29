@@ -1,6 +1,7 @@
 +++
 title = "The Imagined Life"
 bookauthor = "Andrew Porter"
+authorsite = "https://www.andrewporterwriter.com/"
 year = 2025
 cover = "https://images.penguinrandomhouse.com/cover/9780593538050"
 tones = ["#2f8fa8", "#f2d8a8"]

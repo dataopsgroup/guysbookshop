@@ -2,6 +2,7 @@
 title = "Paris"
 subtitle = "The Novel"
 bookauthor = "Edward Rutherfurd"
+authorsite = "https://www.edwardrutherfurd.com/"
 year = 2013
 cover = 10420920
 tones = ["#5d6a4c", "#e6dcc0"]

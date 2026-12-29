@@ -1,6 +1,7 @@
 +++
 title = "Tuesday Nights in 1980"
 bookauthor = "Molly Prentiss"
+authorsite = "https://molly-prentiss.com/"
 year = 2016
 cover = "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781501121043/tuesday-nights-in-1980-9781501121043_hr.jpg"
 tones = ["#c21f77", "#f6e04a"]

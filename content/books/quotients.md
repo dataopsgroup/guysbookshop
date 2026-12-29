@@ -1,6 +1,7 @@
 +++
 title = "Quotients"
 bookauthor = "Tracy O’Neill"
+authorsite = "https://www.tracyoneill.net/"
 indexas = ["O’Neill, Tracy"]
 year = 2020
 cover = 12399663

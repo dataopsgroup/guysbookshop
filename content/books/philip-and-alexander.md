@@ -2,6 +2,7 @@
 title = "Philip and Alexander"
 subtitle = "Kings and Conquerors"
 bookauthor = "Adrian Goldsworthy"
+authorsite = "https://www.hachettebookgroup.com/contributor/adrian-goldsworthy/"
 year = 2020
 cover = 10543988
 tones = ["#352f3f", "#d08a4a"]

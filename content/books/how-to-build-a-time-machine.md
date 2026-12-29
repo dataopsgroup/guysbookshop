@@ -1,6 +1,7 @@
 +++
 title = "How to Build a Time Machine"
 bookauthor = "Paul Davies"
+authorsite = "https://cosmos.asu.edu/"
 year = 2001
 cover = 400205
 tones = ["#7f9a1f", "#f2e04a"]

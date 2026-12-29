@@ -1,6 +1,7 @@
 +++
 title = "The Candy House"
 bookauthor = "Jennifer Egan"
+authorsite = "https://jenniferegan.com/"
 year = 2022
 cover = 12718922
 tones = ["#a8325c", "#cfe0e8"]

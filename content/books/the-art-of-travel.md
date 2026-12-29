@@ -1,6 +1,7 @@
 +++
 title = "The Art of Travel"
 bookauthor = "Alain de Botton"
+authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
 year = 2002
 cover = 226741

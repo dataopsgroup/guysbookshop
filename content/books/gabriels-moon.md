@@ -1,6 +1,7 @@
 +++
 title = "Gabriel’s Moon"
 bookauthor = "William Boyd"
+authorsite = "https://www.williamboyd.co.uk/"
 year = 2024
 cover = 14830516
 tones = ["#a3263f", "#f2c4b4"]

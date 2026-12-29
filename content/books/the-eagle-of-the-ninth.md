@@ -1,6 +1,7 @@
 +++
 title = "The Eagle of the Ninth"
 bookauthor = "Rosemary Sutcliff"
+authorsite = "https://rosemarysutcliff.net/"
 year = 1954
 cover = 101363
 tones = ["#7a5a24", "#f0dca4"]

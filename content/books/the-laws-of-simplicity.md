@@ -2,6 +2,7 @@
 title = "The Laws of Simplicity"
 subtitle = "Design, Technology, Business, Life"
 bookauthor = "John Maeda"
+authorsite = "https://maeda.pm/"
 year = 2006
 cover = 150391
 tones = ["#6a6a6a", "#ececea"]

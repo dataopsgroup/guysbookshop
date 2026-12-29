@@ -1,6 +1,7 @@
 +++
 title = "A Spot of Bother"
 bookauthor = "Mark Haddon"
+authorsite = "https://www.markhaddon.com/"
 year = 2006
 cover = 167466
 tones = ["#1f8f86", "#d2ece8"]

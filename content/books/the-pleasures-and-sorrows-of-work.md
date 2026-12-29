@@ -1,6 +1,7 @@
 +++
 title = "The Pleasures and Sorrows of Work"
 bookauthor = "Alain de Botton"
+authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
 year = 2009
 cover = 11411665

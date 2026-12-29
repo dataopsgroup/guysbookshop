@@ -1,6 +1,7 @@
 +++
 title = "Mission to Paris"
 bookauthor = "Alan Furst"
+authorsite = "https://www.penguinrandomhouse.com/authors/9514/alan-furst/"
 year = 2012
 cover = 8289184
 tones = ["#2f2a1f", "#d9a93a"]

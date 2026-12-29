@@ -1,6 +1,7 @@
 +++
 title = "On Beauty"
 bookauthor = "Zadie Smith"
+authorsite = "https://www.zadiesmith.com/"
 year = 2005
 cover = 400923
 tones = ["#7f2f5a", "#f2c0d0"]

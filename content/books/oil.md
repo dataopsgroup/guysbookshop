@@ -2,6 +2,7 @@
 title = "Oil"
 subtitle = "Anatomy of an Industry"
 bookauthor = "Matthew Yeomans"
+authorsite = "https://www.matthewyeomans.com/"
 year = 2004
 cover = 805348
 tones = ["#26241f", "#f2ecd6"]

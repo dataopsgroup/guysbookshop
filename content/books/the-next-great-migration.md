@@ -2,6 +2,7 @@
 title = "The Next Great Migration"
 subtitle = "The Beauty and Terror of Life on the Move"
 bookauthor = "Sonia Shah"
+authorsite = "https://soniashah.com/"
 year = 2020
 cover = 10296791
 tones = ["#4f8a96", "#e9e6dc"]

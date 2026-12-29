@@ -2,6 +2,7 @@
 title = "Testosterone"
 subtitle = "The Story of the Hormone That Dominates and Divides Us"
 bookauthor = "Carole Hooven"
+authorsite = "https://www.carolehooven.com/"
 year = 2021
 cover = 11541464
 tones = ["#a82226", "#efdcd4"]

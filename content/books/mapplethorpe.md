@@ -2,6 +2,7 @@
 title = "Mapplethorpe"
 subtitle = "A Biography"
 bookauthor = "Patricia Morrisroe"
+authorsite = "https://www.patriciamorrisroe.com/"
 year = 1995
 cover = 164820
 tones = ["#1f1f1f", "#c8a030"]

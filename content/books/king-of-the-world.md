@@ -2,6 +2,7 @@
 title = "King of the World"
 subtitle = "Muhammad Ali and the Rise of an American Hero"
 bookauthor = "David Remnick"
+authorsite = "https://www.newyorker.com/contributors/david-remnick"
 year = 1998
 cover = 227526
 tones = ["#8f7b47", "#efe6c8"]

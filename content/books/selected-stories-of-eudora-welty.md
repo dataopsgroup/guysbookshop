@@ -1,6 +1,7 @@
 +++
 title = "Selected Stories of Eudora Welty"
 bookauthor = "Eudora Welty"
+authorsite = "https://eudorawelty.org/"
 year = 1941
 cover = 15059766
 tones = ["#8f8f7a", "#e8e2cc"]

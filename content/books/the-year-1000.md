@@ -2,6 +2,7 @@
 title = "The Year 1000"
 subtitle = "When Explorers Connected the World—and Globalization Began"
 bookauthor = "Valerie Hansen"
+authorsite = "https://valerie-hansen.com/"
 year = 2020
 cover = 9400989
 tones = ["#2f6a80", "#ece2c4"]

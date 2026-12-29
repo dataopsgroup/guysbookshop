@@ -2,6 +2,7 @@
 title = "The Emperor of Scent"
 subtitle = "A Story of Perfume, Obsession, and the Last Mystery of the Senses"
 bookauthor = "Chandler Burr"
+authorsite = "https://www.chandlerburr.com/"
 year = 2003
 cover = 75422
 tones = ["#24262a", "#cfd6c4"]

@@ -2,6 +2,7 @@
 title = "Tulipomania"
 subtitle = "The Story of the World’s Most Coveted Flower and the Extraordinary Passions It Aroused"
 bookauthor = "Mike Dash"
+authorsite = "https://mikedashhistory.com/"
 year = 1999
 cover = 1464170
 tones = ["#8a6a1f", "#f0d680"]

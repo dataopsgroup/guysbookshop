@@ -2,6 +2,7 @@
 title = "James Madison"
 subtitle = "America’s First Politician"
 bookauthor = "Jay Cost"
+authorsite = "https://www.jaycost.com/"
 year = 2021
 cover = 12645222
 tones = ["#5c1f22", "#dcc8a4"]

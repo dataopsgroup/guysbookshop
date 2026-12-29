@@ -1,6 +1,7 @@
 +++
 title = "The Last Policeman Trilogy"
 bookauthor = "Ben H. Winters"
+authorsite = "https://benhwinters.com/"
 year = "2012–2014"
 tones = ["#a83a2c", "#efe0c6"]
 date = 2026-12-29T13:10:23Z

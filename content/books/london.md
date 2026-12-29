@@ -1,6 +1,7 @@
 +++
 title = "London"
 bookauthor = "Edward Rutherfurd"
+authorsite = "https://www.edwardrutherfurd.com/"
 year = 1997
 cover = 210725
 tones = ["#6f8f80", "#ece0b8"]

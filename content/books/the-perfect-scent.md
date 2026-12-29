@@ -2,6 +2,7 @@
 title = "The Perfect Scent"
 subtitle = "A Year Inside the Perfume Industry in Paris and New York"
 bookauthor = "Chandler Burr"
+authorsite = "https://www.chandlerburr.com/"
 year = 2008
 cover = 2640507
 tones = ["#1f7f86", "#d9a0ac"]

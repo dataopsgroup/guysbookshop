@@ -2,6 +2,7 @@
 title = "Genet"
 subtitle = "A Biography"
 bookauthor = "Edmund White"
+authorsite = "https://www.edmundwhite.com/"
 year = 1993
 cover = 253855
 tones = ["#6d6a68", "#ddd5c8"]

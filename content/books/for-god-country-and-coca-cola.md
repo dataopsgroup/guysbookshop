@@ -1,6 +1,7 @@
 +++
 title = "For God, Country & Coca-Cola"
 bookauthor = "Mark Pendergrast"
+authorsite = "https://markpendergrast.com/"
 year = 1993
 cover = 298956
 tones = ["#b01f22", "#f4dcd6"]

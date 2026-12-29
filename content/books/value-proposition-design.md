@@ -2,6 +2,7 @@
 title = "Value Proposition Design"
 subtitle = "How to Create Products and Services Customers Want"
 bookauthor = "Alexander Osterwalder, Yves Pigneur, Greg Bernarda and Alan Smith"
+authorsite = "https://www.strategyzer.com/"
 indexas = ["Osterwalder, Alexander", "Pigneur, Yves", "Bernarda, Greg", "Smith, Alan"]
 year = 2014
 cover = 10196709

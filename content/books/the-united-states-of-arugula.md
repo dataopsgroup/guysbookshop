@@ -2,6 +2,7 @@
 title = "The United States of Arugula"
 subtitle = "The Sun-Dried, Cold-Pressed, Dark-Roasted, Extra Virgin Story of the American Food Revolution"
 bookauthor = "David Kamp"
+authorsite = "https://www.davidkamp.com/"
 year = 2006
 cover = 528332
 tones = ["#8a7a22", "#f3e6a8"]

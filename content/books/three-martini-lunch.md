@@ -1,6 +1,7 @@
 +++
 title = "Three-Martini Lunch"
 bookauthor = "Suzanne Rindell"
+authorsite = "https://www.suzannerindell.com/"
 year = 2016
 cover = 9437024
 tones = ["#2f7f82", "#f2b8a8"]

@@ -1,6 +1,7 @@
 +++
 title = "Alexandria"
 bookauthor = "Paul Kingsnorth"
+authorsite = "https://www.paulkingsnorth.net/"
 year = 2020
 cover = 9331652
 tones = ["#3a3a3a", "#7cc0dc"]

@@ -2,6 +2,7 @@
 title = "Scent"
 subtitle = "A Natural History of Fragrance"
 bookauthor = "Elise Vernon Pearlstine"
+authorsite = "https://www.elisevernonpearlstine.com/"
 year = 2022
 cover = 13140966
 tones = ["#6e7a55", "#eee6d8"]

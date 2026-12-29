@@ -1,6 +1,7 @@
 +++
 title = "The Lessons of History"
 bookauthor = "Will and Ariel Durant"
+authorsite = "https://www.will-durant.com/"
 indexas = ["Durant, Will", "Durant, Ariel"]
 year = 1968
 cover = 15159135

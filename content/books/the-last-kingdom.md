@@ -2,6 +2,7 @@
 title = "The Last Kingdom"
 subtitle = "The Saxon Stories, Book One"
 bookauthor = "Bernard Cornwell"
+authorsite = "https://www.bernardcornwell.net/"
 year = 2004
 cover = 27716
 tones = ["#3a5a4a", "#e0a83a"]

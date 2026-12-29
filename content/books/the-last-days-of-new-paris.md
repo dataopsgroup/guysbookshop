@@ -1,6 +1,7 @@
 +++
 title = "The Last Days of New Paris"
 bookauthor = "China Miéville"
+authorsite = "https://www.panmacmillan.com/authors/china-mieville/1968"
 indexas = ["Miéville, China"]
 year = 2016
 cover = 8539248

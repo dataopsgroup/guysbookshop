@@ -2,6 +2,7 @@
 title = "Damn Good Advice (for People with Talent!)"
 subtitle = "How to Unleash Your Creative Potential by America’s Master Communicator"
 bookauthor = "George Lois"
+authorsite = "https://www.georgelois.com/"
 year = 2012
 cover = "https://www.phaidon.com/cdn/shop/files/damn-good-advice-en-6348-overview-front-3000_d10ae124-fc3c-4bae-9360-cd0e346ede51.jpg?crop=region&crop_left=710&crop_top=380&crop_width=1570&crop_height=2270&width=600"
 tones = ["#55575a", "#e6c8c0"]

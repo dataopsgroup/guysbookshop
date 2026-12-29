@@ -1,6 +1,7 @@
 +++
 title = "Razorblade Tears"
 bookauthor = "S. A. Cosby"
+authorsite = "https://us.macmillan.com/author/sacosby"
 year = 2021
 cover = 10480276
 tones = ["#a8446a", "#f2b08a"]

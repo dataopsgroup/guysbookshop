@@ -2,6 +2,7 @@
 title = "The Fabric of the Cosmos"
 subtitle = "Space, Time, and the Texture of Reality"
 bookauthor = "Brian Greene"
+authorsite = "https://www.briangreene.org/"
 year = 2004
 cover = 6419773
 tones = ["#23283f", "#8fc4d4"]

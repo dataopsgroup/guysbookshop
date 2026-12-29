@@ -1,6 +1,7 @@
 +++
 title = "The Course of Love"
 bookauthor = "Alain de Botton"
+authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
 year = 2016
 cover = 9137217

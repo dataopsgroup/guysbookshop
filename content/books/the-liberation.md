@@ -2,6 +2,7 @@
 title = "The Liberation"
 subtitle = "The Alchemy Wars, Book Three"
 bookauthor = "Ian Tregillis"
+authorsite = "https://www.iantregillis.com/"
 year = 2016
 cover = 8541778
 tones = ["#c99a1c", "#f6e6a6"]

@@ -1,6 +1,7 @@
 +++
 title = "The Portable Dorothy Parker"
 bookauthor = "Dorothy Parker"
+authorsite = "https://dorothyparker.com/"
 year = 1944
 cover = 539711
 tones = ["#2f6a78", "#f0d2a0"]

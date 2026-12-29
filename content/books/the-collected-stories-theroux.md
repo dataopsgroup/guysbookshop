@@ -1,6 +1,7 @@
 +++
 title = "The Collected Stories"
 bookauthor = "Paul Theroux"
+authorsite = "https://www.paultheroux.com/"
 year = 1997
 cover = 401535
 tones = ["#c4542a", "#2f4a7a"]

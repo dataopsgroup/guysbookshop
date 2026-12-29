@@ -2,6 +2,7 @@
 title = "Gods and Kings"
 subtitle = "The Rise and Fall of Alexander McQueen and John Galliano"
 bookauthor = "Dana Thomas"
+authorsite = "https://www.danathomas.com/"
 year = 2015
 cover = 12449186
 tones = ["#a8322c", "#d9d4cc"]

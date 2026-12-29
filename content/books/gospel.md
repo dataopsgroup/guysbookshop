@@ -1,6 +1,7 @@
 +++
 title = "Gospel"
 bookauthor = "Wilton Barnhardt"
+authorsite = "https://www.wiltonbarnhardt.com/"
 year = 1993
 cover = 173366
 tones = ["#2c3358", "#f0a48c"]

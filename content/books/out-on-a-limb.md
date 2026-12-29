@@ -2,6 +2,7 @@
 title = "Out on a Limb"
 subtitle = "Selected Writing, 1989–2021"
 bookauthor = "Andrew Sullivan"
+authorsite = "https://andrewsullivan.substack.com/"
 year = 2021
 cover = "https://covers.openlibrary.org/b/isbn/9781501155895-L.jpg"
 tones = ["#4a4a4c", "#e87a3a"]

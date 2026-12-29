@@ -2,6 +2,7 @@
 title = "The News"
 subtitle = "A User’s Manual"
 bookauthor = "Alain de Botton"
+authorsite = "https://www.alaindebotton.com/"
 indexas = ["de Botton, Alain"]
 year = 2014
 cover = "https://images.penguinrandomhouse.com/cover/9780307379122"

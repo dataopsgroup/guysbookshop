@@ -1,6 +1,7 @@
 +++
 title = "Railsea"
 bookauthor = "China Miéville"
+authorsite = "https://www.panmacmillan.com/authors/china-mieville/1968"
 indexas = ["Miéville, China"]
 year = 2012
 cover = 7172616
