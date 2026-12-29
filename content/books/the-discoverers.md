@@ -11,6 +11,7 @@ description = "How people found out what time it is, what shape the earth is, an
 categories = ["history"]
 tags = ["contemporary"]
 read = true
+take = """This was one of the first long books I ever read, in the mid-1980s. I think my sister had it on her shelves for some reason. I was bored and started reading it. It was the first book that helped me see how history connects across time and gets us to where we are today. I liked it a lot."""
 +++
 
 ## What it’s about

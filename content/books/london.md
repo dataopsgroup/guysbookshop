@@ -10,6 +10,7 @@ description = "Two thousand years of one city, told through a handful of familie
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """If you’re choosing between this one and Rutherfurd’s *Paris*, go with *London*."""
 +++
 
 ## What it’s about
