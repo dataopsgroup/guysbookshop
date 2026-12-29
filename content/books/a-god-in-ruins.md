@@ -11,6 +11,7 @@ description = "A bomber pilot who never expected to live has to work out what to
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """I never read *Life After Life*, so I can’t compare them, but this one stands very well on its own, especially given how many lives it covers from birth to death."""
 +++
 
 ## What it’s about
