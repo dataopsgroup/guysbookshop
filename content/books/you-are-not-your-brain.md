@@ -11,6 +11,7 @@ description = "Two psychiatrists on how to stop obeying every thought your brain
 categories = ["development"]
 tags = ["contemporary"]
 read = true
+take = """Some good ideas, but the case studies felt concocted and the exercises a little trite. I think for some people it could pair nicely with *Mindset*, though."""
 +++
 
 Schwartz built his method working with people who have obsessive-compulsive disorder. The four steps are relabel, reframe, refocus and revalue. The idea is to notice an unhelpful urge, name it, and put your attention somewhere better until the habit weakens.

@@ -10,6 +10,7 @@ description = "Widowed at 27, she took over the wine business and turned it into
 categories = ["biography", "business"]
 tags = ["contemporary"]
 read = true
+take = """Would I give this to a guy who likes business stories but doesn’t care about champagne? Absolutely. What that woman went through and accomplished is remarkable by the standards of any age, including ours. Talk about management lessons!"""
 +++
 
 *Veuve* is French for widow. Barbe-Nicole Clicquot Ponsardin lost her husband in 1805 and talked her father-in-law into letting her run the company. She got champagne past the blockades to Russia at the end of the Napoleonic Wars, and her cellar worked out how to make it clear.
