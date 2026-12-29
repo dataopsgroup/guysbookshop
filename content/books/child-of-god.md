@@ -8,7 +8,6 @@ date = 2026-12-29T15:50:23Z
 description = "A man loses his farm, then his place among people, then everything else."
 categories = ["literature"]
 tags = ["contemporary"]
-read = true
 +++
 
 ## What it’s about

@@ -9,6 +9,7 @@ description = "A former rock singer, a drugged-up translator and a young smuggle
 categories = ["thriller", "sci-fi"]
 tags = ["contemporary"]
 read = true
+take = """Is this a good first William Gibson? I’d start with *Neuromancer*, like everyone does."""
 +++
 
 ## What it’s about

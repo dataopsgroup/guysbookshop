@@ -10,6 +10,9 @@ description = "Byzantium, Constantinople, Istanbul: the same place, under three 
 categories = ["history"]
 tags = ["contemporary"]
 read = true
+take = """I read this in preparation for visiting Istanbul in 2019 for a big birthday, with a dear friend from New York. When we were out and about in the city, I was able to spot some of the places the author described, such as homes built 1,000 years ago, where a car garage is now built into the remains, which you can still see. It was amazing.
+
+The book veers somewhat into typical history-book territory, “This happened here, when, who and what,” so it might be boring unless you have an interest in Istanbul itself."""
 +++
 
 ## What it’s about

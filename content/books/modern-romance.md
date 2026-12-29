@@ -9,6 +9,7 @@ description = "A comedian and a sociologist look into why nobody texts back."
 categories = ["ideas-culture"]
 tags = ["contemporary"]
 read = true
+take = """I think for a young guy trying to date in the current world, from what I read about it, this would be advantageous. It’s funny, too."""
 +++
 
 ## What it’s about
