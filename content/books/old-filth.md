@@ -9,11 +9,20 @@ description = "An old judge is famous for being perfect and dull. Neither is tru
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """Before you start, learn what FILTH stands for and how it fits into British culture."""
 +++
+
+## Before You Start
+
+**FILTH is a joke.** It stands for “Failed in London, Try Hong Kong.” For a long time, an Englishman whose career had stalled at home could go out to a British colony and do very well. The people who stayed behind looked down on that a little, and the ones who went made fun of themselves first.
+
+**It isn’t quite true of him.** Sir Edward is the least filthy man alive, spotless down to his socks, and he was a great success. Calling him Filth is affection, teasing and a small class insult all at once, which is a very British thing to do with a nickname.
+
+**The colonies had a cost.** British families working abroad often sent their children “home” at four or five, to be raised by relatives or paid strangers. They were taught not to complain about it. That’s the part of him nobody asks about.
 
 ## What it’s about
 
-Sir Edward Feathers made a fortune as a lawyer in Hong Kong. People call him Old Filth, for “Failed in London, Try Hong Kong,” which he may have made up himself. He’s immaculate, polite and retired in Dorset, and his wife has just died. The man he hated all his working life has moved in next door.
+Sir Edward Feathers made a fortune as a lawyer in Hong Kong. People call him Old Filth, and he may have come up with the joke himself. He’s immaculate, polite and retired in Dorset, and his wife has just died. The man he hated all his working life has moved in next door.
 
 With nothing left to do, he starts to remember. He was a Raj orphan, one of the children born in the colonies and shipped off to strangers in Britain, and something happened to him there.
 

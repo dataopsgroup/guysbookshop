@@ -9,6 +9,7 @@ description = "Two Dublin boys promise to swim out to a rock in the bay at Easte
 categories = ["literature"]
 tags = ["contemporary"]
 read = true
+take = """Admittedly, this one is for a gay reader. I think it’s just too much in that space for a regular guy who’s getting into reading. Which can be a gay man! But it’s not mainstream. It is well written and enjoyable."""
 +++
 
 ## What it’s about
