@@ -1,9 +1,8 @@
 {{/* Homepage intro: title and text come from content/_index.md */}}
 {{- with site.Home }}
 <div class="max-w-2xl mx-auto text-center">
-  <p class="text-2xl font-heading font-bold text-head">{{ .Params.headline }}</p>
+  <p class="text-3xl md:text-4xl font-title font-bold text-head">{{ .Params.headline }}</p>
   <div class="article-content mt-4">{{ .Content }}</div>
-  <h2 class="mt-6 text-lg"><a class="text-head underline underline-offset-4" href="{{ "getting-started/" | relURL }}">Read Our Get Started Guide</a></h2>
-  <p class="mt-4 font-heading font-semibold text-sm"><a class="text-head underline underline-offset-4" href="{{ "shelves/contemporary/" | relURL }}">Contemporary &amp; Living Writers</a> &nbsp; <a class="text-head underline underline-offset-4" href="{{ "shelves/classics/" | relURL }}">Guided Classics</a></p>
+  <p class="mt-5"><a class="text-head font-heading font-semibold underline underline-offset-4" href="{{ "getting-started/" | relURL }}">New here? Read our Get Started guide</a></p>
 </div>
 {{- end }}

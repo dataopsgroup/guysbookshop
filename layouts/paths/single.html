@@ -1,0 +1,22 @@
+{{/* One starting point: a few lines, then its picks in order */}}
+{{ define "main" }}
+<header class="border-b border-line"><div class="mx-auto max-w-site px-6 py-14 text-center">
+  <p class="fg-cat"><a href="{{ "paths/" | relURL }}">Where to Start</a></p>
+  <h1 class="text-3xl md:text-4xl mt-2">{{ .Title }}</h1>
+  <div class="article-content mt-4 max-w-2xl mx-auto">{{ .Content }}</div>
+</div></header>
+<div class="mx-auto max-w-site px-6 py-12">
+  <ol class="picks">
+    {{- range .Params.picks }}{{ $why := .why }}{{ with site.GetPage (printf "/books/%s" .book) }}
+    <li>
+      <a href="{{ .RelPermalink }}" class="fg-pic" style="aspect-ratio:16/9">{{ partial "book-tile.html" . }}</a>
+      <h2 class="fg-post-title text-xl mt-4"><a href="{{ .RelPermalink }}">{{ partial "book-title.html" . }}</a></h2>
+      <div class="mt-1">{{ partial "article-meta/basic.html" (dict "context" . "scope" "list") }}</div>
+      <p class="mt-2">{{ $why | markdownify }}</p>
+    </li>
+    {{- end }}{{ end }}
+  </ol>
+  <h2 class="fg-title modern aligned mt-16"><span class="t">Not quite you?</span></h2>
+  {{ partial "path-doors.html" (dict "skip" .Permalink) }}
+</div>
+{{ end }}

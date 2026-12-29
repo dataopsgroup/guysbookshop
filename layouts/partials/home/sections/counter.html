@@ -1,0 +1,12 @@
+{{/* On the Counter: one book and our take on it. Set `counter` in content/_index.md to the book's file name. */}}
+{{- with site.GetPage (printf "/books/%s" site.Home.Params.counter) }}
+<article class="counter">
+  <a href="{{ .RelPermalink }}" class="fg-pic" style="aspect-ratio:16/9">{{ partial "book-tile.html" . }}</a>
+  <div>
+    <h3 class="fg-post-title text-2xl"><a href="{{ .RelPermalink }}">{{ partial "book-title.html" . }}</a></h3>
+    <div class="mt-2">{{ partial "article-meta/basic.html" (dict "context" . "scope" "list") }}</div>
+    <blockquote>{{ .Params.take | .RenderString }}</blockquote>
+    <p><a class="more" href="{{ .RelPermalink }}">Is it the right book for you?</a></p>
+  </div>
+</article>
+{{- end }}

@@ -1,0 +1,7 @@
+{{/* Surprise Me: opens a random book. It draws from the picks in content/paths/, so it never lands on a thousand-page history by accident; without JavaScript it goes to All Books. */}}
+{{- $urls := slice }}{{ range (site.GetPage "/paths").RegularPages }}{{ range .Params.picks }}{{ with site.GetPage (printf "/books/%s" .book) }}{{ $urls = $urls | append .RelPermalink }}{{ end }}{{ end }}{{ end }}{{ $urls = uniq $urls }}
+<div class="surprise">
+  <div><h2>Can’t decide? Don’t.</h2><p>Let the shop pick one off the shelf. If it isn’t for you, pull another.</p></div>
+  <a class="surprise-btn" href="{{ "books/" | relURL }}">Surprise me</a>
+</div>
+<script>(()=>{const u={{ $urls | jsonify | safeJS }};document.querySelector('.surprise-btn').addEventListener('click',e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();location.href=u[Math.random()*u.length|0]})})()</script>

@@ -190,95 +190,30 @@ enableRobotsTXT = true
       header = "none"
 
     [[params.homepage.sections]]
-      type = "grid-boxed-3"
-      categories = ["literature"]
-      posts = 3
-      title = "Literature"
-      url = "/genres/literature/"
+      type = "doors"
+      title = "What Sounds Like You?"
+      url = "/paths/"
 
     [[params.homepage.sections]]
-      type = "columns"
-      [[params.homepage.sections.main]]
-        type = "list-reverse"
-        categories = ["crime", "thriller"]
-        posts = 3
-        title = "Crime & Thriller"
-      [[params.homepage.sections.side]]
-        type = "list"
-        tags = ["classics"]
-        posts = 7
-        ratio = "none"
-        excerpt = 0
-        title = "Guided Classics"
-        url = "/shelves/classics/"
+      type = "surprise"
+      header = "none"
+      band = "dark"
+
+    [[params.homepage.sections]]
+      type = "counter"
+      title = "On the Counter"
 
     [[params.homepage.sections]]
       type = "grid-boxed-3"
-      categories = ["sci-fi"]
+      section = "articles"
       posts = 3
-      title = "Sci-Fi"
-      url = "/genres/sci-fi/"
+      title = "Before You Read"
+      url = "/articles/"
       band = "light"
 
     [[params.homepage.sections]]
-      type = "grid-boxed-3"
-      categories = ["westerns"]
-      posts = 3
-      title = "Westerns"
-      url = "/genres/westerns/"
-
-    [[params.homepage.sections]]
-      type = "grid-boxed-3"
-      categories = ["history"]
-      posts = 3
-      title = "History"
-      url = "/genres/history/"
-      band = "light"
-
-    [[params.homepage.sections]]
-      type = "grid-boxed-3"
-      categories = ["business"]
-      posts = 3
-      title = "Business"
-      url = "/genres/business/"
-
-    [[params.homepage.sections]]
-      type = "grid-boxed-3"
-      categories = ["biography"]
-      posts = 3
-      title = "Biography"
-      url = "/genres/biography/"
-      band = "light"
-
-    [[params.homepage.sections]]
-      type = "grid-boxed-3"
-      categories = ["sports"]
-      posts = 3
-      title = "Sports"
-      url = "/genres/sports/"
-
-    [[params.homepage.sections]]
-      type = "list-2"
-      categories = ["science"]
-      posts = 2
-      title = "Science"
-      url = "/genres/science/"
-      band = "light"
-
-    [[params.homepage.sections]]
-      type = "grid-boxed-3"
-      categories = ["development"]
-      posts = 3
-      title = "Development"
-      url = "/genres/development/"
-
-    [[params.homepage.sections]]
-      type = "list-2"
-      categories = ["ideas-culture"]
-      posts = 2
-      title = "Ideas & Culture"
-      url = "/genres/ideas-culture/"
-      band = "light"
+      type = "browse"
+      title = "Browse the Shelves"
 
   [params.sidebar]
     position = "right"
