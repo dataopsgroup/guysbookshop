@@ -1,5 +1,5 @@
 {{/* Read Next, at the end of an article: nextbooks = ["file-name", ...] and nextpath = "starting-point" in front matter */}}
-{{- $p := . }}
+{{- $p := . }}{{/* the newsletter panel follows, see the end */}}
 {{- with .Params.nextbooks }}
 {{- $books := slice }}{{ range . }}{{ with site.GetPage (printf "/books/%s" .) }}{{ $books = $books | append . }}{{ else }}{{ errorf "read-next: no book %q" . }}{{ end }}{{ end }}
 <section class="mt-16">
@@ -8,3 +8,4 @@
   {{- with $p.Params.nextpath }}{{ with site.GetPage (printf "/paths/%s" .) }}<p class="read-next-more">Or start here: <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}{{ end }}
 </section>
 {{- end }}
+{{- if eq .Section "articles" }}<div class="mt-16">{{ partial "newsletter.html" . }}</div>{{ end }}

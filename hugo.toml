@@ -136,9 +136,13 @@ enableRobotsTXT = true
     pageRef = "/books"
     weight = 3
   [[menus.footer]]
+    name = "Newsletter"
+    url = "https://guysbookshop.substack.com"
+    weight = 4
+  [[menus.footer]]
     name = "About"
     pageRef = "/about"
-    weight = 4
+    weight = 5
 
 [params]
   description = "A curated, unpretentious reading guide for men who want to get back into reading."
@@ -146,6 +150,8 @@ enableRobotsTXT = true
   # Formspree form address, like "https://formspree.io/f/abcdwxyz". Empty hides the contact form.
   contactForm = "https://formspree.io/f/mjyrlvgr"
   contactEmail = "geoff@guysbookshop.com"
+  # Substack address, no slash at the end. Empty hides the newsletter panel.
+  newsletter = "https://guysbookshop.substack.com"
   # Picture shown when a page without its own image is shared
   defaultSocialImage = "share.jpg"
   enableSearch = true
@@ -206,6 +212,10 @@ enableRobotsTXT = true
     [[params.homepage.sections]]
       type = "counter"
       title = "On the Counter"
+
+    [[params.homepage.sections]]
+      type = "newsletter"
+      header = "none"
 
     [[params.homepage.sections]]
       type = "grid-boxed-3"

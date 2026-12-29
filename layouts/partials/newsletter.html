@@ -1,0 +1,14 @@
+{{/* Newsletter panel: links to the Substack in params.newsletter (hugo.toml); without it nothing is shown.
+     Shown once per page: a section on the home page, after an article, and above the footer everywhere else. */}}
+{{- with site.Params.newsletter }}
+<section class="letter" aria-labelledby="letter-title">
+  <div>
+    <h2 id="letter-title">One good book a month</h2>
+    <p>A short, free letter: one book, what we thought of it, and a place to start. No homework.</p>
+  </div>
+  <div>
+    <a class="letter-btn" href="{{ . }}/subscribe" target="_blank" rel="noopener" data-new-tab-note="{{ i18n "article.opens_new_tab" }}">Get the letter</a>
+    <p class="letter-note">Sign up on Substack. Leave any time.</p>
+  </div>
+</section>
+{{- end }}

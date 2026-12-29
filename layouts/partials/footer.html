@@ -1,8 +1,9 @@
-{{/* Theme copy; only changes: the contact form at the top of the footer (not on the About page, which has its own) and social links */}}
+{{/* Theme copy; only changes: the contact form at the top of the footer (not on the About page, which has its own), social links, and the newsletter panel above */}}
 {{/* Footer: dark, optional post columns (params.footer.columns = [{title, tags|categories|series, posts, url}]), then a bar with
      copyright (footer.showCopyright; params.copyright, "{ year }" is replaced), footer menu (footer.showMenu),
      appearance switch (footer.showAppearanceSwitcher) and theme attribution (footer.showThemeAttribution). */}}
 {{- $f := site.Params.footer | default dict }}
+{{- if not (or .IsHome (and .IsPage (eq .Section "articles"))) }}<div class="mx-auto max-w-site px-6 mt-8">{{ partial "newsletter.html" . }}</div>{{ end }}
 <footer class="band-dark bg-[#111] text-body mt-16">
   {{- if and site.Params.contactForm (ne .RelPermalink ("about/" | relURL)) }}
   <section class="contact-band mx-auto max-w-site px-6">
