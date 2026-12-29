@@ -9,6 +9,7 @@ description = "Your mind has a quick setting and a careful one. The quick one is
 categories = ["science"]
 tags = ["contemporary"]
 read = true
+take = """I read as much as I could. It’s dense. This is one I would recommend you read a chapter at a time, then read something else in between. But yeah, it’s one of those titles people flash on their LinkedIn, too."""
 +++
 
 ## What it’s about

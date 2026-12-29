@@ -10,6 +10,7 @@ description = "Two working-class London boys conquered Paris fashion, and it nea
 categories = ["biography", "business"]
 tags = ["contemporary"]
 read = true
+take = """Would this hold a guy who doesn’t care about fashion? No. Unless the insider stories of the fashion world are of interest, I doubt most men would enjoy this."""
 +++
 
 ## What it’s about

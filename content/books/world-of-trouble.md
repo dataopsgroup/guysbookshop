@@ -25,7 +25,7 @@ Sparer and sadder than the first two. There are few people left to talk to. He k
 
 ## Is it the right book for you?
 
-**A good fit if** you’ve read *The Last Policeman* and *Countdown City*. It ends the series properly.
+**A good fit if** you’ve read *The Last Policeman* and [*Countdown City*](/books/countdown-city/). It ends the series properly.
 
 **Maybe not now if** you haven’t read them. The feeling depends on knowing him.
 

@@ -10,6 +10,7 @@ description = "Two young men on horseback cross into Mexico, just as the world t
 categories = ["westerns", "literature"]
 tags = ["contemporary"]
 read = true
+take = """Start with *All the Pretty Horses*. If you only read one of the three, make it that one."""
 +++
 
 ## What it’s about

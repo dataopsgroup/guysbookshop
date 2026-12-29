@@ -24,7 +24,7 @@ In plain, steady first person. It’s a proper mystery with clues and suspects, 
 
 ## The story behind it
 
-It won an Edgar Award. It’s the first of three, followed by *Countdown City* and *World of Trouble*, and each gets closer to the day.
+It won an Edgar Award. It’s the first of three, followed by [*Countdown City*](/books/countdown-city/) and [*World of Trouble*](/books/world-of-trouble/), and each gets closer to the day.
 
 ## Is it the right book for you?
 
@@ -36,4 +36,4 @@ It won an Edgar Award. It’s the first of three, followed by *Countdown City* a
 
 ## Where to go next
 
-[*World of Trouble*](/books/world-of-trouble/) is the last of the three. [*Motherless Brooklyn*](/books/motherless-brooklyn/) has another detective nobody takes seriously.
+[*Countdown City*](/books/countdown-city/) is the second of the three. [*Motherless Brooklyn*](/books/motherless-brooklyn/) has another detective nobody takes seriously.
