@@ -11,6 +11,7 @@ description = "A thousand years from now, a handful of people in the English fen
 categories = ["sci-fi", "literature"]
 tags = ["contemporary"]
 read = true
+take = """Quite good, and different because of how mangled the language has become. Kingsnorth’s *Against the Machine* kind of whinges about what he dislikes in the world, but *Alexandria* shows the consequences of what he fears."""
 +++
 
 ## What it’s about

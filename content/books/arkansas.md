@@ -11,6 +11,7 @@ description = "Two low-level drug runners pose as park rangers and work for a bo
 categories = ["crime"]
 tags = ["contemporary"]
 read = true
+take = """I’m from Arkansas, and from that era to boot, and he got it spot on. Overall, he nailed it."""
 +++
 
 ## What it’s about
