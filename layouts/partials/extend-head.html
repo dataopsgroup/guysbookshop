@@ -1,0 +1,10 @@
+{{/* Google tag (container params.gtm, which holds the Google Analytics property G-SGS7VNLX3R).
+     Only in the GitHub Actions build (CI is set there), so local previews are never counted. */}}
+{{- if getenv "CI" }}{{ with site.Params.gtm }}
+<script async src="https://www.googletagmanager.com/gtm.js?id={{ . }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+{{- end }}{{ end }}
