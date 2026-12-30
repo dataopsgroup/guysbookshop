@@ -13,14 +13,28 @@ read = true
 take = "I liked Nersesian’s work because I read it at a time when I felt stuck in Memphis, in the early 2000s, and he was writing about real life in New York, which was still an aspirational place to live for me. It was a bit raunchy at times, but nothing horrible."
 +++
 
-Mary Bellanova lives in the East Village, works temp jobs and has a pile of unfinished short stories. Her boyfriend, Primo, has died in front of the television, and she finds out how little she knew about him.
+## What it’s about
 
-So she goes looking for his exes, one after another. She also inherits his dog, has his ashes to deal with, and somehow ends up in a band.
+Mary Bellanova comes home from work, makes dinner and starts in on her boyfriend for ignoring her. He’s in front of the television. He’s also dead.
 
-## Good if you like
+It turns out she didn’t know Primo very well. So she goes looking for his old girlfriends, one after another, and each of them knew a different man. In the meantime she has his dog, his ashes, a string of temp jobs and a pile of unfinished short stories. Somehow she ends up in a band.
 
-Black comedy, 1990s New York, and mysteries without detectives.
+## How it reads
 
-## Good to know
+Quick, dark and funny. Mary tells it herself, and she’s sharp about everyone, including Mary. It moves the way a bad week in the city does, from one odd apartment to the next.
 
-It was filmed as *My Dead Boyfriend* in 2016.
+## The story behind it
+
+Nersesian grew up in New York and has set most of his novels there. This is the East Village of the 1990s, when rents were rising and the people who made it interesting were starting to get pushed out. It was filmed as *My Dead Boyfriend* in 2016, with Heather Graham.
+
+## Is it the right book for you?
+
+**A good fit if** you like black comedy, or you want a mystery where the detective is a tired temp.
+
+**Maybe not now if** you need a tidy plot. This one wanders, and that’s part of the fun.
+
+**Know going in:** there’s sex, drinking and some crude humor. None of it’s mean.
+
+## Where to go next
+
+[*East Village Tetralogy*](/books/east-village-tetralogy/) is more Nersesian, from the same streets. [*Motherless Brooklyn*](/books/motherless-brooklyn/) is another New York mystery with an unlikely person on the case.

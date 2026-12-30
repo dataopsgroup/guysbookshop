@@ -13,14 +13,28 @@ categories = ["science"]
 tags = ["contemporary"]
 +++
 
-Dead bodies have tested car crashes, trained surgeons and helped investigators learn to estimate a time of death. Roach goes to see all of it, asks the questions you’d be too polite to ask, and reports back.
+## What it’s about
 
-She’s curious, respectful of the people involved, and very funny. Each chapter covers a different line of work for the dead, so it’s easy to read in pieces.
+Some people leave their bodies to science. Roach wanted to know what happens next. Surgeons practice on them. Car makers have used them to learn what a crash does to a person. At a research site in Tennessee, bodies are left outdoors so investigators can learn to estimate a time of death.
 
-## Good if you like
+She goes to see as much of it as she can. She also looks back at the days when anatomy schools bought from grave robbers, and ahead to new ideas about burial.
 
-Strange facts you’ll repeat at dinner and then regret.
+## How it reads
 
-## Good to know
+It’s funny, and not at the expense of the dead. Roach asks the awkward question everyone else is avoiding, and she’s as interested in the people who do this work as in the bodies. Each chapter stands alone, so you can stop and start.
 
-It’s graphic about decay and dissection. If you’ve lost someone recently, save it for later.
+## The story behind it
+
+Roach was a magazine writer, and this was her first book. She’s since given the same treatment to the afterlife, sex, space travel and digestion.
+
+## Is it the right book for you?
+
+**A good fit if** you like strange facts and don’t mind repeating them at the wrong moment.
+
+**Maybe not now if** you’ve lost someone recently. It’ll keep.
+
+**Know going in:** it’s about 300 pages, and it’s graphic about decay and dissection. There’s also some unpleasant history of experiments on animals.
+
+## Where to go next
+
+[*The Devil in the White City*](/books/the-devil-in-the-white-city/) has a villain who sold skeletons to medical schools, from the days when they didn’t ask many questions. [*The Gene*](/books/the-gene/) is longer and more serious, and it’s just as good at explaining things.

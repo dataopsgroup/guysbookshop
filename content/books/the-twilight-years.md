@@ -13,12 +13,28 @@ tags = ["contemporary"]
 read = true
 +++
 
-The money had run out, but the artists, writers and exiles were still there. Wiser goes from one to the next: James Joyce, Josephine Baker, the Surrealists, the fashion houses. The war gets closer the whole time.
+## What it’s about
 
-## Good if you like
+In the 1920s, a few dollars went a long way in Paris, and half the writers in America seemed to be there. Then the market crashed. This is about who stayed, who came next, and what the city was like while the money ran out and the war came closer.
 
-Paris, expatriates, and good anecdotes.
+William Wiser follows the famous ones: James Joyce, Josephine Baker, the Surrealists, the fashion houses. Refugees from Germany arrive too, and they know more about what’s coming than anyone wants to hear.
 
-## Good to know
+## How it reads
 
-Wiser also wrote *The Crazy Years*, about Paris in the 1920s.
+Like good gossip from someone who’s done the reading. Wiser goes from one person to the next, and the stories do the work. It’s more a set of portraits than a year-by-year history, so you can dip in.
+
+## The story behind it
+
+Wiser came to this as a novelist, and it shows. He’d already written *The Crazy Years*, about Paris in the 1920s, and this picks up where that one stops. You don’t need to read them in order.
+
+## Is it the right book for you?
+
+**A good fit if** you like Paris, expatriates and a good anecdote.
+
+**Maybe not now if** you want the politics explained. France had a rough decade, and here it’s mostly the background.
+
+**Know going in:** it’s just under 300 pages, with photographs. A lot of names go by quickly. Keep your phone handy for the ones you don’t know.
+
+## Where to go next
+
+[*The Sun Also Rises*](/books/the-sun-also-rises/) is the decade before, from someone who was there. [*Paris: The Secret History*](/books/paris-the-secret-history/) covers the whole life of the city, and mostly the people who weren’t famous.

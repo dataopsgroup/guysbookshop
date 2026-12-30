@@ -14,12 +14,28 @@ tags = ["contemporary"]
 read = true
 +++
 
-Before machines, it took an enormous amount of spinning to make one sail or one pair of pants. Postrel follows thread, dye, cloth and the people who sold it, and shows how textiles pushed along math, chemistry, banking and trade.
+## What it’s about
 
-## Good if you like
+Before machines, somebody had to spin every inch of thread by hand. A sail for a Viking ship took far longer to make than the ship did. Once you know that, a lot of history looks different.
 
-How things are made, and history through one ordinary object.
+Virginia Postrel follows cloth from start to finish: the fiber, the thread, the weaving, the dye, the merchants, the buyers and the inventors. Along the way it turns out to be tied up with math, chemistry, banking and trade.
 
-## Good to know
+## How it reads
 
-It’s arranged by step, from fiber to buyer. You don’t need to care about fashion.
+Curious and well organized. Each chapter takes one step, and Postrel mixes old history with visits to people who still do the work. A few passages on how looms operate need a slow read. The pictures help.
+
+## The story behind it
+
+Postrel is a journalist who has written about design, style and economics for years. She learned to weave while she was working on this, which shows in how well she explains it.
+
+## Is it the right book for you?
+
+**A good fit if** you like knowing how ordinary things are made, or you enjoy one object leading you around the world.
+
+**Maybe not now if** you want kings and battles.
+
+**Know going in:** it’s about 300 pages. You don’t need to care about fashion. She covers slavery and cotton, but it’s one part of a much longer story.
+
+## Where to go next
+
+[*Empire of Cotton*](/books/empire-of-cotton/) takes a single fiber and tells the harder side of it. [*Papyrus*](/books/papyrus/) does something similar for books.

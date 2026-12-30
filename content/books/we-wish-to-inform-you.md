@@ -17,12 +17,30 @@ take = """I read it when it was timely. I picked it up at a bookstore in DC on a
 I think someone should read it now as a study in how one group of people can be turned against another, whereas before they were all one people. Sounds sort of like our world now, eh?"""
 +++
 
-In 1994, around 800,000 people were killed in Rwanda in about a hundred days, many of them by neighbors. Gourevitch arrived the next year and kept going back. He talks to survivors, officials and the accused, and he looks hard at what the rest of the world did and didn’t do.
+## What it’s about
 
-## Good if you like
+In 1994, around 800,000 people were killed in Rwanda in about a hundred days. Most were Tutsi, and many were killed by people they knew. Philip Gourevitch went the next year and kept going back.
 
-Serious reporting, and questions without clean answers.
+He talks to survivors, to officials and to people accused of taking part. He wants to know how neighbors were talked into it, what the rest of the world knew while it was happening, and how a country is supposed to live with itself afterward.
 
-## Good to know
+## How it reads
 
-The title comes from a letter written by a group of pastors asking for help. It won the National Book Critics Circle Award. It’s a very hard read in places.
+Quiet and direct. He lets people tell their own stories, and he doesn’t raise his voice. He also explains the history you need, including how colonial rule hardened the line between Hutu and Tutsi. He stops to think out loud, and he doesn’t pretend to have it figured out.
+
+## The story behind it
+
+Gourevitch was reporting for *The New Yorker*. The title comes from a letter that a group of pastors wrote to their church president, asking for help. The book came out in 1998 and won the National Book Critics Circle Award.
+
+Some later writers think he was too easy on the new government, which has since been accused of serious abuses of its own.
+
+## Is it the right book for you?
+
+**A good fit if** you want to understand how a thing like this gets organized, and you can take hard questions without clean answers.
+
+**Maybe not now if** you need something light right now.
+
+**Know going in:** it’s about 350 pages. The killing is described plainly, and children are among the dead. Take it slowly.
+
+## Where to go next
+
+[*King Leopold’s Ghost*](/books/king-leopolds-ghost/) is about the horror that came earlier, next door in the Congo. [*The Shadow of the Sun*](/books/the-shadow-of-the-sun/) is one reporter’s forty years across Africa.
