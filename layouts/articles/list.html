@@ -1,7 +1,7 @@
 {{/* Articles: published pieces, then the titles in `upcoming` (content/articles/_index.md) as unlinked placeholders */}}
 {{ define "main" }}
 {{- $pages := .RegularPages }}
-{{ partial "list-header.html" (dict "page" . "scope" "list" "count" (len $pages)) }}
+{{ partial "list-header.html" (dict "page" . "scope" "list") }}
 {{- $body := partial "inline/articles-body.html" (dict "page" . "pages" $pages) }}
 {{ partial "with-sidebar.html" (dict "page" . "body" $body) }}
 {{ end }}
