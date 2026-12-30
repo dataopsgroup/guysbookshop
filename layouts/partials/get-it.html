@@ -1,28 +1,31 @@
-{{/* Library first, then Bookshop.org. With an isbn (front matter, or per volume) the Bookshop.org link carries our affiliate ID
-     and the disclosure shows; without one it is a plain search link, because Bookshop.org has no affiliate search links. */}}
+{{/* Library first, then Bookshop.org. dict: page, slim (true = the slim box under the title; false = the full box at the end).
+     With an isbn (front matter, or per volume) the Bookshop.org link carries our affiliate ID and the disclosure shows;
+     without one it is a plain search link, because Bookshop.org has no affiliate search links. */}}
+{{- $p := .page }}{{ $slim := .slim }}
 {{- $aff := site.Params.bookshopAffiliate }}{{ $paid := false }}
-{{- if .Params.bookauthor }}
-{{- if .Params.volumes }}
-<aside class="get-it" id="get-it">
+{{- if $p.Params.bookauthor }}
+<aside class="get-it{{ if $slim }} get-it-slim{{ end }}" aria-label="Get {{ if $p.Params.volumes }}these books{{ else }}this book{{ end }}">
+{{- if $p.Params.volumes }}
+  {{- if not $slim }}
   <h2>Find them at your library</h2>
+  {{- end }}
   <ul>
-    {{- range .Params.volumes }}
-    {{- $q := printf "%s %s" (.search | default .title) $.Params.bookauthor | urlquery }}
+    {{- range $p.Params.volumes }}
+    {{- $q := printf "%s %s" (.search | default .title) $p.Params.bookauthor | urlquery }}
     {{- $shop := printf "https://bookshop.org/search?keywords=%s" $q }}{{ $rel := "noopener" }}
     {{- if and $aff .isbn }}{{ $shop = printf "https://bookshop.org/a/%s/%s" $aff .isbn }}{{ $rel = "sponsored noopener" }}{{ $paid = true }}{{ end }}
-    <li><strong>{{ .title }}</strong> <a href="https://search.worldcat.org/search?q={{ $q }}" target="_blank" rel="noopener" aria-label="Find {{ .title }} at your library">Library</a> <a href="{{ $shop }}" target="_blank" rel="{{ $rel }}" aria-label="Find {{ .title }} at Bookshop.org">Bookshop.org</a></li>
+    <li><strong>{{ .title }}</strong> <a href="https://search.worldcat.org/search?q={{ $q }}" target="_blank" rel="noopener" aria-label="Find {{ .title }} at your library">Library</a> <a href="{{ $shop }}" target="_blank" rel="{{ $rel }}" aria-label="Buy {{ .title }} at Bookshop.org">Bookshop.org</a></li>
     {{- end }}
   </ul>
-  {{- if $paid }}{{ partial "disclosure.html" . }}{{ end }}
-</aside>
 {{- else }}
-{{- $q := printf "%s %s" (.Params.linktitle | default .Title) .Params.bookauthor | urlquery }}
-{{- $shop := printf "https://bookshop.org/search?keywords=%s" $q }}{{ $rel := "noopener" }}
-{{- if and $aff .Params.isbn }}{{ $shop = printf "https://bookshop.org/a/%s/%s" $aff .Params.isbn }}{{ $rel = "sponsored noopener" }}{{ $paid = true }}{{ end }}
-<aside class="get-it">
-  <a class="get-library" href="{{ .Params.worldcat | default (printf "https://search.worldcat.org/search?q=%s" $q) }}" target="_blank" rel="noopener">Find it at your library</a>
-  <p>Rather own a copy? <a href="{{ $shop }}" target="_blank" rel="{{ $rel }}">Bookshop.org</a></p>
+  {{- $q := printf "%s %s" ($p.Params.linktitle | default $p.Title) $p.Params.bookauthor | urlquery }}
+  {{- $shop := printf "https://bookshop.org/search?keywords=%s" $q }}{{ $rel := "noopener" }}
+  {{- if and $aff $p.Params.isbn }}{{ $shop = printf "https://bookshop.org/a/%s/%s" $aff $p.Params.isbn }}{{ $rel = "sponsored noopener" }}{{ $paid = true }}{{ end }}
+  <div class="get-btns">
+    <a class="get-library" href="{{ $p.Params.worldcat | default (printf "https://search.worldcat.org/search?q=%s" $q) }}" target="_blank" rel="noopener">Find it at your library</a>
+    <a class="get-shop" href="{{ $shop }}" target="_blank" rel="{{ $rel }}">Buy it at Bookshop.org</a>
+  </div>
+{{- end }}
   {{- if $paid }}{{ partial "disclosure.html" . }}{{ end }}
 </aside>
-{{- end }}
 {{- end }}

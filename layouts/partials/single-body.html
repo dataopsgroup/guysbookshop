@@ -17,12 +17,12 @@
 
   {{ partial "series/series.html" $p }}
 
-  {{ if and $p.Params.bookauthor (not $p.Params.featureimage) }}<div class="fg-pic book-hero">{{ partial "book-tile.html" $p }}</div>{{ end }}
+  {{ if and $p.Params.bookauthor (not $p.Params.featureimage) }}<div class="fg-pic book-hero">{{ replace (partial "book-tile.html" $p) `loading="lazy"` `fetchpriority="high"` | safeHTML }}</div>{{ end }}
   {{- with $p.Params.take }}
   <section class="our-take"><h2>Our take</h2>{{ . | $p.RenderString (dict "display" "block") }}</section>
   {{- end }}
   <div class="article-content">{{ $p.Content }}</div>
-  {{ partial "get-it.html" $p }}
+  {{ partial "get-it.html" (dict "page" $p "slim" false) }}
   {{ partial "read-next.html" $p }}
 
   {{- $email := (site.Language.Params.author | default site.Params.author).email }}

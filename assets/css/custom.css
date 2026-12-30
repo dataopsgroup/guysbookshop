@@ -1,8 +1,17 @@
+/* Library and Bookshop.org box: slim under the title, full at the end of a book page */
 .get-it { margin-top: 2.5rem; padding: 1.5rem; border: 1px solid var(--c-line); }
-.get-it .get-library { display: inline-block; padding: .75rem 1.5rem; background: var(--c-btn); color: #fff; font-family: var(--font-heading); font-weight: 600; }
-.get-it .get-library:hover { opacity: .8; }
-.get-it p { margin-top: 1rem; }
-.get-it p a { color: var(--c-head); text-decoration: underline; text-underline-offset: 4px; }
+.get-btns { display: flex; flex-wrap: wrap; gap: .75rem; }
+.get-btns a { padding: .75rem 1.5rem; border: 2px solid var(--c-btn); font-family: var(--font-heading); font-weight: 600; text-align: center; }
+.get-library { background: var(--c-btn); color: #fff; }
+.get-library:hover { opacity: .8; }
+.get-shop { color: var(--c-head); }
+.get-shop:hover { background: var(--c-btn); color: #fff; }
+.get-it-slim { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.25rem; margin-top: 1rem; padding: .75rem; }
+.get-it-slim .get-btns { gap: .6rem; }
+.get-it-slim .get-btns a { padding: .5rem 1rem; font-size: .95rem; }
+.get-it-slim li { padding-block: .15rem !important; }
+.get-it-slim .disclosure { flex: 1 1 13rem; margin: 0 !important; line-height: 1.4; }
+@media (max-width: 480px) { .get-it-slim .get-btns { width: 100%; } .get-it-slim .get-btns a { flex: 1; padding-inline: .5rem; font-size: .9rem; line-height: 1.3; } }
 /* Book tiles: moire waves in the cover's colours, cover in front */
 .fg-pic .tone { position: absolute; inset: 0; background: var(--a); }
 .fg-pic .tone::after { content: ""; position: absolute; inset: 0; background: var(--b); -webkit-mask: var(--waves) center / cover no-repeat; mask: var(--waves) center / cover no-repeat; }
@@ -133,9 +142,6 @@
 .fg-post-title .subtitle { font-size: max(.82em, 13px); }
 
 /* Library link under the author's name on a book's page */
-.quick-library { margin-top: .6rem; }
-.quick-library a { display: inline-block; padding-block: .2rem; color: var(--c-head); font: 600 .95rem/1.5 var(--font-heading); text-decoration: underline; text-underline-offset: 4px; }
-.quick-library a:hover { opacity: .75; }
 
 /* The genre and shelf lists are in the menu and footer on small screens */
 @media (max-width: 1023px) { [data-sidebar] { display: none; } }
