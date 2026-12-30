@@ -1,5 +1,7 @@
 +++
 title = "Guy’s Bookshop"
+# Shown in search results and the browser tab
+seoTitle = "Guy’s Bookshop: Good Books for Men Getting Back Into Reading"
 headline = "Pick up one good book."
 # The book shown under "On the Counter": its file name in content/books
 counter = "the-last-policeman"
