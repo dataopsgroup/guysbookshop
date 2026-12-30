@@ -190,3 +190,20 @@
   .footer-cols { grid-template-columns: 2fr 1fr 1fr 1fr; }
   .footer-brand { grid-column: auto; }
 }
+
+/* Home page banner. Young Serif is the logo's typeface. */
+@font-face { font-family: "Young Serif"; src: url("/fonts/young-serif.woff2") format("woff2"); font-display: swap; }
+.banner { position: relative; background: #2a1710; }
+.banner img { display: block; width: 100%; height: auto; }
+.banner-text { max-width: 35rem; margin: auto; padding: 1.75rem 1.5rem 2.75rem; text-align: center; }
+.banner h1 { color: #fbf6e6; font: 400 clamp(2.5rem, 6vw, 4.4rem)/1.08 "Young Serif", Georgia, serif; text-wrap: balance; }
+.banner p { margin: 1.1rem 0 1.6rem; color: #f5eee0; font-size: 1.08rem; line-height: 1.65; text-wrap: pretty; }
+.banner-btn { display: inline-block; padding: .9rem 1.6rem; background: #d9a93f; color: #2a1710; font: 700 1rem/1.2 var(--font-heading); }
+.banner-btn:hover { background: #e8bd5c; color: #2a1710; }
+@media (min-width: 1080px) {
+  .banner { overflow: hidden; }
+  .banner picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #2a1710f7 0, #2a1710e6 34%, #2a171000 57%); }
+  .banner img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: right top; }
+  .banner-in { position: relative; display: flex; align-items: center; max-width: var(--container-site, 1144px); min-height: clamp(440px, 34vw, 720px); margin: auto; }
+  .banner-text { margin: 0; padding: 3.4rem 1.5rem; text-align: left; }
+}

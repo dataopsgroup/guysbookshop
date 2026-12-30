@@ -58,7 +58,7 @@
   <div class="border-t border-line">
     <div class="footer-fine mx-auto max-w-site px-6">
       <p>&copy; {{ now.Year }} {{ site.Title }}</p>
-      <p>Book covers via <a href="https://openlibrary.org/" target="_blank" rel="noopener">Open Library</a> and publishers. Cover art belongs to its publishers and artists.</p>
+      <p>Book covers via <a href="https://openlibrary.org/" target="_blank" rel="noopener">Open Library</a> and publishers. Cover art belongs to its publishers and artists.{{ if .IsHome }} Banner photos by <a href="https://unsplash.com/@christophaigner" target="_blank" rel="noopener">Christoph Aigner</a> and <a href="https://unsplash.com/@laup" target="_blank" rel="noopener">Paul Lichtblau</a> on Unsplash.{{ end }}</p>
       <p>Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> &amp; <a href="https://github.com/amyuki/hugo-theme-foliogrid" target="_blank" rel="noopener">FolioGrid</a></p>
     </div>
   </div>

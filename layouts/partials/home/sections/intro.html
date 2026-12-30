@@ -1,8 +1,20 @@
-{{/* Homepage intro: title and text come from content/_index.md */}}
+{{/* Home page banner: headline and text come from content/_index.md, the picture is assets/images/home-guy.jpg
+     (two Unsplash photos put together; credit in partials/footer.html). Below 1080px the picture goes above the text. */}}
+{{- $img := resources.Get "images/home-guy.jpg" }}
+{{- $big := $img.Resize "2400x webp q80" }}{{ $mid := $img.Resize "1500x webp q80" }}
 {{- with site.Home }}
-<div class="max-w-2xl mx-auto text-center">
-  <p class="text-3xl md:text-4xl font-title font-bold text-head">{{ .Params.headline }}</p>
-  <div class="article-content mt-4">{{ .Content }}</div>
-  <p class="mt-5"><a class="text-head font-heading font-semibold underline underline-offset-4" href="{{ "getting-started/" | relURL }}">New here? Read our Get Started guide</a></p>
-</div>
+<section class="banner">
+  <picture>
+    <source media="(max-width: 639px)" srcset="{{ ((resources.Get "images/home-guy-phone.jpg").Process "webp q80").RelPermalink }}" type="image/webp">
+    <source srcset="{{ $mid.RelPermalink }} 1500w, {{ $big.RelPermalink }} 2400w" sizes="100vw" type="image/webp">
+    <img src="{{ ($img.Resize "1500x q80").RelPermalink }}" width="2400" height="860" alt="A smiling man in a black T-shirt, arms crossed, in front of shelves full of books" fetchpriority="high">
+  </picture>
+  <div class="banner-in">
+    <div class="banner-text">
+      <h1><span class="sr-only">{{ site.Title }}: </span>{{ .Params.headline }}</h1>
+      {{ .Content }}
+      <a class="banner-btn" href="{{ "getting-started/" | relURL }}">New here? Start with the guide</a>
+    </div>
+  </div>
+</section>
 {{- end }}

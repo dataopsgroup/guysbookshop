@@ -1,0 +1,5 @@
+{{/* Theme copy; change: the banner (home/sections/intro.html) sits above the stack, full width, and holds the h1 */}}
+{{ partial "home/sections/intro.html" . }}
+<div class="py-12">
+  {{- range site.Params.homepage.sections }}{{ partial "home/section.html" (dict "c" . "nested" false) }}{{ end }}
+</div>

@@ -223,10 +223,6 @@ enableRobotsTXT = true
     kicker = "categories"
 
     [[params.homepage.sections]]
-      type = "intro"
-      header = "none"
-
-    [[params.homepage.sections]]
       type = "doors"
       title = "What Sounds Like You?"
       url = "/paths/"
