@@ -1,5 +1,5 @@
 {{/* Home page banner: headline and text come from content/_index.md, the picture is assets/images/home-guy.jpg
-     (two Unsplash photos put together; credit in partials/footer.html). Below 1080px the picture goes above the text. */}}
+     (two Unsplash photos put together; credit in partials/footer.html). Placed by header/frame.html. Below 1024px the picture goes above the text. */}}
 {{- $img := resources.Get "images/home-guy.jpg" }}
 {{- $big := $img.Resize "2400x webp q80" }}{{ $mid := $img.Resize "1500x webp q80" }}
 {{- with site.Home }}

@@ -1,4 +1,5 @@
-{{/* Theme copy; only change: the masthead (logo on oxblood with gold rules) above the menu bar */}}
+{{/* Theme copy; changes: the masthead (logo on oxblood with gold rules) above the menu bar; on the home page the banner comes
+     between the two on large screens (on small ones the bar holds the logo, so it stays on top: see .home-top in custom.css) */}}
 {{/* Header frame for params.header.layout:
      basic (scrolls away) | fixed (transparent, blurs on scroll) | fixed-fill (solid) | fixed-fill-blur (translucent)
      | fixed-gradient (fades into the page) | floating (inset bar). Fixed variants shrink from 88px to 64px on scroll.
@@ -13,7 +14,9 @@
   "fixed-gradient"  "sticky top-0 bg-linear-to-b from-bg from-60% to-transparent in-[.scrolled]:bg-bg/80 in-[.scrolled]:bg-none in-[.scrolled]:backdrop-blur-xl [--hh:64px] lg:[--hh:88px] lg:in-[.scrolled]:[--hh:64px]"
   "floating"        "sticky top-3 mx-3 sm:top-5 sm:mx-6 [--hh:64px]"
 ) $layout | default "relative bg-bg border-b border-line [--hh:64px] lg:[--hh:88px]" }}
+{{- if .IsHome }}<div class="home-top">{{ end }}
 <div class="masthead"><a href="{{ site.Home.RelPermalink }}" rel="home" aria-label="{{ site.Title }}">{{ (resources.Get "logo.svg").Content | safeHTML }}</a></div>
+{{- if .IsHome }}{{ partial "home/sections/intro.html" . }}</div>{{ end }}
 <header id="site-header" data-header="{{ $layout }}" class="z-40 {{ $frame }}">
   <div class="relative {{ if eq $layout "floating" }}mx-auto max-w-site bg-bg/85 backdrop-blur-xl border border-line shadow-[0_8px_32px_rgba(0,0,0,0.12)]{{ end }}">
     {{ partial "header/basic.html" . }}

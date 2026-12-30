@@ -200,10 +200,15 @@
 .banner p { margin: 1.1rem 0 1.6rem; color: #f5eee0; font-size: 1.08rem; line-height: 1.65; text-wrap: pretty; }
 .banner-btn { display: inline-block; padding: .9rem 1.6rem; background: #d9a93f; color: #2a1710; font: 700 1rem/1.2 var(--font-heading); }
 .banner-btn:hover { background: #e8bd5c; color: #2a1710; }
-@media (min-width: 1080px) {
+@media (min-width: 1024px) {
   .banner { overflow: hidden; }
   .banner picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #2a1710f7 0, #2a1710e6 34%, #2a171000 57%); }
   .banner img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: right top; }
   .banner-in { position: relative; display: flex; align-items: center; max-width: var(--container-site, 1144px); min-height: clamp(440px, 34vw, 720px); margin: auto; }
-  .banner-text { margin: 0; padding: 3.4rem 1.5rem; text-align: left; }
+  .banner-text { max-width: min(35rem, 47vw); margin: 0; padding: 3.4rem 1.5rem; text-align: left; }
+}
+/* The banner sits between the logo and the menu; on small screens the menu bar holds the logo, so the bar goes first */
+@media (max-width: 1023px) {
+  body:has(> .home-top) { display: flex; flex-direction: column; }
+  body > .home-top + #site-header { order: -1; }
 }
