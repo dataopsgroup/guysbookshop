@@ -123,34 +123,49 @@ enableRobotsTXT = true
     name = "Index"
     pageRef = "/author-index"
     weight = 35
+  # Footer links; params.column is the heading each one goes under (the order of the headings is in partials/footer.html)
   [[menus.footer]]
     name = "Contemporary"
     pageRef = "/tags/contemporary"
     weight = 1
+    [menus.footer.params]
+      column = "Books"
   [[menus.footer]]
     name = "Guided Classics"
     pageRef = "/tags/classics"
     weight = 2
+    [menus.footer.params]
+      column = "Books"
   [[menus.footer]]
     name = "All Books"
     pageRef = "/books"
     weight = 3
+    [menus.footer.params]
+      column = "Books"
   [[menus.footer]]
     name = "Newsletter"
     url = "https://guysbookshop.substack.com"
     weight = 4
+    [menus.footer.params]
+      column = "Keep Up"
   [[menus.footer]]
     name = "Writers on X"
     url = "https://x.com/i/lists/2138080446827134990"
     weight = 4
+    [menus.footer.params]
+      column = "Keep Up"
   [[menus.footer]]
     name = "About"
     pageRef = "/about"
     weight = 5
+    [menus.footer.params]
+      column = "The Shop"
   [[menus.footer]]
     name = "Privacy"
     pageRef = "/privacy"
     weight = 6
+    [menus.footer.params]
+      column = "The Shop"
 
 [params]
   description = "A curated, unpretentious reading guide for men who want to get back into reading."

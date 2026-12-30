@@ -11,7 +11,6 @@
   box-shadow: 0 12px 24px rgba(0,0,0,.5), 0 3px 6px rgba(0,0,0,.4);
 }
 .fg-pic.size-20 .book { box-shadow: 0 2px 6px rgba(0,0,0,.5); }
-.cover-credit { padding-bottom: 1.5rem; }
 /* Large cover at the top of a book's page; small scans show at their own size instead of being stretched */
 .fg-pic.book-hero { height: 500px; margin-bottom: 2.5rem; }
 .fg-pic.book-hero .book { height: auto; max-height: 86%; }
@@ -130,7 +129,7 @@
 @media (min-width: 1024px) and (max-width: 1240px) { #site-header nav :is(a, button) { padding-inline: .6rem; } }
 
 /* Small print: nothing under 13px */
-.fg-cat, .fg-meta, .read-badge, .contact-form .cf-note, .cover-credit, footer .text-xs { font-size: .867rem; }
+.fg-cat, .fg-meta, .read-badge, .contact-form .cf-note, footer .text-xs { font-size: .867rem; }
 .fg-post-title .subtitle { font-size: max(.82em, 13px); }
 
 /* Library link under the author's name on a book's page */
@@ -173,3 +172,21 @@
 
 /* Affiliate disclosure under the Bookshop.org link */
 .get-it .disclosure { margin-top: .5rem; font-size: .867rem; }
+
+/* Footer columns and fine print */
+.footer-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem 2rem; padding-block: 3rem; }
+.footer-brand { grid-column: 1 / -1; }
+.footer-brand a { display: block; width: 12rem; color: #fbf6e6; }
+.footer-brand svg { display: block; width: 100%; height: auto; }
+.footer-brand p { margin-top: .9rem; }
+.footer-cols h2 { margin-bottom: .6rem; color: #d9a93f; font-size: .95rem; }
+.footer-cols li a { display: inline-block; padding-block: .35rem; }
+.footer-cols :is(li, .footer-social) a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.footer-cols .footer-social { margin: .25rem 0 0 -.4rem; }
+.footer-fine { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; padding-block: 1.25rem 1.5rem; color: #a5a5a5; font-size: .867rem; }
+.footer-fine a { text-decoration: underline; text-underline-offset: 2px; }
+.footer-fine a:hover { color: #fff; }
+@media (min-width: 800px) {
+  .footer-cols { grid-template-columns: 2fr 1fr 1fr 1fr; }
+  .footer-brand { grid-column: auto; }
+}
