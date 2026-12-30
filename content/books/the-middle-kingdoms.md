@@ -4,6 +4,7 @@ subtitle = "A New History of Central Europe"
 bookauthor = "Martyn Rady"
 authorsite = "https://www.hachettebookgroup.com/contributor/martyn-rady/"
 isbn = "9781541619784"
+cover = "https://images-us.bookshop.org/ingram/9781541619784.jpg"
 year = 2023
 tones = ["#2f5a7a", "#e8c84a"]
 date = 2026-12-29T13:09:51Z

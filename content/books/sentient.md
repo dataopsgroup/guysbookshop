@@ -4,6 +4,7 @@ bookauthor = "Jeff Lemire and Gabriel Walta"
 authorsite = "https://www.penguinrandomhouse.com/authors/98887/jeff-lemire/"
 indexas = ["Lemire, Jeff", "Walta, Gabriel"]
 isbn = "9781952203817"
+cover = "https://images-us.bookshop.org/ingram/9781952203817.jpg"
 year = 2019
 tones = ["#1f2a38", "#5ab0e0"]
 date = 2026-12-29T14:33:51Z
