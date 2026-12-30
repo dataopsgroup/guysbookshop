@@ -140,6 +140,10 @@ enableRobotsTXT = true
     url = "https://guysbookshop.substack.com"
     weight = 4
   [[menus.footer]]
+    name = "Writers on X"
+    url = "https://x.com/i/lists/2138080446827134990"
+    weight = 4
+  [[menus.footer]]
     name = "About"
     pageRef = "/about"
     weight = 5
