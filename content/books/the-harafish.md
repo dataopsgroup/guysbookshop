@@ -24,16 +24,28 @@ I was in a creative writing class in college at the time, and the instructor ask
 
 **Don’t try to track everyone.** The names repeat and the family tree gets crowded. Keep hold of Ashur al-Nagi, the founder. Everybody after him is measured against him.
 
-## The book
+## What it’s about
 
-Ashur, a foundling and a gentle giant, survives a plague and comes back to lead his alley. As clan chief he makes the rich pay and protects the poor. Then his descendants inherit the job. Some try to live up to him. Others want money, power, or to live forever.
+Ashur al-Nagi is a foundling and a gentle giant. He survives a plague and comes home to lead his alley in Cairo. As clan chief, he makes the rich pay and protects the poor.
 
-It reads like a legend, with fights, curses and love affairs, and it keeps asking what power does to people.
+Then his descendants inherit the job. Some try to live up to him. Others want money, or power, or to live forever. Every so often somebody remembers how Ashur did it, and things get better for a while.
 
-## Good if you like
+## How it reads
 
-Family sagas, gangster stories, and folk tales with teeth.
+Like a legend told by a good talker. The chapters are short, and they’re full of fights, curses and love affairs. Years go by in a sentence. Underneath, it keeps asking the same question: what does power do to people?
 
-## Good to know
+## The story behind it
 
-Mahfouz, an Egyptian, won the Nobel Prize in 1988. The book came out in Arabic in 1977.
+Mahfouz was born in an old quarter of Cairo and set much of his work in alleys like this one. He won the Nobel Prize in 1988, the first writer in Arabic to do so. The book came out in Arabic in 1977, and Catherine Cobham’s English version followed in the 1990s.
+
+## Is it the right book for you?
+
+**A good fit if** you like family sagas, gangster stories, or folk tales with teeth.
+
+**Maybe not now if** you want to settle in with one main character. Just as you know someone, he’s gone.
+
+**Know going in:** it’s about 400 pages. There’s a good deal of violence, and women often get the worst of it.
+
+## Where to go next
+
+[*Children of the Alley*](/books/children-of-the-alley/) is Mahfouz again, with another alley and another long line of heroes. [*The Arabs*](/books/the-arabs/) gives you the history of the wider region.

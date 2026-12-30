@@ -15,12 +15,28 @@ read = true
 take = "I collect scents (I probably have 50) and found the whole industry very intriguing, since it’s such an insider world and pretty opaque. It might hook a guy who’s into chemistry or olfactory science."
 +++
 
-Nobody could fully explain how the nose tells one smell from another. Luca Turin, a biophysicist who loves perfume, thinks it reads the vibrations of molecules, not just their shape. Burr follows him as he takes on the journals, the rivals and the secretive perfume companies.
+## What it’s about
 
-## Good if you like
+Nobody could fully explain how the nose tells one smell from another. Most scientists thought it came down to a molecule’s shape. Luca Turin, a biophysicist who loves perfume, thinks the nose picks up the way molecules vibrate.
 
-Science fights, outsiders, and perfume.
+Chandler Burr follows him as he tries to prove it. Turin takes on the journals, the rival scientists and the big fragrance companies, who would very much like to know how smell works and aren’t eager to share what they’ve got.
 
-## Good to know
+## How it reads
 
-Burr is on Turin’s side and says so. The theory is still disputed, and most scientists in the field don’t accept it.
+Like a detective story with a very talkative detective. Turin is funny, vain and hard to stop, and his descriptions of perfumes are worth the price alone. The chemistry gets thick in a few places. Skim it and you’ll still follow the fight.
+
+## The story behind it
+
+Burr met Turin by chance, waiting for a train in Paris, and got talking. He later became the perfume critic for *The New York Times*.
+
+## Is it the right book for you?
+
+**A good fit if** you like outsiders, science fights, or perfume.
+
+**Maybe not now if** you want the final word on how smell works. There isn’t one yet.
+
+**Know going in:** Burr is on Turin’s side and says so. The theory is still disputed, and most scientists in the field don’t accept it.
+
+## Where to go next
+
+[*The Perfect Scent*](/books/the-perfect-scent/) is Burr again, on how two perfumes got made and sold. [*Scent*](/books/scent/) starts with the plants.

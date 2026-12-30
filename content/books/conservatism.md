@@ -14,14 +14,28 @@ tags = ["contemporary"]
 read = true
 +++
 
-Hazony traces what he calls the Anglo-American conservative tradition, from English legal thinkers such as John Fortescue and John Selden through Edmund Burke to the American Federalists. He says it rests on nation, religion, family and inherited experience, and that after World War II it was replaced by a liberalism built on individual freedom.
+## What it’s about
 
-He wants the older version back. The last part is personal, about his own life and why he thinks how you live matters as much as how you vote.
+Most people use “conservative” and “classical liberal” as if they mean about the same thing. Hazony says they don’t, and that mixing them up has cost the right a lot.
 
-## Good if you like
+He goes back to English legal thinkers like John Fortescue and John Selden, then on to Edmund Burke and the American Federalists. In his telling they built on nation, religion, family and what earlier generations had learned the hard way. After the Second World War, he says, that gave way to a politics built on the freedom of the individual. He wants the older version back.
 
-The history of ideas, and arguments about first principles.
+## How it reads
 
-## Good to know
+Part history, part argument, part memoir. The history is slow going, with a lot of names you may not know. The philosophy is laid out step by step. The last part is the easiest to read: it’s about his own life, and why he thinks how you live matters as much as how you vote.
 
-It takes a side, and it’s disputed. Critics, including some on the right, say it sells short John Locke and the role of individual liberty in the American founding.
+## The story behind it
+
+Hazony is an Israeli-American political philosopher who has spent much of his career in Jerusalem. He helped start a conservative student paper at Princeton. He also wrote *The Virtue of Nationalism*, and he helps run the conferences where people who agree with him meet.
+
+## Is it the right book for you?
+
+**A good fit if** you like the history of ideas, or you want to know what one wing of the right is arguing about.
+
+**Maybe not now if** you’d like a neutral introduction. This is a case for one side.
+
+**Know going in:** it’s disputed, including on the right. Critics say it sells short John Locke and the part individual liberty played in the American founding.
+
+## Where to go next
+
+[*The Libertarian Mind*](/books/the-libertarian-mind/) makes the case he’s arguing against. [*The New Class War*](/books/the-new-class-war/) is another break with the usual left and right, and it’s much shorter.
