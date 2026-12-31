@@ -2,6 +2,8 @@
 title = "Braun"
 subtitle = "Fifty Years of Design and Innovation"
 bookauthor = "Bernd Polster"
+isbn = "9783936681352"
+cover = "https://images-us.bookshop.org/ingram/9783936681352.jpg"
 year = 2009
 tones = ["#e8e8e4", "#c84a2a"]
 date = 2026-12-29T11:17:51Z

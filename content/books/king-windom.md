@@ -1,6 +1,7 @@
 +++
 title = "King Windom"
 bookauthor = "John Farris"
+cover = "https://archive.org/download/kingwindom00farr/page/cover_w600.jpg"
 year = 1967
 tones = ["#4a6f78", "#e8b48a"]
 date = 2026-12-29T16:25:51Z

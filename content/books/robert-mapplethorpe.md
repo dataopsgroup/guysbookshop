@@ -1,6 +1,7 @@
 +++
 title = "Robert Mapplethorpe"
 bookauthor = "Richard Marshall"
+cover = "https://archive.org/download/robertmapplethor0000mars/page/cover_w600.jpg"
 year = 1988
 tones = ["#d8d2c0", "#2a2a2a"]
 date = 2026-12-29T11:05:51Z
