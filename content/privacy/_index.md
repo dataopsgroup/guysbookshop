@@ -32,6 +32,6 @@ Our fonts come from Google, and many of our book covers come from Open Library a
 
 ## Questions
 
-Write to [geoff@guysbookshop.com](mailto:geoff@guysbookshop.com). You can also ask us to delete a message you’ve sent.
+Use the [contact form](/about/#contact) on our About page. You can also ask us to delete a message you’ve sent.
 
-Last updated December 29, 2026.
+Last updated December 31, 2026.

@@ -178,7 +178,6 @@ enableRobotsTXT = true
   mainSections = ["books", "articles"]
   # Formspree form address, like "https://formspree.io/f/abcdwxyz". Empty hides the contact form.
   contactForm = "https://formspree.io/f/mjyrlvgr"
-  contactEmail = "geoff@guysbookshop.com"
   # Google Analytics measurement ID. Empty turns tracking off.
   analytics = "G-CNGR8XBNJZ"
   # Bookshop.org affiliate ID. Books with an isbn in their front matter get an affiliate link and the disclosure; others get a plain search link.
