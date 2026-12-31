@@ -108,7 +108,7 @@ enableRobotsTXT = true
     parent = "nonfiction"
     weight = 7
   [[menus.main]]
-    name = "What We’re Reading Now"
+    name = "Now Reading"
     pageRef = "/reading"
     weight = 25
   [[menus.main]]
@@ -116,13 +116,13 @@ enableRobotsTXT = true
     pageRef = "/articles"
     weight = 27
   [[menus.main]]
+    name = "Newsletter"
+    url = "https://guysbookshop.substack.com/subscribe"
+    weight = 28
+  [[menus.main]]
     name = "About"
     pageRef = "/about"
     weight = 30
-  [[menus.main]]
-    name = "Index"
-    pageRef = "/author-index"
-    weight = 35
   # Footer links; params.column is the heading each one goes under (the order of the headings is in partials/footer.html)
   [[menus.footer]]
     name = "Contemporary"
@@ -139,6 +139,12 @@ enableRobotsTXT = true
   [[menus.footer]]
     name = "All Books"
     pageRef = "/books"
+    weight = 3
+    [menus.footer.params]
+      column = "Books"
+  [[menus.footer]]
+    name = "Index of Authors"
+    pageRef = "/author-index"
     weight = 3
     [menus.footer.params]
       column = "Books"
